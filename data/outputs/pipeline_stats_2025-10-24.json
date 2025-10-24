@@ -1,0 +1,54 @@
+{
+  "start_time": "2025-10-24T22:08:14.169264",
+  "date": "2025-10-24",
+  "steps_completed": [
+    "step1_fetch_news",
+    "step2_analyze_news",
+    "step3_rank_stories",
+    "step4_generate_reports"
+  ],
+  "errors": [],
+  "step1_news_count": 53,
+  "step1_file": "data\\raw\\news_raw_20251024_220823.json",
+  "step2_analyzed_count": 53,
+  "step2_relevant_count": 33,
+  "step2_relevance_rate": "62.3%",
+  "step3_ranked_count": 7,
+  "step3_file": "data\\processed\\ranked_stories_20251024_221550.json",
+  "step3_stats": {
+    "total_stories": 7,
+    "date": "2025-10-24",
+    "average_scores": {
+      "relevance": 7.642857142857143,
+      "novelty": 10.0,
+      "impact": 8.657142857142857,
+      "timeliness": 7.428571428571429,
+      "total": 8.582857142857142
+    },
+    "top_story": {
+      "title": "Ukraine’s Zelenskyy to meet European leaders in London over military aid",
+      "score": 8.78,
+      "companies": [
+        "Lockheed Martin",
+        "Raytheon Technologies",
+        "BP",
+        "Shell",
+        "Archer-Daniels-Midland"
+      ]
+    },
+    "categories_distribution": {
+      "world": 6,
+      "europe": 1
+    },
+    "total_companies": 14
+  },
+  "step4_files": {
+    "markdown": "data\\outputs\\daily_report_2025-10-24.md",
+    "website_json": "data\\outputs\\daily_data_2025-10-24.json",
+    "email_html": "data\\outputs\\email_content_2025-10-24.html",
+    "source_urls_txt": "data\\outputs\\source_urls_2025-10-24.txt"
+  },
+  "end_time": "2025-10-24T22:15:50.929497",
+  "duration_seconds": 456.760233,
+  "duration_formatted": "7m 36s"
+}

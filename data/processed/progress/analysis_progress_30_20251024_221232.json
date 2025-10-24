@@ -1,0 +1,453 @@
+[
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump says trade talks with Canada 'terminated' over anti-tariffs advert",
+    "description":"The US president says he is axing negotiations over an advert that used Ronald Reagan speaking negatively about tariffs.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cdjrlmd4pmeo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T11:55:19",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Materials"
+    ],
+    "affected_companies":[
+      "General Motors",
+      "Ford",
+      "Boeing",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"Trump terminates Canada trade talks → US-Canada trade tensions rise → Risk of auto\/industrial tariffs → Supply chain disruptions for cross-border manufacturers → Higher costs for companies like GM and Ford → Potential delays in aerospace parts affecting Boeing → Construction equipment exports to Canada may slow for Caterpillar",
+    "impact_direction":"negative",
+    "layman_explanation":"If trade talks with Canada fall apart, it could mean higher prices for cars and delays in airplane parts, as tariffs might make it costlier for companies like Ford and Boeing to do business across the border.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"NBA stars and mafia among dozens arrested in illegal gambling crackdown",
+    "description":"It follows a sweeping FBI investigation into illegal sports betting and rigged, mafia-linked poker games.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cvgmpp3x5x5o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T05:34:26",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Technology"
+    ],
+    "affected_companies":[
+      "DraftKings",
+      "FanDuel",
+      "Penn National Gaming"
+    ],
+    "reasoning_chain":"NBA gambling crackdown → Increased regulatory scrutiny on sports betting → Potential slowdown in user growth for betting apps → Lower revenue projections for companies like DraftKings → Investor concerns over future profitability",
+    "impact_direction":"negative",
+    "layman_explanation":"When famous athletes get caught in betting scandals, it makes people worry about the rules around sports gambling apps. This could mean fewer new users signing up for services like DraftKings, which might hurt their business.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"EU fails to back frozen Russian cash loan - but vows to support Ukraine",
+    "description":"Leaders pushed back a decision on Moscow's assets until December after Belgium raised concerns.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cn8v0zyx9zyo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T00:29:39",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Financials",
+      "Energy",
+      "Defense"
+    ],
+    "affected_companies":[
+      "BNP Paribas",
+      "TotalEnergies",
+      "Rheinmetall"
+    ],
+    "reasoning_chain":"EU delays frozen Russian asset decision → Uncertainty on Ukraine funding → Potential for prolonged conflict → European banks with Russian exposure face risk (e.g., BNP Paribas) → Energy supply disruptions possible, affecting firms like TotalEnergies → Defense spending may rise, benefiting companies like Rheinmetall",
+    "impact_direction":"mixed",
+    "layman_explanation":"The EU's delay on using frozen Russian money could mean more uncertainty for European banks and energy supplies, possibly keeping gas prices wobbly and boosting defense companies as tensions drag on.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"US strikes another alleged drug boat in Caribbean",
+    "description":"The US has carried out several strikes in the region as part of an anti-drug trafficking effort",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c891gzx7xn4o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T13:46:05",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Healthcare",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Pfizer",
+      "Johnson & Johnson",
+      "McKesson",
+      "AmerisourceBergen",
+      "Cardinal Health"
+    ],
+    "reasoning_chain":"US anti-drug strikes in Caribbean → Potential disruption to illicit drug supply chains → Increased demand for legal pain management and addiction treatment → Higher sales for pharmaceutical companies → Boost for drug distributors and healthcare providers",
+    "impact_direction":"positive",
+    "layman_explanation":"When the government cracks down on illegal drugs, it can mean more people turn to legal medicines for pain or addiction, which could help companies that make and sell those products.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Brazil's Lula, 79, to seek fourth term as president",
+    "description":"The 79-year-old says he has \"the same energy I had when I was 30\" as he announces plan to run in 2026.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cdeg2j45p2xo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T13:47:01",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Commodities",
+      "Consumer Staples",
+      "Energy"
+    ],
+    "affected_companies":[
+      "Vale",
+      "Petrobras",
+      "JBS",
+      "Archer-Daniels-Midland"
+    ],
+    "reasoning_chain":"Lula's potential re-election → Increased environmental regulation in Brazil → Slower deforestation and mining expansion → Reduced iron ore and soybean exports → Higher global commodity prices → Increased costs for food and steel producers",
+    "impact_direction":"negative",
+    "layman_explanation":"If Lula wins, he might tighten rules on farming and mining in Brazil, making things like iron for cars and soy for food more expensive worldwide.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"German bid to close migrant boats loophole could face delay",
+    "description":"There are growing doubts Germany will be able to tighten its laws this year, the BBC has learned.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/crrezq7qz0eo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T04:06:56",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Construction",
+      "Consumer Discretionary",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "BASF",
+      "Volkswagen",
+      "Siemens"
+    ],
+    "reasoning_chain":"German migrant policy delay → Potential for increased immigration → Higher demand for housing and infrastructure → Construction and materials costs rise → Increased labor supply may ease wage pressures → Consumer spending could shift → Industrial and auto sectors affected by demand changes",
+    "impact_direction":"mixed",
+    "layman_explanation":"If more people come to Germany, there could be more need for homes and roads, which might push up costs for builders. At the same time, more workers could mean lower wages in some jobs, possibly making things cheaper to produce but changing what people buy.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Shock at $100,000 fee to contest Guinea elections to replace junta",
+    "description":"The authorities say the high amount is needed to ensure only credible candidates take part.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cjekwp5xw12o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T12:18:44",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Commodities",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Rio Tinto",
+      "Alcoa",
+      "ArcelorMittal"
+    ],
+    "reasoning_chain":"High election contest fee in Guinea → Political instability risk increases → Potential disruption to bauxite mining and exports → Global aluminum supply chain affected → Higher aluminum prices → Increased costs for industrial and manufacturing companies",
+    "impact_direction":"negative",
+    "layman_explanation":"If political tensions in Guinea slow down mining, it could make aluminum more expensive—affecting everything from soda cans to car parts.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Gaza doctors struggle to investigate 'signs of torture' on unnamed dead returned by Israel",
+    "description":"Photographs show bodies with multiple signs of injury and wrists tied behind their backs.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c4gz3r46e37o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T05:02:31",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Maersk"
+    ],
+    "reasoning_chain":"News of conflict-related human rights issues in Gaza → Potential escalation of Middle East tensions → Increased risk to oil shipping routes in Strait of Hormuz → Possible supply disruptions → Higher oil prices → Increased costs for energy companies and shipping firms; Defense contractors may see heightened demand for military equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tensions rise in the Middle East, it could make oil shipments riskier and more expensive, affecting fuel prices and shipping costs. Companies that make military gear might get more orders.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"What's in Reagan advert that's caused US-Canada trade talks collapse?",
+    "description":"Comparing the controversial advert quoting Ronald Reagan on tariffs with his original address.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/clyz1e201r8o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T12:11:52",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Materials"
+    ],
+    "affected_companies":[
+      "Ford",
+      "General Motors",
+      "Boeing",
+      "Alcoa"
+    ],
+    "reasoning_chain":"US-Canada trade talks collapse → Potential tariffs on goods → Increased costs for cross-border supply chains → Higher prices for automotive and aerospace parts → Reduced competitiveness for manufacturers → Lower profit margins",
+    "impact_direction":"negative",
+    "layman_explanation":"If trade talks fail, cars and planes made with parts from both countries could get more expensive, squeezing profits for companies like Ford and Boeing.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"South Korea's fishermen keep dying. Is climate change to blame?",
+    "description":"An increase in deadly incidents has been partly caused by climate change, an inquiry found.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cvg924nrgd3o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-23T22:10:11",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Food & Beverage"
+    ],
+    "affected_companies":[
+      "Nissui",
+      "Maruha Nichiro",
+      "Thai Union Group"
+    ],
+    "reasoning_chain":"Climate change → South Korean fishing deaths → Reduced fishing workforce and catch volumes → Global seafood supply constraints → Higher seafood prices → Cost increases for seafood processors and retailers",
+    "impact_direction":"negative",
+    "layman_explanation":"If fewer fishermen can safely work due to climate issues, your sushi and frozen fish might get more expensive as seafood becomes harder to catch and supply drops.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Watch: UN official says Gaza ruins 'like Hiroshima'",
+    "description":"Humanitarian chief Tom Fletcher talk to the BBC about scenes of despair he witnessed on a recent trip to the costal enclave.",
+    "link":"https:\/\/www.bbc.com\/news\/videos\/cd9klvdeg2no?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T08:14:18",
+    "fetched_at":"2025-10-24T22:08:16.321628",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Humanitarian Services"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon",
+      "BP",
+      "ExxonMobil"
+    ],
+    "reasoning_chain":"UN official compares Gaza destruction to Hiroshima → Heightened geopolitical tensions in Middle East → Potential for conflict escalation → Increased military spending and oil supply disruptions → Defense contractors benefit; energy prices volatile",
+    "impact_direction":"mixed",
+    "layman_explanation":"When tensions rise in the Middle East, it can make oil prices jump and lead to more military contracts, affecting companies like BP and Lockheed Martin.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Ivorians protest ‘flawed and rigged’ system as pivotal election looms",
+    "description":"Civil society and opposition urge shutdowns and boycotts as Alassane Ouattara seeks fourth term in presidential polls.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/10\/24\/ivorians-protest-flawed-and-rigged-system-as-pivotal-election-looms?traffic_source=rss",
+    "published":"2025-10-24T13:20:11",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Commodities",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "Nestle",
+      "Cargill",
+      "Olam International"
+    ],
+    "reasoning_chain":"Political unrest in Ivory Coast → Potential disruption to cocoa farming and exports → Ivory Coast supplies ~40% of global cocoa → Cocoa prices could spike → Higher input costs for chocolate and confectionery makers → May lead to price hikes or margin pressure",
+    "impact_direction":"negative",
+    "layman_explanation":"Your chocolate bars might get more expensive—protests in Ivory Coast could disrupt cocoa supplies, driving up costs for companies that make chocolate and sweets.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"High stakes for Javier Milei as midterm elections loom in Argentina",
+    "description":"The midterms are set to serve as a referendum on President Milei&#039;s economic policy. But will scandals scuttle his goals?",
+    "link":"https:\/\/www.aljazeera.com\/news\/longform\/2025\/10\/24\/high-stakes-for-javier-milei-as-midterm-elections-loom-in-argentina?traffic_source=rss",
+    "published":"2025-10-24T13:18:32",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Commodities",
+      "Financials",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "MercadoLibre",
+      "YPF",
+      "Arcos Dorados"
+    ],
+    "reasoning_chain":"Midterm elections in Argentina → Potential policy shift if Milei loses support → Uncertainty over deregulation and spending cuts → Argentine peso volatility and inflation concerns → Impact on commodity exports (soybeans, beef) → Reduced consumer spending affects retail and food chains",
+    "impact_direction":"negative",
+    "layman_explanation":"If Argentina's elections shake confidence in the government's plans, it could make the country's money less stable, affecting prices for things like soy and beef, and hurting local businesses and spending.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Freed Palestinian mother recounts torture in Israeli prison",
+    "description":"Mervat Sarhan has returned to Gaza after nearly five months in Israeli detention, where she says she endured abuse.",
+    "link":"https:\/\/www.aljazeera.com\/video\/newsfeed\/2025\/10\/24\/freed-palestinian-mother-recounts-torture-in-israeli-prison?traffic_source=rss",
+    "published":"2025-10-24T13:14:04",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Coca-Cola"
+    ],
+    "reasoning_chain":"Palestinian-Israeli tensions escalate → Risk of wider Middle East conflict → Oil supply disruptions possible → Higher oil prices → Increased costs for energy companies and transport → Defense spending may rise → Consumer goods companies face higher input costs",
+    "impact_direction":"negative",
+    "layman_explanation":"If tensions in the Middle East grow, it could make oil more expensive, raising costs for companies that use a lot of fuel or ship goods, and defense contractors might see more business.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Can Israel annex the West Bank if the US says no?",
+    "description":"One day after the Israeli parliament votes to annex the West Bank, Donald Trump declares he will forbid it.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/10\/24\/can-israel-annex-the-west-bank-if-the-us-says-no?traffic_source=rss",
+    "published":"2025-10-24T13:12:31",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Aerospace"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Boeing"
+    ],
+    "reasoning_chain":"US-Israel tension over West Bank annexation → Potential for regional instability → Heightened risk to Middle East oil transport routes → Oil prices may rise due to supply concerns → Increased costs for energy companies and airlines → Defense contractors could see demand for security systems and military equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tensions rise in the Middle East, it could make oil shipments riskier and more expensive, potentially raising fuel costs for airlines and energy companies, while defense firms might get more orders for security and military gear.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Israeli strikes in southern Lebanon kill two in latest truce violation",
+    "description":"Security source tells Al Jazeera Israeli drone fires missile directly at a car, causing vehicle to catch fire.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/10\/24\/israeli-strikes-in-southern-lebanon-kill-two-in-latest-truce-violation?traffic_source=rss",
+    "published":"2025-10-24T13:08:13",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "United Parcel Service"
+    ],
+    "reasoning_chain":"Israeli-Lebanon conflict escalation → Heightened Middle East tensions → Potential disruption to oil shipping routes → Oil prices may rise → Increased costs for energy companies and transport firms → Defense contractors could see order changes due to regional military activity",
+    "impact_direction":"mixed",
+    "layman_explanation":"Fighting in the Middle East might make gas prices go up if it affects oil shipments, which could raise costs for delivery companies and benefit defense manufacturers if military spending increases.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Knesset bill to annex occupied West Bank “a symbolic move”",
+    "description":"Walid Habbas on the Knesset’s bid to annex the occupied West Bank, as Israel’s control increasingly resembles full contr",
+    "link":"https:\/\/www.aljazeera.com\/video\/quotable\/2025\/10\/24\/knesset-bill-to-annex-occupied-west-bank-a-symbolic?traffic_source=rss",
+    "published":"2025-10-24T12:53:13",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Maersk"
+    ],
+    "reasoning_chain":"Knesset annexation bill escalates Middle East tensions → Risk of regional conflict increases → Potential disruption to oil shipping lanes in Strait of Hormuz → Global oil prices rise → Higher fuel costs for transportation companies like Maersk → Defense contractors like Lockheed Martin may see increased demand for military equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tensions rise in the Middle East, it could make oil shipments riskier and more expensive, pushing up gas prices and shipping costs. Defense companies might get more orders for military gear.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Why has Trump ended trade talks with Canada over a Reagan advertisement?",
+    "description":"A Canadian state wants to swamp US TV networks with a commercial showing Ronald Reagan opposing tariffs.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/10\/24\/why-has-trump-ended-trade-talks-with-canada-over-a-reagan-advertisement?traffic_source=rss",
+    "published":"2025-10-24T12:13:40",
+    "fetched_at":"2025-10-24T22:08:17.293062",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "General Motors",
+      "Ford",
+      "Maple Leaf Foods"
+    ],
+    "reasoning_chain":"Trump ends trade talks with Canada → Potential escalation in US-Canada trade tensions → Risk of tariffs on cross-border goods → Increased costs for auto parts and food imports → Supply chain disruptions for automakers and food producers → Possible price increases or margin pressures",
+    "impact_direction":"negative",
+    "layman_explanation":"If trade talks fall apart, things like cars and food from Canada could get more expensive, hitting companies that rely on cross-border supplies.",
+    "confidence_level":"medium"
+  }
+]

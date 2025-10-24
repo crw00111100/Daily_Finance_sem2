@@ -1,0 +1,71 @@
+{
+  "rss_feeds": {
+    "general_news": [
+      {
+        "name": "BBC World",
+        "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+        "category": "world",
+        "language": "en"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "category": "world",
+        "language": "en"
+      }
+    ],
+    "regional": [
+      {
+        "name": "BBC Asia",
+        "url": "http://feeds.bbci.co.uk/news/world/asia/rss.xml",
+        "category": "asia",
+        "language": "en"
+      },
+      {
+        "name": "BBC Latin America",
+        "url": "http://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+        "category": "latin_america",
+        "language": "en"
+      },
+      {
+        "name": "BBC Europe",
+        "url": "http://feeds.bbci.co.uk/news/world/europe/rss.xml",
+        "category": "europe",
+        "language": "en"
+      }
+    ],
+    "specialized": [
+      {
+        "name": "BBC Science",
+        "url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+        "category": "science",
+        "language": "en"
+      }
+    ]
+  },
+  
+  "filters": {
+    "keywords_high_impact": [
+      "stock market", "shares", "earnings", "profit", "loss",
+      "interest rate", "inflation", "GDP", "unemployment",
+      "central bank", "federal reserve", "fed", "ECB",
+      "merger", "acquisition", "IPO", "bankruptcy",
+      "oil price", "commodity", "supply chain", "shortage",
+      "recession", "economic growth", "trade war"
+    ],
+    
+    "keywords_interesting_connections": [
+      "weather", "climate", "drought", "flood", "hurricane",
+      "election", "political crisis", "war", "conflict",
+      "strike", "protest", "regulation", "ban",
+      "technology", "AI", "breakthrough", "innovation",
+      "health", "pandemic", "disease"
+    ],
+    
+    "company_keywords": [
+      "Apple", "Microsoft", "Amazon", "Google", "Meta",
+      "Tesla", "Nvidia", "Starbucks", "Nike", "Coca-Cola",
+      "ExxonMobil", "Shell", "BP", "Nestle", "Unilever"
+    ]
+  }
+}

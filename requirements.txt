@@ -1,0 +1,26 @@
+# core dependencies
+feedparser==6.0.10
+requests==2.31.0
+pandas==2.1.3
+python-dotenv==1.0.0
+
+# AI APIs
+openai==2.6.0
+
+# data parsing
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# tools
+python-dateutil==2.8.2
+tqdm==4.66.1
+
+# selective
+# transformers
+# torch
+
+# database
+# sqlite3  # no need to install
+
+# task scheduling (later)
+# APScheduler==3.10.4
