@@ -1,0 +1,162 @@
+{
+  "date": "2025-10-25",
+  "generated_at": "2025-10-25T00:21:43.687365",
+  "podcast_url": "/podcasts/podcast_2025-10-25.mp3",
+  "podcast_duration": "15:00",
+  "total_stories": 5,
+  "stories": [
+    {
+      "id": 1,
+      "rank": 1,
+      "title": "Canada will restart trade talks when 'Americans are ready', says Carney",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/cdjrlmd4pmeo?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T14:55:12",
+      "category": "world",
+      "reasoning_chain": "Canada-US trade talks restart delay → Uncertainty in cross-border supply chains → Potential for tariffs or trade barriers → Higher costs for auto parts and agricultural goods → Logistics companies face shipment delays → Industrial and consumer goods companies see margin pressure",
+      "layman_explanation": "If Canada and the U.S. keep delaying trade talks, things like car parts and food could get more expensive to move across the border, affecting companies that rely on smooth trade between the two countries.",
+      "affected_companies": [
+        "Canadian National Railway",
+        "Canadian Pacific Kansas City",
+        "General Motors",
+        "Ford"
+      ],
+      "affected_sectors": [
+        "Consumer Staples",
+        "Industrials",
+        "Materials"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 8.4,
+        "relevance": 7.5,
+        "novelty": 10.0,
+        "impact": 7.9,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 2,
+      "rank": 2,
+      "title": "Rubio says lots of countries willing to join Gaza security force",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/cn0gwn491dwo?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T15:58:43",
+      "category": "world",
+      "reasoning_chain": "Gaza security force proposal → Potential escalation in Middle East tensions → Risk of conflict disrupting oil shipping lanes → Higher oil prices possible → Increased costs for energy companies and transport firms → Defense contractors may see demand for security-related contracts",
+      "layman_explanation": "If tensions rise in the Middle East over this security force, it could make oil shipments riskier and more expensive, affecting fuel prices and shipping costs, while defense companies might get more business.",
+      "affected_companies": [
+        "ExxonMobil",
+        "Lockheed Martin",
+        "Maersk"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Defense",
+        "Transportation"
+      ],
+      "impact_direction": "mixed",
+      "scores": {
+        "total": 8.05,
+        "relevance": 6.5,
+        "novelty": 10.0,
+        "impact": 7.9,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 3,
+      "rank": 3,
+      "title": "Gaza doctors struggle to investigate 'signs of torture' on unnamed dead returned by Israel",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c4gz3r46e37o?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T05:02:31",
+      "category": "world",
+      "reasoning_chain": "Gaza conflict escalates → Regional instability increases → Risk of broader Middle East tensions → Oil supply disruption fears → Higher crude prices → Energy sector volatility and transport costs rise → Defense spending scrutiny may affect contractors",
+      "layman_explanation": "If tensions in the Middle East grow, it could make oil prices jump, leading to higher costs for shipping and fuel, and might shift government spending toward defense.",
+      "affected_companies": [
+        "ExxonMobil",
+        "Lockheed Martin",
+        "Maersk"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Defense",
+        "Transportation"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 7.85,
+        "relevance": 6.5,
+        "novelty": 10.0,
+        "impact": 7.9,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 4,
+      "rank": 4,
+      "title": "US strikes another alleged drug boat in Caribbean",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c891gzx7xn4o?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T14:56:32",
+      "category": "world",
+      "reasoning_chain": "US strikes on drug cartels in Caribbean → Disruption to illicit drug supply chains → Potential increase in prescription drug demand or prices → Higher sales for pharmacies and drugmakers → Possible regulatory scrutiny affecting healthcare stocks",
+      "layman_explanation": "When the military targets drug shipments, it could make some medicines harder to get or more expensive, affecting stores like Walgreens and companies that make drugs.",
+      "affected_companies": [
+        "Walgreens Boots Alliance",
+        "CVS Health",
+        "Johnson & Johnson"
+      ],
+      "affected_sectors": [
+        "Consumer Staples",
+        "Healthcare"
+      ],
+      "impact_direction": "mixed",
+      "scores": {
+        "total": 7.7,
+        "relevance": 6.5,
+        "novelty": 9.5,
+        "impact": 7.1,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 5,
+      "rank": 5,
+      "title": "NBA stars and mafia among dozens arrested in illegal gambling crackdown",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/cvgmpp3x5x5o?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T05:34:26",
+      "category": "world",
+      "reasoning_chain": "NBA gambling scandal → Increased regulatory scrutiny on sports betting → Potential for stricter laws or penalties → Reduced user engagement and revenue for legal betting platforms → Negative sentiment for sports media and entertainment companies tied to betting",
+      "layman_explanation": "When big names get caught in gambling scandals, it can make lawmakers crack down harder on sports betting apps and casinos, which might mean fewer people using them and lower profits for companies like DraftKings or MGM.",
+      "affected_companies": [
+        "DraftKings",
+        "FanDuel",
+        "MGM Resorts",
+        "Penn National Gaming",
+        "Disney"
+      ],
+      "affected_sectors": [
+        "Consumer Discretionary",
+        "Technology",
+        "Financials"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 7.67,
+        "relevance": 6.5,
+        "novelty": 9.0,
+        "impact": 8.4,
+        "timeliness": 6.0
+      }
+    }
+  ],
+  "statistics": {
+    "average_score": 7.934000000000002,
+    "top_story_score": 8.4,
+    "total_companies": 15,
+    "total_sectors": 10
+  }
+}

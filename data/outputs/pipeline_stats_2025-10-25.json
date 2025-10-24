@@ -1,0 +1,52 @@
+{
+  "start_time": "2025-10-25T00:20:15.400516",
+  "date": "2025-10-25",
+  "steps_completed": [
+    "step1_fetch_news",
+    "step2_analyze_news",
+    "step3_rank_stories",
+    "step4_generate_reports"
+  ],
+  "errors": [],
+  "step1_news_count": 10,
+  "step1_file": "data\\raw\\news_raw_20251025_002025.json",
+  "step2_analyzed_count": 10,
+  "step2_relevant_count": 5,
+  "step2_relevance_rate": "50.0%",
+  "step3_ranked_count": 5,
+  "step3_file": "data\\processed\\ranked_stories_20251025_002143.json",
+  "step3_stats": {
+    "total_stories": 5,
+    "date": "2025-10-25",
+    "average_scores": {
+      "relevance": 6.7,
+      "novelty": 9.7,
+      "impact": 7.840000000000001,
+      "timeliness": 7.2,
+      "total": 7.934000000000002
+    },
+    "top_story": {
+      "title": "Canada will restart trade talks when 'Americans are ready', says Carney",
+      "score": 8.4,
+      "companies": [
+        "Canadian National Railway",
+        "Canadian Pacific Kansas City",
+        "General Motors",
+        "Ford"
+      ]
+    },
+    "categories_distribution": {
+      "world": 5
+    },
+    "total_companies": 15
+  },
+  "step4_files": {
+    "markdown": "data\\outputs\\daily_report_2025-10-25.md",
+    "website_json": "data\\outputs\\daily_data_2025-10-25.json",
+    "email_html": "data\\outputs\\email_content_2025-10-25.html",
+    "source_urls_txt": "data\\outputs\\source_urls_2025-10-25.txt"
+  },
+  "end_time": "2025-10-25T00:21:43.698645",
+  "duration_seconds": 88.298129,
+  "duration_formatted": "1m 28s"
+}

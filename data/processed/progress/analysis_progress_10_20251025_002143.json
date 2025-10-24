@@ -1,0 +1,129 @@
+[
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Gaza doctors struggle to investigate 'signs of torture' on unnamed dead returned by Israel",
+    "description":"Photographs show bodies with multiple signs of injury and wrists tied behind their backs.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c4gz3r46e37o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T05:02:31",
+    "fetched_at":"2025-10-25T00:20:17.967293",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Maersk"
+    ],
+    "reasoning_chain":"Gaza conflict escalates → Regional instability increases → Risk of broader Middle East tensions → Oil supply disruption fears → Higher crude prices → Energy sector volatility and transport costs rise → Defense spending scrutiny may affect contractors",
+    "impact_direction":"negative",
+    "layman_explanation":"If tensions in the Middle East grow, it could make oil prices jump, leading to higher costs for shipping and fuel, and might shift government spending toward defense.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Canada will restart trade talks when 'Americans are ready', says Carney",
+    "description":"President Trump abruptly ended negotiations over an advert that used Ronald Reagan speaking negatively about tariffs.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cdjrlmd4pmeo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T14:55:12",
+    "fetched_at":"2025-10-25T00:20:17.967293",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Materials"
+    ],
+    "affected_companies":[
+      "Canadian National Railway",
+      "Canadian Pacific Kansas City",
+      "General Motors",
+      "Ford"
+    ],
+    "reasoning_chain":"Canada-US trade talks restart delay → Uncertainty in cross-border supply chains → Potential for tariffs or trade barriers → Higher costs for auto parts and agricultural goods → Logistics companies face shipment delays → Industrial and consumer goods companies see margin pressure",
+    "impact_direction":"negative",
+    "layman_explanation":"If Canada and the U.S. keep delaying trade talks, things like car parts and food could get more expensive to move across the border, affecting companies that rely on smooth trade between the two countries.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"NBA stars and mafia among dozens arrested in illegal gambling crackdown",
+    "description":"It follows a sweeping FBI investigation into illegal sports betting and rigged, mafia-linked poker games.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cvgmpp3x5x5o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T05:34:26",
+    "fetched_at":"2025-10-25T00:20:17.967293",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Technology",
+      "Financials"
+    ],
+    "affected_companies":[
+      "DraftKings",
+      "FanDuel",
+      "MGM Resorts",
+      "Penn National Gaming",
+      "Disney"
+    ],
+    "reasoning_chain":"NBA gambling scandal → Increased regulatory scrutiny on sports betting → Potential for stricter laws or penalties → Reduced user engagement and revenue for legal betting platforms → Negative sentiment for sports media and entertainment companies tied to betting",
+    "impact_direction":"negative",
+    "layman_explanation":"When big names get caught in gambling scandals, it can make lawmakers crack down harder on sports betting apps and casinos, which might mean fewer people using them and lower profits for companies like DraftKings or MGM.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"US strikes another alleged drug boat in Caribbean",
+    "description":"Defence Secretary Pete Hegseth said the tenth strike in the region targeted the Tren de Aragua cartel.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c891gzx7xn4o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T14:56:32",
+    "fetched_at":"2025-10-25T00:20:17.967293",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Healthcare"
+    ],
+    "affected_companies":[
+      "Walgreens Boots Alliance",
+      "CVS Health",
+      "Johnson & Johnson"
+    ],
+    "reasoning_chain":"US strikes on drug cartels in Caribbean → Disruption to illicit drug supply chains → Potential increase in prescription drug demand or prices → Higher sales for pharmacies and drugmakers → Possible regulatory scrutiny affecting healthcare stocks",
+    "impact_direction":"mixed",
+    "layman_explanation":"When the military targets drug shipments, it could make some medicines harder to get or more expensive, affecting stores like Walgreens and companies that make drugs.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Rubio says lots of countries willing to join Gaza security force",
+    "description":"The US secretary of state says Israel must be comfortable with participants, but it is unclear how such a force could be deployed without an understanding with Hamas.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cn0gwn491dwo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-10-24T15:58:43",
+    "fetched_at":"2025-10-25T00:20:17.967293",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Maersk"
+    ],
+    "reasoning_chain":"Gaza security force proposal → Potential escalation in Middle East tensions → Risk of conflict disrupting oil shipping lanes → Higher oil prices possible → Increased costs for energy companies and transport firms → Defense contractors may see demand for security-related contracts",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tensions rise in the Middle East over this security force, it could make oil shipments riskier and more expensive, affecting fuel prices and shipping costs, while defense companies might get more business.",
+    "confidence_level":"medium"
+  }
+]
