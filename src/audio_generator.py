@@ -27,9 +27,9 @@ class PodcastGenerator:
 
     def generate_script(self, ranked_df: pd.DataFrame, date: str) -> str:
         """
-        Generate a conversational podcast script
+        Generate a solo podcast script
 
-        Use AI to create a dialogue between two hosts
+        Use AI to create an engaging monologue
         """
         logger.info(f"🎙️ Generating podcast script for {date}...")
 
@@ -44,31 +44,32 @@ Layman explanation: {story.get('layman_explanation', '')}
 """
             stories_summary.append(summary)
 
-        prompt = f"""You are a professional financial podcast scriptwriter. Please create a 15-20 minute conversational podcast script based on the following {len(ranked_df)} stories.
+        prompt = f"""You are a professional financial podcast host. Please create a 15-20 minute solo podcast script based on the following {len(ranked_df)} stories.
 
 Requirements:
-1. Two hosts: Alex (male, analytical) and Sarah (female, curious)
-2. Natural dialogue style, questions and answers, lively and fun
+1. Solo host format - engaging, friendly, conversational tone
+2. Speak directly to the audience using "you" and "we"
 3. 3-4 minutes discussion per story
-4. Include opening and closing remarks
-5. Explain complex concepts in simple language
-6. Add light analogies and examples where appropriate
+4. Include warm opening and memorable closing
+5. Explain complex concepts in simple, everyday language
+6. Use relatable analogies and real-world examples
+7. Add occasional rhetorical questions to engage listeners
+8. Natural transitions between stories
 
 Today's stories:
 {''.join(stories_summary)}
 
-Script format:
-Alex: [opening]
-Sarah: [response]
-...
+Script format (direct speech, no speaker labels):
+Hello everyone, welcome to Daily Finance Podcast...
+[continue with natural flow]
 
-Please generate the script directly, no additional explanations.
+Please generate the script directly in first person, as if you're speaking to listeners. No additional explanations or formatting.
 """
 
         response = self.client.chat.completions.create(
             model="gpt-4",
             messages=[
-                {"role": "system", "content": "You are a professional podcast scriptwriter who excels at creating engaging and easy-to-understand financial dialogues."},
+                {"role": "system", "content": "You are a warm, engaging podcast host who excels at making financial topics accessible and interesting to everyday listeners."},
                 {"role": "user", "content": prompt}
             ],
             temperature=0.8,
@@ -82,7 +83,7 @@ Please generate the script directly, no additional explanations.
         return script
 
     def text_to_speech(self, script: str, output_path: Path,
-                       voice: str = "alloy") -> Path:
+                       voice: str = "nova") -> Path:
         """
         Convert script to audio using OpenAI TTS
 
