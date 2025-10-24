@@ -1,35 +1,26 @@
 @echo off
 REM ============================================================
-REM Daily Finance - One-click automation script
+REM Daily Finance - Full Automation (includes Git push)
 REM ============================================================
 
 echo ============================================================
-echo Daily Finance - Master Pipeline
+echo Daily Finance - Master Pipeline with Git Push
 echo ============================================================
 echo.
 
-REM Switch to the directory where the script is located
+REM Switch to the directory where this script is located
 cd /d "%~dp0"
 
-echo [Running] Master Pipeline...
-echo.
-echo This will:
-echo   1. Generate daily news analysis
-echo   2. Create AI podcast audio
-echo   3. Sync to frontend
-echo   4. Auto-deploy to website
-echo   5. Clean up old files (7+ days)
-echo.
-echo Estimated time: 20-25 minutes
+echo [Step 1/2] Running Pipeline...
 echo.
 
-REM Run Master Pipeline
+REM Run Master Pipeline (no auto-push)
 python scripts\master_pipeline.py
 
 if errorlevel 1 (
     echo.
     echo ============================================================
-echo Failed!
+    echo Pipeline Failed!
     echo ============================================================
     pause
     exit /b 1
@@ -37,6 +28,48 @@ echo Failed!
 
 echo.
 echo ============================================================
-echo Complete!
+echo [Step 2/2] Pushing to GitHub...
 echo ============================================================
+echo.
+
+REM Change to frontend directory
+cd ..\Daily_Finance_Podcast
+
+REM Check if there are any changes
+git status --short > nul 2>&1
+if errorlevel 1 (
+    echo Git repository not found!
+    pause
+    exit /b 1
+)
+
+REM Git operations
+echo Adding files...
+git add public/
+
+echo Committing...
+git commit -m "Update daily content for %date:~0,10%"
+
+if errorlevel 1 (
+    echo No changes to commit
+) else (
+    echo Pushing to GitHub...
+    git push
+    
+    if errorlevel 1 (
+        echo.
+        echo Failed to push! Check your network and Git credentials.
+        pause
+        exit /b 1
+    )
+    
+    echo.
+    echo ============================================================
+    echo Success!
+    echo ============================================================
+    echo.
+    echo Website will update in ~30 seconds
+)
+
+echo.
 pause
