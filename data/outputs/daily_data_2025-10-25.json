@@ -1,25 +1,149 @@
 {
   "date": "2025-10-25",
-  "generated_at": "2025-10-25T00:21:43.687365",
+  "generated_at": "2025-10-25T01:30:59.932339",
   "podcast_url": "/podcasts/podcast_2025-10-25.mp3",
   "podcast_duration": "15:00",
-  "total_stories": 5,
+  "total_stories": 7,
   "stories": [
     {
       "id": 1,
       "rank": 1,
+      "title": "US consumer prices rise less than expected before Fed decision",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2025/10/24/us-consumer-prices-rise-less-than-expected-before-fed-decision?traffic_source=rss",
+      "published": "2025-10-24T16:15:47",
+      "category": "world",
+      "reasoning_chain": "US consumer price rise driven by petrol → Petrol prices surge due to supply constraints or demand spikes → Higher fuel costs for transportation and logistics → Increased operating expenses for airlines and automakers → Potential pass-through to consumer goods prices or margin pressures",
+      "layman_explanation": "Higher petrol prices mean it costs more to fill up your car and fly on vacation, which could lead to pricier tickets and goods as companies adjust to rising fuel bills.",
+      "affected_companies": [
+        "ExxonMobil",
+        "Chevron",
+        "Delta Air Lines",
+        "United Airlines",
+        "Ford",
+        "General Motors"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Transportation",
+        "Consumer Discretionary"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 9.0,
+        "relevance": 9.0,
+        "novelty": 9.0,
+        "impact": 9.4,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 2,
+      "rank": 2,
+      "title": "Bosch warns production at risk as Nexperia dispute hits auto suppliers",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2025/10/24/bosch-warns-production-at-risk-as-nexperia-dispute-hits-auto-suppliers?traffic_source=rss",
+      "published": "2025-10-24T16:24:51",
+      "category": "world",
+      "reasoning_chain": "China bans Nexperia exports → Auto parts shortages for carmakers → Production delays for major automakers → Increased costs and lower sales → Ripple effects on semiconductor suppliers as demand shifts → Potential price increases for chips",
+      "layman_explanation": "Your next car might take longer to arrive or cost more—a ban on key electronic parts from China could slow down car production for companies like Toyota and Tesla, affecting their ability to meet demand.",
+      "affected_companies": [
+        "Tesla",
+        "Toyota",
+        "Ford",
+        "NXP Semiconductors",
+        "Infineon"
+      ],
+      "affected_sectors": [
+        "Automotive",
+        "Technology",
+        "Semiconductors"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 8.83,
+        "relevance": 8.0,
+        "novelty": 10.0,
+        "impact": 8.9,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 3,
+      "rank": 3,
+      "title": "Trump will meet Xi in South Korea, says White House",
+      "source": "BBC Asia",
+      "source_url": "https://www.bbc.com/news/articles/cjw9vy19qvgo?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T05:00:38",
+      "category": "asia",
+      "reasoning_chain": "Trump-Xi meeting in South Korea → Potential easing of US-China trade tensions → Tariff reductions on Chinese imports → Lower production costs for US companies sourcing from China → Improved margins for tech and manufacturing firms → Possible energy cooperation affecting oil markets",
+      "layman_explanation": "When leaders of big countries meet, it can mean cheaper prices for things like phones and cars because they might agree to lower taxes on goods traded between them, helping companies that make these products.",
+      "affected_companies": [
+        "Apple",
+        "Tesla",
+        "Boeing",
+        "ExxonMobil"
+      ],
+      "affected_sectors": [
+        "Technology",
+        "Manufacturing",
+        "Energy"
+      ],
+      "impact_direction": "positive",
+      "scores": {
+        "total": 8.75,
+        "relevance": 8.0,
+        "novelty": 10.0,
+        "impact": 9.4,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 4,
+      "rank": 4,
+      "title": "Terror-free Turkiye: A homegrown peace reshaping the region",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/opinions/2025/10/24/terror-free-turkiye-a-homegrown-peace-reshaping-the-region?traffic_source=rss",
+      "published": "2025-10-24T11:46:45",
+      "category": "world",
+      "reasoning_chain": "PKK dissolution in Turkiye → Improved regional stability → Enhanced energy transport security → Increased oil/gas flows from Caspian/Middle East → Lower risk premiums on energy prices → Boost for energy firms and infrastructure projects → Higher demand for industrial equipment and aircraft for regional trade",
+      "layman_explanation": "Peace in Turkiye could make it safer to move oil and gas through the region, potentially lowering fuel costs and helping companies that build pipelines or sell planes for trade routes.",
+      "affected_companies": [
+        "BP",
+        "Shell",
+        "Boeing",
+        "Airbus",
+        "Caterpillar"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Industrials",
+        "Materials"
+      ],
+      "impact_direction": "positive",
+      "scores": {
+        "total": 8.57,
+        "relevance": 7.5,
+        "novelty": 10.0,
+        "impact": 9.4,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 5,
+      "rank": 5,
       "title": "Canada will restart trade talks when 'Americans are ready', says Carney",
       "source": "BBC World",
       "source_url": "https://www.bbc.com/news/articles/cdjrlmd4pmeo?at_medium=RSS&at_campaign=rss",
       "published": "2025-10-24T14:55:12",
       "category": "world",
-      "reasoning_chain": "Canada-US trade talks restart delay → Uncertainty in cross-border supply chains → Potential for tariffs or trade barriers → Higher costs for auto parts and agricultural goods → Logistics companies face shipment delays → Industrial and consumer goods companies see margin pressure",
-      "layman_explanation": "If Canada and the U.S. keep delaying trade talks, things like car parts and food could get more expensive to move across the border, affecting companies that rely on smooth trade between the two countries.",
+      "reasoning_chain": "Canada-U.S. trade talks halted → Uncertainty in cross-border supply chains → Auto parts and vehicle shipments delayed → Increased costs for manufacturers like GM and Ford → Potential production slowdowns → Rail and transport companies like Canadian National see reduced volumes",
+      "layman_explanation": "If Canada and the U.S. stop talking trade, it could mean delays and higher costs for things like cars and parts moving between the two countries, which might slow down factories and raise prices for buyers.",
       "affected_companies": [
-        "Canadian National Railway",
-        "Canadian Pacific Kansas City",
         "General Motors",
-        "Ford"
+        "Ford",
+        "Bombardier",
+        "Canadian National Railway"
       ],
       "affected_sectors": [
         "Consumer Staples",
@@ -36,127 +160,69 @@
       }
     },
     {
-      "id": 2,
-      "rank": 2,
-      "title": "Rubio says lots of countries willing to join Gaza security force",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.com/news/articles/cn0gwn491dwo?at_medium=RSS&at_campaign=rss",
-      "published": "2025-10-24T15:58:43",
+      "id": 6,
+      "rank": 6,
+      "title": "Four killed as man detonates explosive device at Ukraine train station",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2025/10/24/four-killed-as-man-detonates-explosive-device-at-ukraine-train-station?traffic_source=rss",
+      "published": "2025-10-24T14:56:03",
       "category": "world",
-      "reasoning_chain": "Gaza security force proposal → Potential escalation in Middle East tensions → Risk of conflict disrupting oil shipping lanes → Higher oil prices possible → Increased costs for energy companies and transport firms → Defense contractors may see demand for security-related contracts",
-      "layman_explanation": "If tensions rise in the Middle East over this security force, it could make oil shipments riskier and more expensive, affecting fuel prices and shipping costs, while defense companies might get more business.",
+      "reasoning_chain": "Explosion at Ukraine train station → Heightened security concerns in Eastern Europe → Potential disruption to rail freight routes → Increased shipping costs and delays for energy goods → Higher demand for alternative transport and defense surveillance → Energy and defense firms may see volatility",
+      "layman_explanation": "This incident could make it costlier and slower to move goods like fuel through the region, affecting companies that rely on smooth transport and boosting those in security.",
       "affected_companies": [
         "ExxonMobil",
         "Lockheed Martin",
-        "Maersk"
+        "Deutsche Bahn"
       ],
       "affected_sectors": [
         "Energy",
-        "Defense",
-        "Transportation"
+        "Transportation",
+        "Defense"
       ],
-      "impact_direction": "mixed",
+      "impact_direction": "negative",
       "scores": {
-        "total": 8.05,
-        "relevance": 6.5,
+        "total": 8.4,
+        "relevance": 7.5,
         "novelty": 10.0,
         "impact": 7.9,
         "timeliness": 8.0
       }
     },
     {
-      "id": 3,
-      "rank": 3,
-      "title": "Gaza doctors struggle to investigate 'signs of torture' on unnamed dead returned by Israel",
+      "id": 7,
+      "rank": 7,
+      "title": "What's in Reagan advert that's caused US-Canada trade talks collapse?",
       "source": "BBC World",
-      "source_url": "https://www.bbc.com/news/articles/c4gz3r46e37o?at_medium=RSS&at_campaign=rss",
-      "published": "2025-10-24T05:02:31",
+      "source_url": "https://www.bbc.com/news/articles/clyz1e201r8o?at_medium=RSS&at_campaign=rss",
+      "published": "2025-10-24T12:11:52",
       "category": "world",
-      "reasoning_chain": "Gaza conflict escalates → Regional instability increases → Risk of broader Middle East tensions → Oil supply disruption fears → Higher crude prices → Energy sector volatility and transport costs rise → Defense spending scrutiny may affect contractors",
-      "layman_explanation": "If tensions in the Middle East grow, it could make oil prices jump, leading to higher costs for shipping and fuel, and might shift government spending toward defense.",
+      "reasoning_chain": "US-Canada trade talks collapse → Potential tariffs on cross-border goods → Increased costs for auto parts and machinery → Supply chain disruptions for manufacturers → Higher prices for vehicles and equipment → Reduced competitiveness in North American markets",
+      "layman_explanation": "If the US and Canada can't agree on trade, things like cars and machinery could get more expensive because of new taxes on goods moving between the two countries, hitting companies that rely on cross-border parts.",
       "affected_companies": [
-        "ExxonMobil",
-        "Lockheed Martin",
-        "Maersk"
-      ],
-      "affected_sectors": [
-        "Energy",
-        "Defense",
-        "Transportation"
-      ],
-      "impact_direction": "negative",
-      "scores": {
-        "total": 7.85,
-        "relevance": 6.5,
-        "novelty": 10.0,
-        "impact": 7.9,
-        "timeliness": 6.0
-      }
-    },
-    {
-      "id": 4,
-      "rank": 4,
-      "title": "US strikes another alleged drug boat in Caribbean",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.com/news/articles/c891gzx7xn4o?at_medium=RSS&at_campaign=rss",
-      "published": "2025-10-24T14:56:32",
-      "category": "world",
-      "reasoning_chain": "US strikes on drug cartels in Caribbean → Disruption to illicit drug supply chains → Potential increase in prescription drug demand or prices → Higher sales for pharmacies and drugmakers → Possible regulatory scrutiny affecting healthcare stocks",
-      "layman_explanation": "When the military targets drug shipments, it could make some medicines harder to get or more expensive, affecting stores like Walgreens and companies that make drugs.",
-      "affected_companies": [
-        "Walgreens Boots Alliance",
-        "CVS Health",
-        "Johnson & Johnson"
+        "General Motors",
+        "Ford",
+        "Bombardier",
+        "Caterpillar"
       ],
       "affected_sectors": [
         "Consumer Staples",
-        "Healthcare"
-      ],
-      "impact_direction": "mixed",
-      "scores": {
-        "total": 7.7,
-        "relevance": 6.5,
-        "novelty": 9.5,
-        "impact": 7.1,
-        "timeliness": 8.0
-      }
-    },
-    {
-      "id": 5,
-      "rank": 5,
-      "title": "NBA stars and mafia among dozens arrested in illegal gambling crackdown",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.com/news/articles/cvgmpp3x5x5o?at_medium=RSS&at_campaign=rss",
-      "published": "2025-10-24T05:34:26",
-      "category": "world",
-      "reasoning_chain": "NBA gambling scandal → Increased regulatory scrutiny on sports betting → Potential for stricter laws or penalties → Reduced user engagement and revenue for legal betting platforms → Negative sentiment for sports media and entertainment companies tied to betting",
-      "layman_explanation": "When big names get caught in gambling scandals, it can make lawmakers crack down harder on sports betting apps and casinos, which might mean fewer people using them and lower profits for companies like DraftKings or MGM.",
-      "affected_companies": [
-        "DraftKings",
-        "FanDuel",
-        "MGM Resorts",
-        "Penn National Gaming",
-        "Disney"
-      ],
-      "affected_sectors": [
-        "Consumer Discretionary",
-        "Technology",
-        "Financials"
+        "Industrials",
+        "Materials"
       ],
       "impact_direction": "negative",
       "scores": {
-        "total": 7.67,
-        "relevance": 6.5,
-        "novelty": 9.0,
-        "impact": 8.4,
+        "total": 8.38,
+        "relevance": 8.0,
+        "novelty": 10.0,
+        "impact": 7.9,
         "timeliness": 6.0
       }
     }
   ],
   "statistics": {
-    "average_score": 7.934000000000002,
-    "top_story_score": 8.4,
-    "total_companies": 15,
-    "total_sectors": 10
+    "average_score": 8.618571428571428,
+    "top_story_score": 9.0,
+    "total_companies": 20,
+    "total_sectors": 11
   }
 }
