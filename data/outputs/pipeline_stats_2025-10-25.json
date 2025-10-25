@@ -1,5 +1,5 @@
 {
-  "start_time": "2025-10-25T01:23:04.482822",
+  "start_time": "2025-10-25T02:05:52.409659",
   "date": "2025-10-25",
   "steps_completed": [
     "step1_fetch_news",
@@ -9,25 +9,25 @@
   ],
   "errors": [],
   "step1_news_count": 52,
-  "step1_file": "data\\raw\\news_raw_20251025_012314.json",
+  "step1_file": "data\\raw\\news_raw_20251025_020602.json",
   "step2_analyzed_count": 52,
-  "step2_relevant_count": 30,
-  "step2_relevance_rate": "57.7%",
+  "step2_relevant_count": 31,
+  "step2_relevance_rate": "59.6%",
   "step3_ranked_count": 7,
-  "step3_file": "data\\processed\\ranked_stories_20251025_013059.json",
+  "step3_file": "data\\processed\\ranked_stories_20251025_021236.json",
   "step3_stats": {
     "total_stories": 7,
     "date": "2025-10-25",
     "average_scores": {
-      "relevance": 7.928571428571429,
+      "relevance": 7.714285714285714,
       "novelty": 9.857142857142858,
-      "impact": 8.685714285714285,
-      "timeliness": 7.142857142857143,
-      "total": 8.618571428571428
+      "impact": 8.542857142857143,
+      "timeliness": 7.714285714285714,
+      "total": 8.564285714285715
     },
     "top_story": {
       "title": "US consumer prices rise less than expected before Fed decision",
-      "score": 9.0,
+      "score": 9.3,
       "companies": [
         "ExxonMobil",
         "Chevron",
@@ -41,7 +41,7 @@
       "world": 6,
       "asia": 1
     },
-    "total_companies": 20
+    "total_companies": 23
   },
   "step4_files": {
     "markdown": "data\\outputs\\daily_report_2025-10-25.md",
@@ -49,7 +49,7 @@
     "email_html": "data\\outputs\\email_content_2025-10-25.html",
     "source_urls_txt": "data\\outputs\\source_urls_2025-10-25.txt"
   },
-  "end_time": "2025-10-25T01:30:59.947446",
-  "duration_seconds": 475.464624,
-  "duration_formatted": "7m 55s"
+  "end_time": "2025-10-25T02:12:36.479853",
+  "duration_seconds": 404.070194,
+  "duration_formatted": "6m 44s"
 }
