@@ -1,0 +1,436 @@
+[
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump says he doubts US will go to war with Venezuela",
+    "description":"In the same interview, the US president suggests Nicolás Maduro's days as the South American country's leader are numbered.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c709rwxzx9yo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T07:09:13",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Materials",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Chevron",
+      "ExxonMobil",
+      "Valero Energy",
+      "Honeywell",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"Trump's statement reduces immediate war risk → Eases geopolitical tensions in Venezuela → Potential for gradual sanctions relief → Venezuelan oil exports could slowly increase → Global oil supply rises modestly → Oil prices face downward pressure → Energy companies' revenues may dip → Companies with Venezuelan operations or contracts see reduced uncertainty",
+    "impact_direction":"negative",
+    "layman_explanation":"If the U.S. isn't heading to war with Venezuela, it might mean more of their oil reaches the world market, which could lower gas prices and affect energy company profits.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Israel confirms Hamas returned bodies of three soldiers held hostage",
+    "description":"Authorities identify the remains handed over on Sunday, bringing to eight the number of hostages' bodies still to be found in Gaza.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c3ep044jz47o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T07:50:06",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Airlines"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Delta Air Lines"
+    ],
+    "reasoning_chain":"Israel-Hamas conflict escalation → Heightened Middle East tensions → Risk of supply disruptions in Strait of Hormuz → Oil prices rise → Higher fuel costs for airlines and energy companies → Defense spending may increase due to regional instability",
+    "impact_direction":"negative",
+    "layman_explanation":"If tensions in the Middle East rise, it could make oil more expensive, leading to pricier flights and higher costs for energy companies, while defense firms might see more business.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Nato 'will stand with Ukraine' to get long-lasting peace, senior official tells BBC",
+    "description":"Admiral Giuseppe Cavo Dragone tells the BBC the Russia-Ukraine war is bogged down, and it is \"almost time to sit and talk\".",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/czxng7kxnp9o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T20:34:19",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Defense",
+      "Energy",
+      "Agriculture"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon",
+      "ExxonMobil",
+      "Archer-Daniels-Midland"
+    ],
+    "reasoning_chain":"NATO official signals potential peace talks → Reduced geopolitical risk → Defense spending growth may slow → Defense contractors face order delays → Energy markets stabilize as supply fears ease → Agricultural exports from Ukraine could resume fully → Global grain supplies increase",
+    "impact_direction":"mixed",
+    "layman_explanation":"If peace talks progress, companies making weapons might see slower business, while gas prices could stabilize and bread might get cheaper as Ukrainian grain flows more freely.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"China intimidated UK university to ditch human rights research, documents show",
+    "description":"Sheffield Hallam University apologises to Professor Laura Murphy for restricting her academic freedom.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cq50j5vwny6o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T05:45:59",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":5.5,
+    "affected_sectors":[
+      "Education Services",
+      "Technology",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Pearson",
+      "IDP Education",
+      "Tencent",
+      "Alibaba"
+    ],
+    "reasoning_chain":"China pressures UK university on academic freedom → UK universities may reduce China collaborations → Fewer Chinese students in UK → Lower revenue for education services and student housing → Reduced demand for related tech and consumer services → Companies like Pearson (education materials) and IDP (student placement) affected",
+    "impact_direction":"negative",
+    "layman_explanation":"If UK universities pull back from China ties, fewer Chinese students might study abroad, hurting businesses that rely on them, from textbook publishers to student accommodation.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump tariffs head to Supreme Court in case eagerly awaited around the world",
+    "description":"The top US court will soon hear arguments on whether Trump's tariffs are legal, with major implications for presidential power.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cn4jyk9jyv3o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T01:13:26",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Materials"
+    ],
+    "affected_companies":[
+      "Walmart",
+      "Ford",
+      "Boeing",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"Supreme Court hears Trump tariffs case → Potential ruling on presidential trade authority → Could uphold tariffs on imports like steel, aluminum, and consumer goods → Higher costs for manufacturers using imported materials → Price increases for cars and machinery → Retailers face higher prices on imported goods → Consumer spending may shift",
+    "impact_direction":"negative",
+    "layman_explanation":"If the Supreme Court keeps tariffs in place, things like cars and everyday items from abroad could get more expensive, hitting companies that rely on imported parts and goods.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump tells military to prepare for 'action' against Islamist militants in Nigeria",
+    "description":"The US president says his threat is over killings of Christians - though experts say there is no evidence they are disproportionately targeted.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cev18jy21w7o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T17:12:06",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Commodities"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Shell",
+      "Lockheed Martin",
+      "Boeing"
+    ],
+    "reasoning_chain":"US military action in Nigeria → Potential disruption to Niger Delta oil operations → Nigeria's oil exports (2% of global supply) at risk → Global oil prices rise → Higher costs for energy companies and consumers → Defense contractors may see increased orders for equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"If the US gets involved militarily in Nigeria, it could mess with oil production there, making gas prices go up. Companies that make fighter jets and missiles might get more business too.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Staff shortages from government shutdown cause delays at US airports",
+    "description":"Half of major US airports are experiencing staff shortages and delays.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cm277455158o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T17:04:23",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Airlines",
+      "Hospitality",
+      "Logistics"
+    ],
+    "affected_companies":[
+      "Delta Air Lines",
+      "American Airlines",
+      "Marriott International",
+      "FedEx"
+    ],
+    "reasoning_chain":"Government shutdown → airport staff shortages → flight delays and cancellations → reduced passenger throughput → lower airline revenues and higher operational costs → ripple effects on hotel bookings and cargo shipments → potential earnings pressure on airlines and related service providers",
+    "impact_direction":"negative",
+    "layman_explanation":"Your travel plans might get messier—fewer airport workers mean more flight delays, which could hurt airline profits and affect hotel stays or package deliveries.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"China to ease chip export ban in new trade deal, White House says",
+    "description":"Nexperia chips are vital in car production and there were concerns from manufacturers about the damage a shortage could have.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cy5qgy93w9go?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T07:14:02",
+    "fetched_at":"2025-11-03T16:27:14.949135",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Automotive",
+      "Semiconductors"
+    ],
+    "affected_companies":[
+      "NXP Semiconductors",
+      "Infineon Technologies",
+      "STMicroelectronics",
+      "Ford",
+      "General Motors"
+    ],
+    "reasoning_chain":"China eases chip export ban → More Nexperia chips available → Reduced shortage risk for car manufacturers → Lower production delays and costs → Positive for automotive and chip-dependent tech companies",
+    "impact_direction":"positive",
+    "layman_explanation":"Car makers and tech companies can breathe easier—more chips from China mean fewer delays in making cars and gadgets, helping keep prices stable.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Trump says ‘days numbered’ for Venezuela’s Maduro",
+    "description":"The US president sent mixed signals over his plans for Venezuela as his military build-up in the Caribbean continues.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/3\/trump-says-days-numbered-for-venezuelas-maduro?traffic_source=rss",
+    "published":"2025-11-03T07:37:49",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Commodities",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Chevron",
+      "ExxonMobil",
+      "Honeywell",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"US military build-up near Venezuela → Potential escalation in Venezuela conflict → Risk of oil supply disruptions from Venezuela → Global oil prices rise → Higher costs for energy companies and industrial users → Increased demand for defense and construction equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tensions with Venezuela rise, it could push up gas prices and benefit companies that sell equipment for defense or rebuilding efforts there.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Narendra Modi leads tributes to women’s cricket team after World Cup win",
+    "description":"India is celebrating after winning a first women&#039;s World Cup, drawing comparisons to the men&#039;s memorable 1983 triumph.",
+    "link":"https:\/\/www.aljazeera.com\/sports\/2025\/11\/3\/narendra-modi-leads-tributes-to-womens-cricket-team-after-world-cup-win?traffic_source=rss",
+    "published":"2025-11-03T07:00:23",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Media"
+    ],
+    "affected_companies":[
+      "Nike",
+      "Adidas",
+      "Disney"
+    ],
+    "reasoning_chain":"India women's cricket World Cup win → Increased national pride and viewership → Surge in sports merchandise sales → Boost for sportswear brands like Nike and Adidas → Higher demand for sports media content → Potential revenue lift for Disney's sports broadcasting",
+    "impact_direction":"positive",
+    "layman_explanation":"When a country wins a big sports event, more people buy team jerseys and gear, which is good for companies like Nike, and more folks tune in to watch, helping broadcasters like Disney.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Sudan slams RSF ‘war crimes’ in el-Fasher as survivors recount killings",
+    "description":"Envoy says Sudan will not take part in talks to end the conflict if the UAE is involved in negotiations.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/3\/sudan-slams-rsf-war-crimes-in-el-fasher-as-survivors-recount-mass-killings?traffic_source=rss",
+    "published":"2025-11-03T05:10:24",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Commodities",
+      "Energy"
+    ],
+    "affected_companies":[
+      "BP",
+      "TotalEnergies",
+      "Glencore"
+    ],
+    "reasoning_chain":"Sudan conflict escalates with UAE involvement refusal → Regional instability in Red Sea area → Potential disruption to oil shipping routes → Higher transport costs and supply risks → Oil prices may rise → Energy companies face input cost pressures",
+    "impact_direction":"negative",
+    "layman_explanation":"Fighting in Sudan could make it trickier for oil tankers to pass through nearby waters, possibly driving up fuel costs and affecting companies like BP.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"LIVE: Israeli air strikes hit Gaza; 2 Palestinians killed in West Bank",
+    "description":"Israeli forces resume attacks on Khan Younis while its forces kill two people in occupied West Bank.",
+    "link":"https:\/\/www.aljazeera.com\/news\/liveblog\/2025\/11\/3\/live-israel-kills-palestinian-in-gaza-city-hamas-returns-3-bodies?traffic_source=rss",
+    "published":"2025-11-03T05:00:00",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "FedEx"
+    ],
+    "reasoning_chain":"Middle East conflict escalates → Risk of supply disruptions in key oil-producing regions → Global oil prices rise → Higher fuel costs for transportation companies like FedEx → Increased demand for defense stocks like Lockheed Martin due to geopolitical tensions",
+    "impact_direction":"mixed",
+    "layman_explanation":"When tensions rise in the Middle East, it can make oil prices jump, which might mean higher shipping costs for packages and more business for defense companies making military equipment.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Calls for justice after Mexico mayor killed during Day of the Dead festival",
+    "description":"Carlos Manzo, an outspoken critic of organised crime, was shot dead during a public festival in the city of Uruapan.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/3\/calls-for-justice-after-mexico-mayor-killed-during-day-of-the-dead-festival?traffic_source=rss",
+    "published":"2025-11-03T04:24:20",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Tourism",
+      "Agriculture"
+    ],
+    "affected_companies":[
+      "Walmart de Mexico",
+      "Grupo Bimbo",
+      "Coca-Cola FEMSA"
+    ],
+    "reasoning_chain":"Mayor killed in organized crime attack → Increased security concerns in Michoacán region → Disruption to agricultural supply chains (avocados, limes) → Potential export delays and price volatility → Reduced tourism and consumer spending in local markets → Impacts retailers and food producers operating in the area",
+    "impact_direction":"negative",
+    "layman_explanation":"This violence could make it harder to get avocados for your guacamole and might scare away tourists, hurting local businesses and food companies in the region.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Russia-Ukraine war: List of key events, day 1,348",
+    "description":"Here are the key events from day 1,348 of Russia’s war on Ukraine.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/3\/russia-ukraine-war-list-of-key-events-day-1348?traffic_source=rss",
+    "published":"2025-11-03T01:35:52",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Agriculture",
+      "Defense"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Archer-Daniels-Midland",
+      "Lockheed Martin"
+    ],
+    "reasoning_chain":"Russia-Ukraine war escalation → Disruption in Black Sea grain exports → Global wheat and corn supply tightens → Food prices rise → Increased costs for food producers like ADM; Conflict drives up oil prices due to supply risks → Higher fuel costs for companies like ExxonMobil; Increased military spending benefits defense contractors like Lockheed Martin",
+    "impact_direction":"mixed",
+    "layman_explanation":"The ongoing war could make bread and fuel more expensive by disrupting food and energy supplies, while defense companies might see more business from government contracts.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Colombia’s ELN rebels face US drug threats amid push for peace talks",
+    "description":"The US focus on drugs and nearby Venezuela brings an international dimension to what was an internal Colombian conflict.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/2\/colombias-eln-rebels-face-us-drug-threats-amid-push-for-peace-talks?traffic_source=rss",
+    "published":"2025-11-02T21:59:30",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Commodities",
+      "Consumer Staples",
+      "Energy"
+    ],
+    "affected_companies":[
+      "Coca-Cola",
+      "ExxonMobil",
+      "Chevron"
+    ],
+    "reasoning_chain":"US pressure on ELN rebels in Colombia → Potential disruption to coca cultivation and cocaine supply → Increased violence or instability in Colombia → Risk to oil infrastructure and exports → Higher crude oil prices → Increased costs for energy companies and transport → Cocaine supply constraints may shift illicit funds, impacting local economies and commodity flows",
+    "impact_direction":"negative",
+    "layman_explanation":"If fighting in Colombia disrupts oil exports or makes smuggling harder, it could raise fuel prices and affect companies relying on stable supplies, like big oil firms and even soda makers if transport costs go up.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Israeli forces kill another Palestinian in Gaza; Hamas returns 3 bodies",
+    "description":"Despite the ceasefire, Israel’s strikes and severe restrictions on aid leave Gaza’s civilians struggling to survive.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/2\/palestinians-face-hunger-cold-and-loss-amid-ongoing-israeli-siege-on-gaza?traffic_source=rss",
+    "published":"2025-11-02T21:53:25",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Shipping"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Maersk"
+    ],
+    "reasoning_chain":"Middle East conflict escalation → Potential disruption to oil shipping routes → Increased risk premiums on oil prices → Higher energy costs for transport and industry → Defense stocks may rise on geopolitical tensions → Shipping costs could increase due to rerouting or delays",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tensions in the Middle East grow, it could make oil shipments trickier and more expensive, potentially raising costs for things like plane tickets and shipping goods. Defense companies might see more business due to the instability.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Trump says Xi assured him China won’t take action on Taiwan",
+    "description":"US president claims Beijing won&#039;t act on Taiwan while Trump is in the White House, &#039;because they know the consequences&#039;.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/2\/trump-says-xi-assured-him-china-wont-take-action-on-taiwan?traffic_source=rss",
+    "published":"2025-11-02T20:59:10",
+    "fetched_at":"2025-11-03T16:27:15.073609",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Aerospace & Defense"
+    ],
+    "affected_companies":[
+      "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "Apple",
+      "Boeing",
+      "Lockheed Martin"
+    ],
+    "reasoning_chain":"Trump's statement reduces perceived Taiwan Strait tensions → Lower risk of supply disruptions for TSMC → Stabilized chip production for Apple and others → Reduced demand for defense stocks like Boeing and Lockheed Martin due to eased geopolitical fears",
+    "impact_direction":"positive",
+    "layman_explanation":"If tensions ease over Taiwan, your phone and laptop parts stay cheaper because chip factories keep running smoothly, and defense companies might see less business from fewer conflict worries.",
+    "confidence_level":"medium"
+  }
+]

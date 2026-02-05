@@ -1,0 +1,333 @@
+[
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump says he doubts US will go to war with Venezuela",
+    "description":"In the same interview, the US president suggests Nicolás Maduro's days as the South American country's leader are numbered.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c709rwxzx9yo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T07:09:13",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Materials",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Chevron",
+      "ExxonMobil",
+      "Valero Energy",
+      "Honeywell"
+    ],
+    "reasoning_chain":"Trump doubts US-Venezuela war → Reduced geopolitical risk premium → Venezuelan oil exports may stabilize → Global oil supply increases → Oil prices could soften → Lower input costs for refiners and energy firms → Potential boost to margins for companies like Chevron and Valero",
+    "impact_direction":"positive",
+    "layman_explanation":"If tensions with Venezuela ease, more of their oil could flow globally, possibly lowering gas prices and helping companies that refine or sell fuel.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"At least 20 dead after magnitude-6.3 earthquake hits Afghanistan",
+    "description":"The quake struck near Mazar-e Sharif, one of Afghanistan's largest cities, in the early hours of Monday.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c8jrw12d3edo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T05:42:27",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":5.5,
+    "affected_sectors":[
+      "Commodities",
+      "Industrials",
+      "Construction Materials"
+    ],
+    "affected_companies":[
+      "Caterpillar",
+      "Freeport-McMoRan",
+      "Rio Tinto"
+    ],
+    "reasoning_chain":"Earthquake in Afghanistan → Infrastructure damage and reconstruction needs → Increased demand for heavy machinery and raw materials like copper → Potential boost for mining and construction equipment companies → Could tighten regional supply chains for minerals",
+    "impact_direction":"positive",
+    "layman_explanation":"When disasters like earthquakes happen, rebuilding requires lots of machinery and materials, which could mean more business for companies that make construction equipment or mine metals.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"'No help, no food, no water': Hurricane-hit Jamaican towns desperately wait for aid",
+    "description":"Days after Hurricane Melissa hit, communities are isolated with little food, no water, and no idea of when normalcy will return.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cpv11w8ez10o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T16:11:31",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Insurance",
+      "Utilities"
+    ],
+    "affected_companies":[
+      "Diageo",
+      "Coca-Cola",
+      "Jamaica Producers Group"
+    ],
+    "reasoning_chain":"Hurricane disrupts Jamaican agriculture → Sugar cane and banana crops damaged → Reduced supply for rum and beverage producers → Potential price increases for raw materials → Insurance claims rise for damaged infrastructure → Utility restoration costs increase",
+    "impact_direction":"negative",
+    "layman_explanation":"Your favorite rum drinks might become more expensive—the hurricane damaged Jamaican farms that supply sugar and fruits, while insurance companies face higher claims for repairs.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Nato 'will stand with Ukraine' to get long-lasting peace, senior official tells BBC",
+    "description":"Admiral Giuseppe Cavo Dragone tells the BBC the Russia-Ukraine war is bogged down, and it is \"almost time to sit and talk\".",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/czxng7kxnp9o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T20:34:19",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Defense",
+      "Energy",
+      "Agriculture"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon",
+      "ExxonMobil",
+      "Archer-Daniels-Midland"
+    ],
+    "reasoning_chain":"NATO official hints at peace talks → Potential de-escalation in Ukraine conflict → Reduced geopolitical risk premium in energy markets → Lower oil and gas prices → Cheaper energy costs for companies and consumers → Defense spending growth may slow, impacting contractors like Lockheed Martin → Agricultural exports from Ukraine could normalize, easing global food supply pressures",
+    "impact_direction":"mixed",
+    "layman_explanation":"If peace talks progress, gas prices might drop as tensions ease, but defense companies could see fewer new contracts. Food prices could also stabilize if Ukraine's grain exports return to normal.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Israel confirms Hamas returned bodies of three soldiers held hostage",
+    "description":"Authorities identify the remains handed over on Sunday, bringing to eight the number of hostages' bodies still to be found in Gaza.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c3ep044jz47o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T07:50:06",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Airlines"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Delta Air Lines"
+    ],
+    "reasoning_chain":"Israel-Hamas conflict escalates → Regional tensions increase → Risk of supply disruptions in Middle East oil routes → Oil prices rise → Higher fuel costs for airlines and energy companies → Defense spending may increase due to geopolitical risks",
+    "impact_direction":"negative",
+    "layman_explanation":"If tensions in the Middle East heat up, it could make oil more expensive, leading to pricier plane tickets and affecting companies that rely on stable energy supplies.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump tariffs head to Supreme Court in case eagerly awaited around the world",
+    "description":"The top US court will soon hear arguments on whether Trump's tariffs are legal, with major implications for presidential power.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cn4jyk9jyv3o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T01:13:26",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Materials"
+    ],
+    "affected_companies":[
+      "Ford",
+      "General Motors",
+      "Whirlpool",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"Supreme Court hears Trump tariffs case → Potential ruling on presidential tariff authority → Uncertainty over existing\/possible tariffs on imports → Higher costs for imported goods like auto parts and appliances → Squeezed margins for manufacturers → Possible price hikes or reduced competitiveness",
+    "impact_direction":"negative",
+    "layman_explanation":"If the court makes it easier for presidents to impose tariffs, things like cars and washing machines could get more expensive as companies pass on higher import costs to you.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trump tells military to prepare for 'action' against Islamist militants in Nigeria",
+    "description":"The US president says his threat is over killings of Christians - though experts say there is no evidence they are disproportionately targeted.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cev18jy21w7o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T17:12:06",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Commodities"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Chevron",
+      "Lockheed Martin",
+      "Raytheon"
+    ],
+    "reasoning_chain":"US military action in Nigeria → Potential disruption to Niger Delta oil operations → Nigeria's oil exports (2% of global supply) at risk → Global oil prices rise → Higher costs for energy companies and consumers → Defense contractors may see increased orders",
+    "impact_direction":"mixed",
+    "layman_explanation":"If the US gets involved in Nigeria, it could mess with oil supplies from that region, making gas prices go up. Companies that make military gear might get more business too.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Staff shortages from government shutdown cause delays at US airports",
+    "description":"Half of major US airports are experiencing staff shortages and delays.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cm277455158o?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T17:04:23",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Airlines",
+      "Travel & Leisure",
+      "Logistics"
+    ],
+    "affected_companies":[
+      "Delta Air Lines",
+      "Southwest Airlines",
+      "United Airlines",
+      "American Airlines",
+      "FedEx"
+    ],
+    "reasoning_chain":"US airport staff shortages → Flight delays and cancellations → Reduced passenger throughput and cargo handling → Higher operational costs and potential revenue loss for airlines → Disrupted supply chains for time-sensitive goods → Increased inefficiencies in logistics and travel services",
+    "impact_direction":"negative",
+    "layman_explanation":"Your flight might get delayed or canceled, and shipping packages could take longer—airport staff shortages mean fewer people to handle flights and cargo, costing airlines and delivery companies money.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"China to ease chip export ban in new trade deal, White House says",
+    "description":"Nexperia chips are vital in car production and there were concerns from manufacturers about the damage a shortage could have.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cy5qgy93w9go?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-03T07:14:02",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Automotive",
+      "Technology",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Ford",
+      "General Motors",
+      "Tesla",
+      "NXP Semiconductors",
+      "Infineon Technologies"
+    ],
+    "reasoning_chain":"China easing chip export ban → Nexperia chips more available → Reduced shortage risk for car manufacturers → Faster production and lower costs for automakers → Positive impact on automotive and chip-dependent tech sectors",
+    "impact_direction":"positive",
+    "layman_explanation":"Your next car might arrive sooner and cost less—China's decision to ease chip exports means more parts for car makers, helping them build vehicles faster and cheaper.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Hurricane Melissa: Aerial view of 'ground zero' destruction",
+    "description":"The BBC's Will Grant witnessed the devastation in the town of Black River, as he joined an aid helicopter flight over the island.",
+    "link":"https:\/\/www.bbc.com\/news\/videos\/c6203gj8m3eo?at_medium=RSS&at_campaign=rss",
+    "published":"2025-11-02T20:53:35",
+    "fetched_at":"2025-11-03T16:01:20.551278",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Insurance",
+      "Construction",
+      "Utilities"
+    ],
+    "affected_companies":[
+      "Berkshire Hathaway",
+      "Home Depot",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"Hurricane destruction in Black River → Insurance claims rise for property damage → Insurers like Berkshire Hathaway face higher payouts → Reconstruction efforts boost demand for materials and equipment → Companies like Home Depot and Caterpillar may see increased sales → Utility infrastructure damage could affect local energy providers",
+    "impact_direction":"mixed",
+    "layman_explanation":"When a hurricane hits, insurance companies might pay out more for damages, while stores selling building supplies and equipment could see a bump in business as people rebuild.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Trump says ‘days numbered’ for Venezuela’s Maduro",
+    "description":"The US president sent mixed signals over his plans for Venezuela as his military build-up in the Caribbean continues.",
+    "link":"https:\/\/www.aljazeera.com\/news\/2025\/11\/3\/trump-says-days-numbered-for-venezuelas-maduro?traffic_source=rss",
+    "published":"2025-11-03T07:37:49",
+    "fetched_at":"2025-11-03T16:01:20.758311",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Commodities",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Chevron",
+      "ExxonMobil",
+      "Honeywell"
+    ],
+    "reasoning_chain":"US military build-up near Venezuela → Potential escalation risks disrupting Venezuelan oil exports → Global oil supply tightens → Oil prices rise → Higher costs for energy companies and industrial users → Possible sanctions or contracts affecting firms with Venezuelan operations",
+    "impact_direction":"positive for energy producers, negative for energy consumers",
+    "layman_explanation":"If tensions rise, it could make gas prices go up because Venezuela is a big oil producer, and any disruption there affects global supply. Companies like Chevron might benefit from higher prices, but airlines and factories could face higher fuel bills.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Indian cricket fans celebrate first Women’s World Cup title",
+    "description":"Cricket fans have been celebrating across India after the women’s team claimed their first ever World Cup.",
+    "link":"https:\/\/www.aljazeera.com\/video\/newsfeed\/2025\/11\/3\/indian-cricket-fans-celebrate-first-womens-world-cup-title?traffic_source=rss",
+    "published":"2025-11-03T07:18:25",
+    "fetched_at":"2025-11-03T16:01:20.758311",
+    "is_market_relevant":true,
+    "relevance_score":6.0,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Media"
+    ],
+    "affected_companies":[
+      "Disney",
+      "Nike",
+      "Adidas"
+    ],
+    "reasoning_chain":"Indian women's cricket team wins World Cup → Increased national pride and viewership → Surge in sports merchandise sales and media rights value → Boost for sportswear brands and broadcasters with cricket ties → Potential rise in advertising revenue and brand engagement",
+    "impact_direction":"positive",
+    "layman_explanation":"When a national team wins big, more people buy jerseys and tune in to games, which can mean higher sales for brands like Nike and more ad money for companies like Disney that show the matches.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Al Jazeera",
+    "category":"world",
+    "title":"Narendra Modi leads tributes to women’s cricket team after World Cup win",
+    "description":"India is celebrating after winning a first women&#039;s World Cup, drawing comparisons to the men&#039;s memorable 1983 triumph.",
+    "link":"https:\/\/www.aljazeera.com\/sports\/2025\/11\/3\/narendra-modi-leads-tributes-to-womens-cricket-team-after-world-cup-win?traffic_source=rss",
+    "published":"2025-11-03T07:00:23",
+    "fetched_at":"2025-11-03T16:01:20.758311",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Media"
+    ],
+    "affected_companies":[
+      "Nike",
+      "Adidas",
+      "Disney"
+    ],
+    "reasoning_chain":"India women's cricket World Cup win → Increased national pride and viewership → Boost in sports participation and merchandise demand → Higher sales for sportswear brands like Nike and Adidas → Media companies like Disney may see increased engagement through broadcasting and streaming rights",
+    "impact_direction":"positive",
+    "layman_explanation":"When a country wins a big sports event, more people get excited about playing and watching sports, which can lead to more sales of sports gear and higher TV ratings.",
+    "confidence_level":"medium"
+  }
+]
