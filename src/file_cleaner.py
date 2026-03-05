@@ -27,6 +27,7 @@ class FileCleaner:
         self.backend_processed = backend_root / 'data' / 'processed'
         self.frontend_data = frontend_root / 'public' / 'data'
         self.frontend_podcasts = frontend_root / 'public' / 'podcasts'
+        self.frontend_email = frontend_root / 'public' / 'email'
 
         self.days_to_keep = days_to_keep
         self.cutoff_date = datetime.now() - timedelta(days=days_to_keep)
@@ -131,11 +132,13 @@ class FileCleaner:
             'backend_processed_analyzed': 0,
             'backend_processed_ranked': 0,
             'backend_outputs_json': 0,
+            'backend_outputs_email': 0,
             'backend_outputs_reports': 0,
             'backend_outputs_scripts': 0,
             'backend_outputs_audio': 0,
             'frontend_json': 0,
-            'frontend_audio': 0
+            'frontend_audio': 0,
+            'frontend_email': 0
         }
 
         # ===== Backend raw/ cleanup =====
@@ -153,14 +156,34 @@ class FileCleaner:
             self.backend_processed, 'ranked_stories_*.json'
         ))
 
+        # Progress folder
+        progress_dir = self.backend_processed / 'progress'
+        if progress_dir.exists():
+            logger.info("📂 Cleaning backend progress data...")
+            stats['backend_processed_progress'] = len(self.clean_directory(
+                progress_dir, 'analysis_progress_*.json'
+            ))
+
         # ===== Backend outputs/ cleanup =====
         logger.info("\n📂 Cleaning backend outputs...")
         stats['backend_outputs_json'] = len(self.clean_directory(
             self.backend_outputs, 'daily_data_*.json'
+        )) + len(self.clean_directory(
+            self.backend_outputs, 'pipeline_stats_*.json'
         ))
+
+        stats['backend_outputs_email'] = len(self.clean_directory(
+            self.backend_outputs, 'email_*.json'
+        ))
+
         stats['backend_outputs_reports'] = len(self.clean_directory(
             self.backend_outputs, 'daily_report_*.md'
+        )) + len(self.clean_directory(
+            self.backend_outputs, 'email_content_*.html'
+        )) + len(self.clean_directory(
+            self.backend_outputs, 'source_urls_*.txt'
         ))
+
         stats['backend_outputs_scripts'] = len(self.clean_directory(
             self.backend_outputs, 'podcast_script_*.txt'
         ))
@@ -180,6 +203,9 @@ class FileCleaner:
         )) + len(self.clean_directory(
             self.frontend_podcasts, 'podcast_*.m4a'
         ))
+        stats['frontend_email'] = len(self.clean_directory(
+            self.frontend_email, 'email_*.json'
+        ))
 
         # ===== Summary =====
         total_deleted = sum(stats.values())
@@ -191,13 +217,16 @@ class FileCleaner:
         logger.info(f"  Raw data:           {stats['backend_raw']} files")
         logger.info(f"  Processed (analyze):{stats['backend_processed_analyzed']} files")
         logger.info(f"  Processed (ranked): {stats['backend_processed_ranked']} files")
+        logger.info(f"  Processed (progr.): {stats.get('backend_processed_progress', 0)} files")
         logger.info(f"  Outputs (JSON):     {stats['backend_outputs_json']} files")
+        logger.info(f"  Outputs (Email):    {stats['backend_outputs_email']} files")
         logger.info(f"  Outputs (Reports):  {stats['backend_outputs_reports']} files")
         logger.info(f"  Outputs (Scripts):  {stats['backend_outputs_scripts']} files")
         logger.info(f"  Outputs (Audio):    {stats['backend_outputs_audio']} files")
         logger.info(f"\nFrontend:")
         logger.info(f"  JSON data:          {stats['frontend_json']} files")
         logger.info(f"  Audio files:        {stats['frontend_audio']} files")
+        logger.info(f"  Email JSON:         {stats['frontend_email']} files")
         logger.info(f"\n{'='*80}")
         logger.info(f"Total deleted:        {total_deleted} files")
         logger.info("="*80 + "\n")
@@ -216,7 +245,7 @@ def test_cleaner():
     FRONTEND_ROOT = BACKEND_ROOT.parent / "Daily_Finance_Podcast"
 
     print("\n" + "="*80)
-    print("🧪 Testing File Cleaner")
+    print("Test: Testing File Cleaner")
     print("="*80)
     print(f"Backend:  {BACKEND_ROOT}")
     print(f"Frontend: {FRONTEND_ROOT}")
@@ -225,7 +254,7 @@ def test_cleaner():
     cleaner = FileCleaner(BACKEND_ROOT, FRONTEND_ROOT, days_to_keep=7)
     stats = cleaner.clean_all()
 
-    print("\n✅ Test complete!")
+    print("\n+ Test complete!")
 
     return stats
 
@@ -251,15 +280,15 @@ def test_date_extraction():
     ]
 
     print("\n" + "="*80)
-    print("🧪 Testing Date Extraction")
+    print("Test: Testing Date Extraction")
     print("="*80)
 
     for filename in test_filenames:
         try:
             date = cleaner.extract_date_from_filename(filename)
-            print(f"✅ {filename:45} → {date.strftime('%Y-%m-%d')}")
+            print(f"+ {filename:45} -> {date.strftime('%Y-%m-%d')}")
         except ValueError as e:
-            print(f"❌ {filename:45} → Failed: {e}")
+            print(f"X {filename:45} -> Failed: {e}")
 
     print("="*80 + "\n")
 

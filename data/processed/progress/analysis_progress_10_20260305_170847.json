@@ -1,0 +1,247 @@
+[
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Iran targets headquarters of Iranian Kurdish forces in Iraq",
+    "description":"Tehran's strikes come amid speculation that the US wants Iranian Kurdish groups to join the fight against Iran.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c2k88y1147jo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T08:18:19",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Shipping"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "BP",
+      "Maersk"
+    ],
+    "reasoning_chain":"Iran strikes Kurdish groups in Iraq → Escalates regional tensions near key oil producer → Raises risk of supply disruptions in Middle East → Global oil prices increase → Higher costs for energy companies and shipping lines → Defense contractors may see increased demand for security\/military equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"Tensions in the Middle East could make oil more expensive, raising costs for shipping and energy companies, while defense firms might get more business.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Pentagon identifies six US soldiers killed in Iran conflict",
+    "description":"The US soldiers were killed after a drone evaded air defences to hit a command centre in Port Shuaiba, Kuwait, on Sunday.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c4gq33ynl07o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T01:42:40",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Energy",
+      "Aerospace & Defense",
+      "Transportation",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon Technologies",
+      "Exxon Mobil",
+      "BP",
+      "Maersk",
+      "AIG"
+    ],
+    "reasoning_chain":"US soldiers killed in Iran conflict → Heightened risk of direct US-Iran military escalation → Potential disruption to Strait of Hormuz shipping → Global oil supply fears spike oil prices → Higher costs for airlines, shipping, and energy-intensive industries → Increased demand for air defense systems and military contractors → Higher geopolitical risk premiums for insurers in the region",
+    "impact_direction":"mixed",
+    "layman_explanation":"This news makes a bigger fight between the US and Iran more likely, which could block a key oil shipping route. That might push up gas prices and shipping costs. Companies that make missiles and defense systems could see more orders, while insurance for ships in the area gets more expensive.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"US sub sinks Iranian warship in Indian Ocean, Hegseth says",
+    "description":"Sri Lanka's navy says around 140 people are feared missing after a military vessel went down off its southern coast.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c0e55g03v2zo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T06:52:36",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Shipping & Logistics",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Exxon Mobil",
+      "Lockheed Martin",
+      "A.P. Moller - Maersk",
+      "Chubb"
+    ],
+    "reasoning_chain":"US sub sinks Iranian warship in Indian Ocean → Heightens US-Iran tensions in key shipping lane → Risk of retaliatory attacks on commercial vessels or oil infrastructure → Increased war risk premiums for shipping & insurance → Potential disruption to oil flows through Strait of Hormuz → Oil prices could spike → Impacts energy companies' costs and defense contractor sentiment",
+    "impact_direction":"negative",
+    "layman_explanation":"A clash between the US and Iran in a busy shipping area could make oil tankers and cargo ships more expensive to insure and might threaten oil supplies, pushing up fuel prices. Defense companies might see more interest in their products.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"China sets lowest economic growth target since 1991",
+    "description":"It is also the first time the target has been lowered since it was cut to \"around 5%\" in 2023.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cqxddwl93qjo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T03:10:52",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Industrial Metals",
+      "Luxury Goods",
+      "Industrial Machinery",
+      "Construction Materials"
+    ],
+    "affected_companies":[
+      "Rio Tinto",
+      "BHP Group",
+      "LVMH",
+      "Caterpillar",
+      "Vale S.A."
+    ],
+    "reasoning_chain":"China lowers growth target → Reduced infrastructure and construction spending expected → Lower demand for industrial metals like iron ore and copper → Prices for these commodities fall → Mining companies' revenues decline → Luxury goods demand may soften as Chinese consumer confidence wanes → Industrial machinery sales to China may slow",
+    "impact_direction":"negative",
+    "layman_explanation":"When China aims for slower growth, it builds fewer roads, bridges, and buildings. That means less need for materials like steel and copper, which hurts mining companies. Also, when Chinese consumers feel less confident about the economy, they might cut back on expensive handbags and watches.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trade court orders tariff refunds in setback for Trump administration",
+    "description":"A trade court has cleared the way for businesses to receive refunds for tariffs that the Supreme Court struck down last month.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c1d66k5r1x4o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T00:13:16",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Industrials",
+      "Consumer Discretionary",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "Walmart",
+      "Target",
+      "Home Depot",
+      "Ford",
+      "General Motors"
+    ],
+    "reasoning_chain":"Trade court orders tariff refunds → Businesses to recover previously paid duties → Improves cash flow for importers → Reduces cost pressures from past tariffs → May boost profitability or allow price cuts → Particularly benefits companies that imported heavily tariffed goods (e.g., steel, aluminum, Chinese consumer goods)",
+    "impact_direction":"positive",
+    "layman_explanation":"Stores and manufacturers that paid extra fees on imported goods under past trade rules could get money back, potentially lowering their costs and maybe even prices for some products.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Millions of Cubans plunged into darkness as fuel crisis deepens",
+    "description":"Fuel shortages have been exacerbated by a US oil blockade since the seizure of Venezuelan President Nicolás Maduro.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cx2ggpq1742o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T22:46:53",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Shipping & Logistics",
+      "Agriculture",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "Royal Caribbean Cruises",
+      "Carnival Corporation",
+      "Archer-Daniels-Midland",
+      "Bunge",
+      "Coca-Cola"
+    ],
+    "reasoning_chain":"Fuel crisis in Cuba deepens due to US oil blockade linked to Venezuela → Potential for increased regional instability and shipping disruptions in Caribbean → Higher fuel and insurance costs for cruise lines and cargo ships → Increased costs for agricultural commodity transport (e.g., sugar) → Higher input prices for food and beverage companies → Possible consumer price increases or margin pressure.",
+    "impact_direction":"negative",
+    "layman_explanation":"Trouble getting fuel in Cuba could make it more expensive and risky for cruise ships and cargo to operate nearby, potentially raising costs for things like sugar and eventually making some groceries and drinks pricier.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Russia blames Ukrainian naval drones as tanker sinks in Mediterranean",
+    "description":"The Arctic Metagaz went down between Libya and Malta after it was hit by explosions and a fire, Libyan officials say.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cr5ll27z52do?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T18:14:04",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Shipping",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Frontline Ltd.",
+      "Euronav",
+      "Teekay Tankers",
+      "Chubb Ltd.",
+      "Allianz"
+    ],
+    "reasoning_chain":"Tanker sinking in Mediterranean → Heightened risk perception for vessels in Black Sea\/Mediterranean → War risk insurance premiums spike for shipping → Increased transport costs for oil\/gas → Potential rerouting delays → Higher costs for energy shippers and insurers → Pressure on margins and claims",
+    "impact_direction":"negative",
+    "layman_explanation":"When tankers get attacked, shipping companies face much higher insurance costs, which can make transporting oil and gas more expensive. This might lead to higher fuel prices or squeeze profits for shipping firms.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Spain's Pedro Sánchez hits back at Trump threat to sever trade saying 'no to war'",
+    "description":"Spain's prime minister delivers a strong rebuttal to US President Donald Trump's threat to end trade with his country.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c93wwq1n542o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T20:42:35",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Energy"
+    ],
+    "affected_companies":[
+      "Inditex",
+      "Ford",
+      "Repsol",
+      "General Motors"
+    ],
+    "reasoning_chain":"Trump threatens to sever US-Spain trade → Potential tariffs or trade barriers → Spanish exports (e.g., olive oil, wine, auto parts) face higher costs → US consumer prices rise for these goods → Spanish companies reliant on US market see revenue risk → US companies with Spanish supply chains face cost pressure → Broader EU-US trade tensions could escalate, affecting industrial and energy sectors.",
+    "impact_direction":"negative",
+    "layman_explanation":"If the US and Spain get into a trade fight, things like Spanish olive oil, wine, or car parts could become more expensive in American stores. Spanish companies selling to the US might lose business, and American companies using Spanish supplies could face higher costs.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"US Senate vote fails to rein in Trump war powers on Iran",
+    "description":"The measure, passed largely along party lines, would halt US military action until approved by Congress.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c5yjj28jjd0o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T23:42:08",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Energy",
+      "Aerospace & Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon Technologies",
+      "Exxon Mobil",
+      "United Airlines",
+      "Maersk"
+    ],
+    "reasoning_chain":"Senate fails to limit presidential war powers → Higher perceived risk of US-Iran military escalation → Potential disruption to Strait of Hormuz oil shipments → Global oil prices rise → Increased costs for airlines and shipping companies → Defense contractors may see higher demand for weapons and systems → Energy companies face volatile pricing and potential supply constraints",
+    "impact_direction":"mixed",
+    "layman_explanation":"This political move keeps the door open for potential US military action against Iran. If tensions rise, it could disrupt oil shipments from the Middle East, making fuel more expensive for airlines and shipping. Defense companies might get more orders, but overall, it adds uncertainty that could push up costs for many businesses.",
+    "confidence_level":"medium"
+  }
+]

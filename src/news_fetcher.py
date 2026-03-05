@@ -142,7 +142,7 @@ def test_news_fetcher():
     news_df = fetcher.fetch_all_sources(hours_back=24)
     
     # Display statistics
-    print("\n📊 Statistics:")
+    print("\nStatistics:")
     print(f"Total articles: {len(news_df)}")
     print(f"\nBy source:")
     print(news_df['source'].value_counts())
@@ -150,8 +150,8 @@ def test_news_fetcher():
     print(news_df['category'].value_counts())
     
     # Display sample articles
-    print("\n📰 Sample articles:")
-    print(news_df[['source', 'title', 'published']].head(10))
+    print("\nSample articles:")
+    print(news_df[['source', 'title', 'published']].head(3))
     
     # Save the data
     fetcher.save_raw_data(news_df)

@@ -11,6 +11,7 @@ from datetime import datetime
 import sys
 import logging
 import json
+from typing import Optional
 
 logging.basicConfig(
     level=logging.INFO,
@@ -44,6 +45,7 @@ class FrontendSync:
         # Frontend target folders
         self.frontend_data = self.frontend_root / 'public' / 'data'
         self.frontend_podcasts = self.frontend_root / 'public' / 'podcasts'
+        self.frontend_email = self.frontend_root / 'public' / 'email'
 
         # Validate paths
         if not self.backend_root.exists():
@@ -55,6 +57,7 @@ class FrontendSync:
         # Ensure frontend folders exist
         self.frontend_data.mkdir(parents=True, exist_ok=True)
         self.frontend_podcasts.mkdir(parents=True, exist_ok=True)
+        self.frontend_email.mkdir(parents=True, exist_ok=True)
 
         logger.info("="*80)
         logger.info("🔄 Frontend Sync Initialized")
@@ -63,7 +66,7 @@ class FrontendSync:
         logger.info(f"Frontend: {self.frontend_root}")
         logger.info("="*80 + "\n")
 
-    def sync_daily_data(self, date: str = None) -> bool:
+    def sync_daily_data(self, date: Optional[str] = None) -> bool:
         """
         Sync daily JSON data
 
@@ -107,7 +110,38 @@ class FrontendSync:
 
         return True
 
-    def sync_podcast(self, date: str = None, podcast_path: Path = None) -> bool:
+    def sync_email_content(self, date: Optional[str] = None) -> bool:
+        """
+        Sync email content JSON
+        
+        Args:
+            date: Date (YYYY-MM-DD)
+            
+        Returns:
+            Success flag
+        """
+        if date is None:
+            date = datetime.now().strftime('%Y-%m-%d')
+            
+        logger.info(f"📧 Syncing email content for {date}...")
+        
+        # Source: data/outputs/email_YYYY-MM-DD.json
+        source_file = self.backend_outputs / f"email_{date}.json"
+        
+        if not source_file.exists():
+            logger.warning(f"   ⚠️ Email JSON not found: {source_file.name}")
+            return False
+            
+        # Destination: public/email/email_YYYY-MM-DD.json
+        target_file = self.frontend_email / f"email_{date}.json"
+        
+        # Copy file
+        shutil.copy2(source_file, target_file)
+        
+        logger.info(f"   ✅ Email JSON copied: {target_file.name}")
+        return True
+
+    def sync_podcast(self, date: Optional[str] = None, podcast_path: Optional[Path] = None) -> bool:
         """
         Sync podcast audio file
 
@@ -125,18 +159,13 @@ class FrontendSync:
 
         # If no path provided, try common locations
         if podcast_path is None:
-            # OneDrive downloads for this user
-            onedrive_downloads = Path(r"C:\Users\E14\OneDrive - The Hong Kong Polytechnic University\Downloads")
             local_downloads = Path.home() / 'Downloads'
-
+            
             possible_locations = [
                 # NotebookLM default download names
                 local_downloads / 'Audio Overview.m4a',
-                onedrive_downloads / 'Audio Overview.m4a',
                 local_downloads / f'podcast_{date}.m4a',
                 local_downloads / f'podcast_{date}.mp3',
-                onedrive_downloads / f'podcast_{date}.m4a',
-                onedrive_downloads / f'podcast_{date}.mp3',
                 # Backend output folder
                 self.backend_outputs / f'podcast_{date}.m4a',
                 self.backend_outputs / f'podcast_{date}.mp3',
@@ -149,7 +178,14 @@ class FrontendSync:
                     logger.info(f"   📁 Found: {location.name}")
                     break
 
-        if podcast_path is None or not Path(podcast_path).exists():
+        if podcast_path is None:
+            # Try to resolve path if it's a string or Path object that hasn't been checked yet
+            pass
+            
+        if podcast_path and not isinstance(podcast_path, Path):
+             podcast_path = Path(podcast_path)
+
+        if podcast_path is None or not podcast_path.exists():
             logger.warning(f"   ⚠️ Podcast file not found in common locations")
             logger.info(f"")
             logger.info(f"   📝 Please either:")
@@ -236,7 +272,7 @@ class FrontendSync:
             logger.error(f"   ❌ Unexpected error: {e}")
             return False
 
-    def sync_all(self, date: str = None, podcast_path: Path = None,
+    def sync_all(self, date: Optional[str] = None, podcast_path: Optional[Path] = None,
                  auto_deploy: bool = False) -> bool:
         """
         Sync all files
@@ -256,6 +292,9 @@ class FrontendSync:
 
         # Sync JSON
         json_success = self.sync_daily_data(date)
+        
+        # Sync Email Content
+        email_success = self.sync_email_content(date)
 
         # Sync Podcast
         podcast_success = self.sync_podcast(date, podcast_path)
@@ -270,6 +309,7 @@ class FrontendSync:
         logger.info("📋 Sync Summary")
         logger.info("="*80)
         logger.info(f"JSON data:  {'✅ Success' if json_success else '❌ Failed'}")
+        logger.info(f"Email data: {'✅ Success' if email_success else '⚠️ Not found'}")
         logger.info(f"Podcast:    {'✅ Success' if podcast_success else '⚠️ Not found'}")
         if auto_deploy:
             logger.info(f"Git push:   {'✅ Success' if git_success else '⚠️ Skipped'}")

@@ -1,0 +1,115 @@
+卷 Windows 的文件夹 PATH 列表
+卷序列号为 82F7-7A0F
+C:.
+│  .env
+│  .gitignore
+│  README.md
+│  requirements.txt
+│  run_daily.bat
+│  run_test.bat
+│  tree.txt
+│  
+├─.vscode
+│      launch.json
+│      settings.json
+│      
+├─config
+│  │  news_sources.json
+│  │  settings.py
+│  │  
+│  └─__pycache__
+│          settings.cpython-311.pyc
+│          
+├─data
+│  ├─outputs
+│  │      daily_data_2025-12-16.json
+│  │      daily_report_2025-12-16.md
+│  │      email_content_2025-10-24.html
+│  │      email_content_2025-10-25.html
+│  │      email_content_2025-11-03.html
+│  │      email_content_2025-11-08.html
+│  │      email_content_2025-11-17.html
+│  │      email_content_2025-11-19.html
+│  │      email_content_2025-11-20.html
+│  │      email_content_2025-12-07.html
+│  │      email_content_2025-12-16.html
+│  │      master_pipeline.log
+│  │      pipeline.log
+│  │      pipeline_stats_2025-10-24.json
+│  │      pipeline_stats_2025-10-25.json
+│  │      pipeline_stats_2025-11-03.json
+│  │      pipeline_stats_2025-11-08.json
+│  │      pipeline_stats_2025-11-17.json
+│  │      pipeline_stats_2025-11-19.json
+│  │      pipeline_stats_2025-11-20.json
+│  │      pipeline_stats_2025-12-07.json
+│  │      pipeline_stats_2025-12-16.json
+│  │      podcast_script_2025-12-16.txt
+│  │      source_urls_2025-10-24.txt
+│  │      source_urls_2025-10-25.txt
+│  │      source_urls_2025-11-03.txt
+│  │      source_urls_2025-11-08.txt
+│  │      source_urls_2025-11-17.txt
+│  │      source_urls_2025-11-19.txt
+│  │      source_urls_2025-11-20.txt
+│  │      source_urls_2025-12-07.txt
+│  │      source_urls_2025-12-16.txt
+│  │      
+│  ├─processed
+│  │  │  ranked_stories_20251216_200812.json
+│  │  │  ranked_stories_20251216_202333.json
+│  │  │  
+│  │  └─progress
+│  │          analysis_progress_10_20251216_201504.json
+│  │          analysis_progress_20_20251216_201634.json
+│  │          analysis_progress_30_20251216_201804.json
+│  │          analysis_progress_40_20251216_201926.json
+│  │          analysis_progress_50_20251216_202101.json
+│  │          analysis_progress_60_20251216_202241.json
+│  │          
+│  └─raw
+│          news_raw_20251216_195807.json
+│          news_raw_20251216_201332.json
+│          
+├─notebooks
+│      01_news_exploration.ipynb
+│      02_ai_testing.ipynb
+│      03_full_pipeline.ipynb
+│      
+├─scripts
+│  │  master_pipeline.py
+│  │  run_daily_pipeline.py
+│  │  sync_to_frontend.py
+│  │  
+│  └─__pycache__
+│          run_daily_pipeline.cpython-311.pyc
+│          run_daily_pipeline.cpython-313.pyc
+│          sync_to_frontend.cpython-311.pyc
+│          
+├─src
+│  │  01 news_fetcher.py
+│  │  02 ai_analyzer.py
+│  │  03 story_ranker.py
+│  │  04 report_generator.py
+│  │  05 audio_generator.py
+│  │  06 file_cleaner.py
+│  │  __init__.py
+│  │  
+│  └─__pycache__
+│          ai_analyzer.cpython-311.pyc
+│          ai_analyzer.cpython-312.pyc
+│          audio_generator.cpython-311.pyc
+│          audio_generator.cpython-312.pyc
+│          file_cleaner.cpython-311.pyc
+│          news_fetcher.cpython-311.pyc
+│          news_fetcher.cpython-312.pyc
+│          news_fetcher.cpython-313.pyc
+│          report_generator.cpython-311.pyc
+│          story_ranker.cpython-311.pyc
+│          __init__.cpython-311.pyc
+│          __init__.cpython-312.pyc
+│          __init__.cpython-313.pyc
+│          
+└─tests
+        test_news_fetcher.py
+        

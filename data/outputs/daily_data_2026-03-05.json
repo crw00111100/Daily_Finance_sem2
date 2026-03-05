@@ -1,0 +1,232 @@
+{
+  "date": "2026-03-05",
+  "generated_at": "2026-03-05T17:38:49.575609",
+  "podcast_url": "/podcasts/podcast_2026-03-05.mp3",
+  "podcast_duration": "15:00",
+  "total_stories": 7,
+  "stories": [
+    {
+      "id": 1,
+      "rank": 1,
+      "title": "Pentagon identifies six US soldiers killed in Iran conflict",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c4gq33ynl07o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-05T01:42:40",
+      "category": "world",
+      "reasoning_chain": "US soldiers killed in Iran conflict → Heightened risk of direct US-Iran military escalation → Potential for disruption to Strait of Hormuz shipping → Global oil supply fears spike crude prices → Increased costs for airlines, shipping, and consumers → Defense contractors see demand surge for air defense and drone systems → Marine insurers raise premiums for Middle East routes → Energy and transport stocks volatile, defense stocks rally",
+      "layman_explanation": "This attack could make gas and shipping more expensive if it leads to a bigger fight that blocks oil tankers. Companies that make missiles and drones might get more orders, but airlines and cargo ships face higher fuel and insurance costs.",
+      "affected_companies": [
+        "Lockheed Martin",
+        "Raytheon Technologies",
+        "Exxon Mobil",
+        "BP",
+        "Maersk",
+        "American International Group"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Aerospace & Defense",
+        "Transportation",
+        "Insurance"
+      ],
+      "impact_direction": "mixed",
+      "scores": {
+        "total": 9.17,
+        "relevance": 9.0,
+        "novelty": 10.0,
+        "impact": 9.7,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 2,
+      "rank": 2,
+      "title": "China sets lowest economic growth target since 1991",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/cqxddwl93qjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-05T03:10:52",
+      "category": "world",
+      "reasoning_chain": "China lowers growth target → Reduced demand for raw materials like iron ore and copper → Prices for these commodities fall → Hurts mining companies like Rio Tinto and BHP → Lower industrial activity reduces demand for machinery from Caterpillar → Slower consumer spending in China affects sales for companies like Apple and Tesla",
+      "layman_explanation": "China aiming for slower growth means it will buy less stuff like metals and machinery, which can hurt big mining and equipment companies worldwide. It could also mean fewer people in China buying new phones or cars.",
+      "affected_companies": [
+        "Rio Tinto",
+        "BHP Group",
+        "Caterpillar",
+        "Apple",
+        "Tesla"
+      ],
+      "affected_sectors": [
+        "Commodities",
+        "Industrials",
+        "Consumer Discretionary",
+        "Basic Materials"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 9.17,
+        "relevance": 9.0,
+        "novelty": 10.0,
+        "impact": 9.7,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 3,
+      "rank": 3,
+      "title": "US sub sinks Iranian warship in Indian Ocean, Hegseth says",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c0e55g03v2zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-05T06:52:36",
+      "category": "world",
+      "reasoning_chain": "US sub sinks Iranian warship in Indian Ocean → Heightened military tensions in key shipping lane → Risk of disruption to oil tanker traffic through Strait of Hormuz → Global oil supply concerns → Oil prices rise → Energy company profits may increase, shipping costs rise → Defense stocks gain on geopolitical risk premium",
+      "layman_explanation": "A clash between US and Iranian forces in a major shipping route could make oil shipments riskier and more expensive, potentially raising gas prices and boosting companies that sell oil or build military equipment.",
+      "affected_companies": [
+        "ExxonMobil",
+        "BP",
+        "Maersk",
+        "Lockheed Martin"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Shipping",
+        "Defense"
+      ],
+      "impact_direction": "mixed",
+      "scores": {
+        "total": 8.83,
+        "relevance": 8.0,
+        "novelty": 10.0,
+        "impact": 8.9,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 4,
+      "rank": 4,
+      "title": "Musk tells jury 'people read too much' into his posts",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c7433dz4ykwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-05T02:55:34",
+      "category": "world",
+      "reasoning_chain": "Musk's court testimony on social media posts → Raises scrutiny on executive communication and market influence → Could lead to stricter regulations or investor caution on CEO-driven stocks → Increased volatility for Tesla shares due to governance concerns → Potential spillover to social media and tech sectors as regulatory risk rises → Financial sector exposed via holdings in Musk-related companies and debt.",
+      "layman_explanation": "When a high-profile CEO like Musk is in court over his tweets, it reminds investors that a single post can swing stock prices. This might make people more nervous about investing in companies heavily tied to one person's online statements, potentially affecting Tesla's stock and raising questions about rules for all big tech leaders.",
+      "affected_companies": [
+        "Tesla",
+        "SpaceX (private)",
+        "X (private)",
+        "Twitter bondholders",
+        "Meta",
+        "Alphabet"
+      ],
+      "affected_sectors": [
+        "Communication Services",
+        "Technology",
+        "Financials"
+      ],
+      "impact_direction": "negative",
+      "scores": {
+        "total": 8.7,
+        "relevance": 7.5,
+        "novelty": 10.0,
+        "impact": 9.9,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 5,
+      "rank": 5,
+      "title": "Trade court orders tariff refunds in setback for Trump administration",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c1d66k5r1x4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-05T00:13:16",
+      "category": "world",
+      "reasoning_chain": "Trade court orders tariff refunds → Businesses to receive cash back for previously paid tariffs → Improves cash flow and reduces past costs for importers → Particularly benefits companies that imported large volumes of goods under Trump-era tariffs (e.g., steel, aluminum, washing machines, Chinese goods) → Could boost profitability and allow for price adjustments or investment → May pressure domestic producers who benefited from tariff protection.",
+      "layman_explanation": "Companies that had to pay extra taxes on imported goods like car parts or washing machines are now in line to get some of that money back. This is like a surprise refund that could help their bottom line or allow them to lower prices for customers.",
+      "affected_companies": [
+        "Ford",
+        "General Motors",
+        "Whirlpool",
+        "Home Depot",
+        "Walmart"
+      ],
+      "affected_sectors": [
+        "Industrials",
+        "Consumer Discretionary",
+        "Consumer Staples"
+      ],
+      "impact_direction": "positive",
+      "scores": {
+        "total": 8.5,
+        "relevance": 8.0,
+        "novelty": 10.0,
+        "impact": 8.4,
+        "timeliness": 6.0
+      }
+    },
+    {
+      "id": 6,
+      "rank": 6,
+      "title": "Iran targets headquarters of Iranian Kurdish forces in Iraq",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c2k88y1147jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-05T08:18:19",
+      "category": "world",
+      "reasoning_chain": "Iran strikes Kurdish groups in Iraq → Escalates regional tensions near key oil producer → Raises risk of supply disruptions in the Strait of Hormuz → Global oil prices increase → Higher costs for energy companies and shipping lines → Defense contractors may see increased demand for security systems",
+      "layman_explanation": "Tensions in the Middle East could make oil and shipping more expensive, while defense companies might get more orders for security equipment.",
+      "affected_companies": [
+        "ExxonMobil",
+        "Lockheed Martin",
+        "Maersk"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Defense",
+        "Transportation"
+      ],
+      "impact_direction": "mixed",
+      "scores": {
+        "total": 8.4,
+        "relevance": 7.5,
+        "novelty": 10.0,
+        "impact": 7.9,
+        "timeliness": 8.0
+      }
+    },
+    {
+      "id": 7,
+      "rank": 7,
+      "title": "US Senate vote fails to rein in Trump war powers on Iran",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.com/news/articles/c5yjj28jjd0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-03-04T23:42:08",
+      "category": "world",
+      "reasoning_chain": "US Senate fails to limit presidential war powers → Higher probability of US military action against Iran → Increased geopolitical risk in Middle East → Oil supply disruption fears → Global oil prices rise → Higher fuel costs for airlines and shipping → Defense contractors may see increased demand for weapons and systems",
+      "layman_explanation": "This political move makes it easier for the US to take military action against Iran, which could disrupt oil supplies from the Middle East. That might mean higher gas prices and more expensive plane tickets, while companies that make fighter jets and missiles could get more business.",
+      "affected_companies": [
+        "Lockheed Martin",
+        "Raytheon Technologies",
+        "Exxon Mobil",
+        "United Airlines"
+      ],
+      "affected_sectors": [
+        "Energy",
+        "Aerospace & Defense",
+        "Transportation"
+      ],
+      "impact_direction": "mixed",
+      "scores": {
+        "total": 8.38,
+        "relevance": 8.0,
+        "novelty": 10.0,
+        "impact": 7.9,
+        "timeliness": 6.0
+      }
+    }
+  ],
+  "statistics": {
+    "average_score": 8.735714285714286,
+    "top_story_score": 9.17,
+    "total_companies": 23,
+    "total_sectors": 14
+  }
+}

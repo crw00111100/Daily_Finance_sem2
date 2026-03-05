@@ -1,9 +1,15 @@
 import os
-print("Current working directory:", os.getcwd())
 import sys
-print("Python path:", sys.path)
 
-# src/ai_analyzer.py
+# 添加项目根目录到Python路径（无论从哪里运行都能找到config）
+current_dir = os.path.dirname(os.path.abspath(__file__))  # src目录
+project_root = os.path.dirname(current_dir)  # 项目根目录
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
+
+print("Current working directory:", os.getcwd())
+print("Project root:", project_root)
+print("Python path:", sys.path[:3])  # 只显示前3个路径
 """
 Step 2: AI-driven market impact analysis (using DeepSeek)
 Purpose: Analyze potential market impact of news events

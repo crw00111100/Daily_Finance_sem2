@@ -14,7 +14,14 @@ import sys
 
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from config.settings import OPENAI_API_KEY
+from config.settings import OPENAI_API_KEY, TTS_PROVIDER, TTS_VOICE
+
+import edge_tts
+import asyncio
+import nest_asyncio
+
+# Enable nested event loops for edge-tts
+nest_asyncio.apply()
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -24,6 +31,8 @@ class PodcastGenerator:
     def __init__(self, api_key: str = OPENAI_API_KEY):
         """Initialize Podcast generator"""
         self.client = OpenAI(api_key=api_key)
+        self.provider = TTS_PROVIDER
+        self.default_voice = TTS_VOICE
 
     def generate_script(self, ranked_df: pd.DataFrame, date: str) -> str:
         """
@@ -44,26 +53,45 @@ Layman explanation: {story.get('layman_explanation', '')}
 """
             stories_summary.append(summary)
 
-        prompt = f"""You are a professional financial podcast host. Please create a 15-20 minute solo podcast script based on the following {len(ranked_df)} stories.
+        prompt = f"""You are Eva, a professional financial analyst and podcast host. Create a 15-20 minute solo podcast script based on the following {len(ranked_df)} stories you've personally analyzed today.
+
+Host Profile:
+- Name: Eva
+- Style: Professional yet approachable, like a knowledgeable friend explaining markets over coffee
+- Tone: Warm, engaging, conversational with genuine enthusiasm for uncovering market connections
 
 Requirements:
-1. Solo host format - engaging, friendly, conversational tone
-2. Speak directly to the audience using "you" and "we"
-3. 3-4 minutes discussion per story
-4. Include warm opening and memorable closing
-5. Explain complex concepts in simple, everyday language
-6. Use relatable analogies and real-world examples
-7. Add occasional rhetorical questions to engage listeners
-8. Natural transitions between stories
+1. Opening Introduction:
+   - Greet listeners warmly
+   - Introduce yourself as Eva
+   - Briefly mention you've spent hours analyzing today's news to find the most important market connections
+   - Express genuine hope that your insights will be helpful
+
+2. Content Delivery:
+   - Solo host format with a natural, human speaking rhythm
+   - Address listeners directly using "you" and "we"
+   - Spend 3-4 minutes on each story
+   - Explain complex financial concepts in simple, everyday language
+   - Use relatable analogies and real-world examples
+   - Enforce direct, professional statements without rhetorical questions like 'Did you know?'
+   - Create smooth, natural transitions between stories, avoiding clichéd transitions like 'Let's dive in'
+
+3. Closing:
+   - Warm, memorable sign-off
+   - Encourage listeners to return tomorrow
+   - Sign off with your name (Eva)
 
 Today's stories:
 {''.join(stories_summary)}
 
-Script format (direct speech, no speaker labels):
-Hello everyone, welcome to Daily Finance Podcast...
-[continue with natural flow]
+Script format (direct speech, first person, as if you're actually speaking):
 
-Please generate the script directly in first person, as if you're speaking to listeners. No additional explanations or formatting.
+Example opening:
+"Hello everyone, and welcome to the Daily Finance Podcast. I'm Eva, and I've spent the last three hours digging through today's news to find the stories that really matter for your investments and understanding of the markets. I hope what I've uncovered will be helpful to you. Let's look at our first story..."
+
+[Continue with natural, conversational flow throughout]
+
+Please generate the complete script as if you're Eva speaking directly to listeners. No stage directions, no labels—just your voice.
 """
 
         response = self.client.chat.completions.create(
@@ -82,39 +110,74 @@ Please generate the script directly in first person, as if you're speaking to li
 
         return script
 
+    async def generate_with_edge_tts_async(self, script: str, output_path: Path, voice: str) -> Path:
+        """Async generation with Edge TTS"""
+        communicate = edge_tts.Communicate(script, voice)
+        await communicate.save(str(output_path))
+        return output_path
+
+    def generate_with_edge_tts(self, script: str, output_path: Path, voice: str) -> Path:
+        """Wrapper for async Edge TTS"""
+        try:
+            loop = asyncio.get_event_loop()
+            if loop.is_closed():
+                loop = asyncio.new_event_loop()
+                asyncio.set_event_loop(loop)
+        except RuntimeError:
+            loop = asyncio.new_event_loop()
+            asyncio.set_event_loop(loop)
+            
+        return loop.run_until_complete(self.generate_with_edge_tts_async(script, output_path, voice))
+
     def text_to_speech(self, script: str, output_path: Path,
-                       voice: str = "nova") -> Path:
+                       voice: str = None) -> Path:
         """
-        Convert script to audio using OpenAI TTS
+        Convert script to audio using OpenAI TTS or Edge TTS
 
         Args:
             script: Script text
             output_path: Output file path
-            voice: Voice option (alloy, echo, fable, onyx, nova, shimmer)
+            voice: Voice option (defaults to settings)
 
         Returns:
             Audio file path
         """
+        voice = voice or self.default_voice
+        
         logger.info(f"🔊 Converting text to speech...")
+        logger.info(f"   Provider: {self.provider}")
         logger.info(f"   Voice: {voice}")
         logger.info(f"   Output: {output_path}")
 
         try:
-            response = self.client.audio.speech.create(
-                model="tts-1-hd",  # high-quality model
-                voice=voice,
-                input=script,
-                speed=1.0
-            )
-
-            # Save audio
-            response.stream_to_file(output_path)
+            if self.provider == 'edge':
+                # Use Edge TTS
+                # Map OpenAI voices to Edge TTS voices if needed, or use directly
+                # Default to a good English voice if 'nova' is passed (which is OpenAI specific)
+                if voice in ['nova', 'alloy', 'echo', 'fable', 'onyx', 'shimmer']:
+                     voice = "en-US-JennyNeural" # Good default female voice
+                
+                self.generate_with_edge_tts(script, output_path, voice)
+                
+            else:
+                # Use OpenAI TTS
+                response = self.client.audio.speech.create(
+                    model="tts-1-hd",  # high-quality model
+                    voice=voice,
+                    input=script,
+                    speed=1.0
+                )
+    
+                # Save audio
+                response.stream_to_file(output_path)
 
             # Check file size
-            size_mb = output_path.stat().st_size / (1024 * 1024)
-            logger.info(f"✅ Audio generated: {size_mb:.1f} MB")
-
-            return output_path
+            if output_path.exists():
+                size_mb = output_path.stat().st_size / (1024 * 1024)
+                logger.info(f"✅ Audio generated: {size_mb:.1f} MB")
+                return output_path
+            else:
+                raise FileNotFoundError("Audio file not created")
 
         except Exception as e:
             logger.error(f"❌ TTS generation failed: {e}")
@@ -148,7 +211,7 @@ Please generate the script directly in first person, as if you're speaking to li
 
         # 2. Convert to speech
         audio_path = output_dir / f"podcast_{date}.mp3"
-        self.text_to_speech(script, audio_path, voice="nova")  # nova is female
+        self.text_to_speech(script, audio_path)  # uses default provider/voice
 
         logger.info(f"\n{'='*80}")
         logger.info(f"✅ Podcast Generation Complete")
@@ -172,11 +235,11 @@ def test_podcast_generator():
     files = list(Path('data/processed').glob('ranked_stories_*.json'))
 
     if not files:
-        print("❌ No ranked stories found. Run story_ranker.py first.")
+        print("X No ranked stories found. Run story_ranker.py first.")
         return
 
     latest_file = max(files, key=lambda p: p.stat().st_mtime)
-    print(f"📂 Loading: {latest_file}")
+    print(f">> Loading: {latest_file}")
 
     ranked_df = pd.read_json(latest_file)
 
@@ -189,7 +252,7 @@ def test_podcast_generator():
         date='2025-10-24'
     )
 
-    print(f"\n✅ Test complete!")
+    print(f"\n+ Test complete!")
     print(f"Script: {result['script_path']}")
     print(f"Audio:  {result['audio_path']}")
 

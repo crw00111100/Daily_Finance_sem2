@@ -1,0 +1,55 @@
+{
+  "start_time": "2026-03-05T17:36:38.183926",
+  "date": "2026-03-05",
+  "steps_completed": [
+    "step1_fetch_news",
+    "step2_analyze_news",
+    "step3_rank_stories",
+    "step4_generate_reports"
+  ],
+  "errors": [],
+  "step1_news_count": 10,
+  "step1_file": "data\\raw\\news_raw_20260305_173645.json",
+  "step2_analyzed_count": 10,
+  "step2_relevant_count": 10,
+  "step2_relevance_rate": "100.0%",
+  "step3_ranked_count": 7,
+  "step3_file": "data\\processed\\ranked_stories_20260305_173849.json",
+  "step3_stats": {
+    "total_stories": 7,
+    "date": "2026-03-05",
+    "average_scores": {
+      "relevance": 8.142857142857142,
+      "novelty": 10.0,
+      "impact": 8.914285714285713,
+      "timeliness": 6.571428571428571,
+      "total": 8.735714285714286
+    },
+    "top_story": {
+      "title": "Pentagon identifies six US soldiers killed in Iran conflict",
+      "score": 9.17,
+      "companies": [
+        "Lockheed Martin",
+        "Raytheon Technologies",
+        "Exxon Mobil",
+        "BP",
+        "Maersk",
+        "American International Group"
+      ]
+    },
+    "categories_distribution": {
+      "world": 7
+    },
+    "total_companies": 23
+  },
+  "step4_files": {
+    "markdown": "data\\outputs\\daily_report_2026-03-05.md",
+    "website_json": "data\\outputs\\daily_data_2026-03-05.json",
+    "email_html": "data\\outputs\\email_content_2026-03-05.html",
+    "source_urls_txt": "data\\outputs\\source_urls_2026-03-05.txt",
+    "email_json": "data\\outputs\\email_2026-03-05.json"
+  },
+  "end_time": "2026-03-05T17:38:49.599306",
+  "duration_seconds": 131.41538,
+  "duration_formatted": "2m 11s"
+}

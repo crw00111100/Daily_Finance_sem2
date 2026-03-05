@@ -47,7 +47,7 @@ LOG_LEVEL = 'INFO'
 LOG_FORMAT = '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 
 # ===== Podcast audio generate settings =====
-TTS_PROVIDER = 'openai'  
+TTS_PROVIDER = 'edge'  
 TTS_MODEL = 'tts-1-hd'   # OpenAI high quality model
 TTS_VOICE = 'nova'       # OpenAI voice option
 # Optional voices: alloy, echo, fable, onyx, nova, shimmer

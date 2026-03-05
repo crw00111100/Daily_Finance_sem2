@@ -10,7 +10,7 @@ import pandas as pd
 import json
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Optional
 import logging
 
 logging.basicConfig(level=logging.INFO)
@@ -30,7 +30,7 @@ class ReportGenerator:
         
         logger.info(f"✅ ReportGenerator initialized (output_dir={output_dir})")
 
-    def generate_source_urls_txt(self, ranked_df: pd.DataFrame, date: str = None) -> str:
+    def generate_source_urls_txt(self, ranked_df: pd.DataFrame, date: Optional[str] = None) -> str:
         """
         Generate a plain-text list of URLs (for NotebookLM)
         
@@ -60,7 +60,7 @@ class ReportGenerator:
         
         return txt_content
 
-    def save_source_urls_txt(self, txt_content: str, date: str = None) -> Path:
+    def save_source_urls_txt(self, txt_content: str, date: Optional[str] = None) -> Path:
         """
         Save the URL-list text file
         
@@ -81,7 +81,7 @@ class ReportGenerator:
         return filepath
     
     def generate_markdown_report(self, ranked_df: pd.DataFrame, 
-                                 date: str = None) -> str:
+                                 date: Optional[str] = None) -> str:
         """
         Generate a Markdown report (optimized for NotebookLM)
         
@@ -256,8 +256,8 @@ Every morning, we select the most valuable market insights for you.
         return report
     
     def generate_website_data(self, ranked_df: pd.DataFrame, 
-                             podcast_filename: str = None,
-                             date: str = None) -> Dict:
+                             podcast_filename: Optional[str] = None,
+                             date: Optional[str] = None) -> Dict:
         """
         Generate JSON data for the website
         
@@ -337,7 +337,7 @@ Every morning, we select the most valuable market insights for you.
         
         return data
     
-    def save_markdown_report(self, report: str, date: str = None) -> Path:
+    def save_markdown_report(self, report: str, date: Optional[str] = None) -> Path:
         """
         Save Markdown report
         
@@ -357,7 +357,7 @@ Every morning, we select the most valuable market insights for you.
         
         return filepath
     
-    def save_website_data(self, data: Dict, date: str = None) -> Path:
+    def save_website_data(self, data: Dict, date: Optional[str] = None) -> Path:
         """
         Save website data
         
@@ -378,8 +378,8 @@ Every morning, we select the most valuable market insights for you.
         return filepath
     
     def generate_email_content(self, ranked_df: pd.DataFrame, 
-                              podcast_url: str = None,
-                              date: str = None) -> str:
+                               podcast_url: Optional[str] = None,
+                               date: Optional[str] = None) -> str:
         """
         Generate email notification content (HTML format)
         
@@ -475,9 +475,68 @@ Every morning, we select the most valuable market insights for you.
         
         return email_html
     
+    def generate_email_json(self, ranked_df: pd.DataFrame, 
+                           podcast_url: Optional[str] = None,
+                           date: Optional[str] = None) -> Dict:
+        """
+        Generate JSON content for email (for Frontend Edge Function)
+        
+        Args:
+            ranked_df: Ranked stories
+            podcast_url: Podcast link
+            date: Date
+            
+        Returns:
+            JSON dictionary with subject, preview, and html
+        """
+        if date is None:
+            date = datetime.now().strftime('%Y-%m-%d')
+            
+        # Generate HTML content
+        html_content = self.generate_email_content(ranked_df, podcast_url, date)
+        
+        # Create preview text (first story title)
+        preview_text = "Today's financial insights"
+        if not ranked_df.empty:
+            first_story = ranked_df.iloc[0]
+            preview_text = f"Top story: {first_story.get('title', 'Market Update')}"
+            
+        # Create subject
+        subject = f"Daily Finance Podcast - {date} News Summary"
+        
+        email_data = {
+            "date": date,
+            "subject": subject,
+            "preview_text": preview_text,
+            "html_content": html_content,
+            "generated_at": datetime.now().isoformat()
+        }
+        
+        return email_data
+
+    def save_email_json(self, data: Dict, date: Optional[str] = None) -> Path:
+        """
+        Save email JSON data
+        
+        Returns:
+            File path
+        """
+        if date is None:
+            date = datetime.now().strftime('%Y-%m-%d')
+        
+        filename = f"email_{date}.json"
+        filepath = self.output_dir / filename
+        
+        with open(filepath, 'w', encoding='utf-8') as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+        
+        logger.info(f"✅ Email JSON saved: {filepath}")
+        
+        return filepath
+    
     def generate_all(self, ranked_df: pd.DataFrame, 
-                    podcast_filename: str = None,
-                    date: str = None) -> Dict[str, Path]:
+                    podcast_filename: Optional[str] = None,
+                    date: Optional[str] = None) -> Dict[str, Path]:
         """
         Generate all formats of reports
         
@@ -518,6 +577,11 @@ Every morning, we select the most valuable market insights for you.
         urls_txt = self.generate_source_urls_txt(ranked_df, date)
         urls_path = self.save_source_urls_txt(urls_txt, date)
         results['source_urls_txt'] = urls_path
+        
+        # 5. NEW: Email JSON (for Lovable/Supabase)
+        email_data = self.generate_email_json(ranked_df, date=date)
+        email_json_path = self.save_email_json(email_data, date)
+        results['email_json'] = email_json_path
         
         logger.info(f"\n✅ All reports generated successfully!")
         

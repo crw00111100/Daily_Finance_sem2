@@ -1,0 +1,1879 @@
+[
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Iran targets headquarters of Iranian Kurdish forces in Iraq",
+    "description":"Tehran's strikes come amid speculation that the US wants Iranian Kurdish groups to join the fight against Iran.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c2k88y1147jo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T08:18:19",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Shipping"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "BP",
+      "Maersk"
+    ],
+    "reasoning_chain":"Iran strikes Kurdish groups in Iraq → Escalates regional tensions near key oil producer → Raises risk of supply disruptions in Middle East → Global oil prices increase → Higher costs for energy companies and shipping lines → Defense contractors may see increased demand for security\/military equipment",
+    "impact_direction":"mixed",
+    "layman_explanation":"Tensions in the Middle East could make oil more expensive, raising costs for shipping and energy companies, while defense firms might get more business.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Pentagon identifies six US soldiers killed in Iran conflict",
+    "description":"The US soldiers were killed after a drone evaded air defences to hit a command centre in Port Shuaiba, Kuwait, on Sunday.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c4gq33ynl07o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T01:42:40",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Energy",
+      "Aerospace & Defense",
+      "Transportation",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon Technologies",
+      "Exxon Mobil",
+      "BP",
+      "Maersk",
+      "AIG"
+    ],
+    "reasoning_chain":"US soldiers killed in Iran conflict → Heightened risk of direct US-Iran military escalation → Potential disruption to Strait of Hormuz shipping → Global oil supply fears spike oil prices → Higher costs for airlines, shipping, and energy-intensive industries → Increased demand for air defense systems and military contractors → Higher geopolitical risk premiums for insurers in the region",
+    "impact_direction":"mixed",
+    "layman_explanation":"This news makes a bigger fight between the US and Iran more likely, which could block a key oil shipping route. That might push up gas prices and shipping costs. Companies that make missiles and defense systems could see more orders, while insurance for ships in the area gets more expensive.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"US sub sinks Iranian warship in Indian Ocean, Hegseth says",
+    "description":"Sri Lanka's navy says around 140 people are feared missing after a military vessel went down off its southern coast.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c0e55g03v2zo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T06:52:36",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Shipping & Logistics",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Exxon Mobil",
+      "Lockheed Martin",
+      "A.P. Moller - Maersk",
+      "Chubb"
+    ],
+    "reasoning_chain":"US sub sinks Iranian warship in Indian Ocean → Heightens US-Iran tensions in key shipping lane → Risk of retaliatory attacks on commercial vessels or oil infrastructure → Increased war risk premiums for shipping & insurance → Potential disruption to oil flows through Strait of Hormuz → Oil prices could spike → Impacts energy companies' costs and defense contractor sentiment",
+    "impact_direction":"negative",
+    "layman_explanation":"A clash between the US and Iran in a busy shipping area could make oil tankers and cargo ships more expensive to insure and might threaten oil supplies, pushing up fuel prices. Defense companies might see more interest in their products.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"China sets lowest economic growth target since 1991",
+    "description":"It is also the first time the target has been lowered since it was cut to \"around 5%\" in 2023.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cqxddwl93qjo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T03:10:52",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Industrial Metals",
+      "Luxury Goods",
+      "Industrial Machinery",
+      "Construction Materials"
+    ],
+    "affected_companies":[
+      "Rio Tinto",
+      "BHP Group",
+      "LVMH",
+      "Caterpillar",
+      "Vale S.A."
+    ],
+    "reasoning_chain":"China lowers growth target → Reduced infrastructure and construction spending expected → Lower demand for industrial metals like iron ore and copper → Prices for these commodities fall → Mining companies' revenues decline → Luxury goods demand may soften as Chinese consumer confidence wanes → Industrial machinery sales to China may slow",
+    "impact_direction":"negative",
+    "layman_explanation":"When China aims for slower growth, it builds fewer roads, bridges, and buildings. That means less need for materials like steel and copper, which hurts mining companies. Also, when Chinese consumers feel less confident about the economy, they might cut back on expensive handbags and watches.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Trade court orders tariff refunds in setback for Trump administration",
+    "description":"A trade court has cleared the way for businesses to receive refunds for tariffs that the Supreme Court struck down last month.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c1d66k5r1x4o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T00:13:16",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Industrials",
+      "Consumer Discretionary",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "Walmart",
+      "Target",
+      "Home Depot",
+      "Ford",
+      "General Motors"
+    ],
+    "reasoning_chain":"Trade court orders tariff refunds → Businesses to recover previously paid duties → Improves cash flow for importers → Reduces cost pressures from past tariffs → May boost profitability or allow price cuts → Particularly benefits companies that imported heavily tariffed goods (e.g., steel, aluminum, Chinese consumer goods)",
+    "impact_direction":"positive",
+    "layman_explanation":"Stores and manufacturers that paid extra fees on imported goods under past trade rules could get money back, potentially lowering their costs and maybe even prices for some products.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Millions of Cubans plunged into darkness as fuel crisis deepens",
+    "description":"Fuel shortages have been exacerbated by a US oil blockade since the seizure of Venezuelan President Nicolás Maduro.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cx2ggpq1742o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T22:46:53",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Shipping & Logistics",
+      "Agriculture",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "Royal Caribbean Cruises",
+      "Carnival Corporation",
+      "Archer-Daniels-Midland",
+      "Bunge",
+      "Coca-Cola"
+    ],
+    "reasoning_chain":"Fuel crisis in Cuba deepens due to US oil blockade linked to Venezuela → Potential for increased regional instability and shipping disruptions in Caribbean → Higher fuel and insurance costs for cruise lines and cargo ships → Increased costs for agricultural commodity transport (e.g., sugar) → Higher input prices for food and beverage companies → Possible consumer price increases or margin pressure.",
+    "impact_direction":"negative",
+    "layman_explanation":"Trouble getting fuel in Cuba could make it more expensive and risky for cruise ships and cargo to operate nearby, potentially raising costs for things like sugar and eventually making some groceries and drinks pricier.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Russia blames Ukrainian naval drones as tanker sinks in Mediterranean",
+    "description":"The Arctic Metagaz went down between Libya and Malta after it was hit by explosions and a fire, Libyan officials say.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cr5ll27z52do?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T18:14:04",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Shipping",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Frontline Ltd.",
+      "Euronav",
+      "Teekay Tankers",
+      "Chubb Ltd.",
+      "Allianz"
+    ],
+    "reasoning_chain":"Tanker sinking in Mediterranean → Heightened risk perception for vessels in Black Sea\/Mediterranean → War risk insurance premiums spike for shipping → Increased transport costs for oil\/gas → Potential rerouting delays → Higher costs for energy shippers and insurers → Pressure on margins and claims",
+    "impact_direction":"negative",
+    "layman_explanation":"When tankers get attacked, shipping companies face much higher insurance costs, which can make transporting oil and gas more expensive. This might lead to higher fuel prices or squeeze profits for shipping firms.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Spain's Pedro Sánchez hits back at Trump threat to sever trade saying 'no to war'",
+    "description":"Spain's prime minister delivers a strong rebuttal to US President Donald Trump's threat to end trade with his country.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c93wwq1n542o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T20:42:35",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Consumer Staples",
+      "Industrials",
+      "Energy"
+    ],
+    "affected_companies":[
+      "Inditex",
+      "Ford",
+      "Repsol",
+      "General Motors"
+    ],
+    "reasoning_chain":"Trump threatens to sever US-Spain trade → Potential tariffs or trade barriers → Spanish exports (e.g., olive oil, wine, auto parts) face higher costs → US consumer prices rise for these goods → Spanish companies reliant on US market see revenue risk → US companies with Spanish supply chains face cost pressure → Broader EU-US trade tensions could escalate, affecting industrial and energy sectors.",
+    "impact_direction":"negative",
+    "layman_explanation":"If the US and Spain get into a trade fight, things like Spanish olive oil, wine, or car parts could become more expensive in American stores. Spanish companies selling to the US might lose business, and American companies using Spanish supplies could face higher costs.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"US Senate vote fails to rein in Trump war powers on Iran",
+    "description":"The measure, passed largely along party lines, would halt US military action until approved by Congress.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/c5yjj28jjd0o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T23:42:08",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Energy",
+      "Aerospace & Defense",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Raytheon Technologies",
+      "Exxon Mobil",
+      "United Airlines",
+      "Maersk"
+    ],
+    "reasoning_chain":"Senate fails to limit presidential war powers → Higher perceived risk of US-Iran military escalation → Potential disruption to Strait of Hormuz oil shipments → Global oil prices rise → Increased costs for airlines and shipping companies → Defense contractors may see higher demand for weapons and systems → Energy companies face volatile pricing and potential supply constraints",
+    "impact_direction":"mixed",
+    "layman_explanation":"This political move keeps the door open for potential US military action against Iran. If tensions rise, it could disrupt oil shipments from the Middle East, making fuel more expensive for airlines and shipping. Defense companies might get more orders, but overall, it adds uncertainty that could push up costs for many businesses.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"The devastating conflict where both sides have reasons to keep fighting",
+    "description":"A strong supply of weapons and a history of long wars make Sudan's conflict particularly troubling.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/czx70y0l75wo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-05T00:05:23",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Commodities",
+      "Industrials",
+      "Aerospace & Defense"
+    ],
+    "affected_companies":[
+      "Boeing",
+      "Lockheed Martin",
+      "Airbus",
+      "Vale",
+      "Barrick Gold"
+    ],
+    "reasoning_chain":"Sudan conflict prolongs → Regional instability in East Africa → Disruption to Red Sea shipping routes → Increased shipping costs and delays → Higher transport costs for commodities like gold and agricultural goods → Potential for increased defense spending and arms sales → Benefiting defense contractors with global reach",
+    "impact_direction":"mixed",
+    "layman_explanation":"Fighting in Sudan could make shipping goods through nearby waters trickier and costlier, potentially raising prices for things like gold and food imports. Companies that make military equipment might see more orders due to regional tensions.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"How depleted weapons stockpiles could affect the Iran conflict",
+    "description":"Weapons stocks will not alone decide the outcome of this conflict, but it's certainly a significant factor, writes the BBC's Jonathan Beale.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cdxzzqe82d2o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T20:57:50",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Aerospace & Defense",
+      "Industrial Metals",
+      "Energy"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Northrop Grumman",
+      "BAE Systems",
+      "Rio Tinto",
+      "Exxon Mobil"
+    ],
+    "reasoning_chain":"Depleted weapons stockpiles in Iran conflict → Increased demand for military replenishment and resupply → Higher orders for defense contractors and ammunition producers → Increased demand for metals like steel, aluminum, and rare earths → Potential for conflict escalation disrupting oil shipping lanes → Higher oil prices and insurance costs",
+    "impact_direction":"positive",
+    "layman_explanation":"If countries need to restock weapons due to the conflict, defense companies could see more business. It might also push up prices for metals used in weapons and could make oil shipments riskier and more expensive.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"'Every day feels like a month': Iranians describe life under US-Israeli strikes",
+    "description":"Iranians are coping with daily strikes, internet blackouts, and security crackdowns - all while trying to stay in touch with loved ones.",
+    "link":"https:\/\/www.bbc.com\/news\/articles\/cj4zze5lzjpo?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T19:31:24",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Defense",
+      "Telecommunications",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Ericsson",
+      "Allianz"
+    ],
+    "reasoning_chain":"Persistent strikes and instability in Iran → Heightened regional tensions and potential for supply disruptions → Increased risk premium on oil prices → Higher costs for energy companies and transport sectors; Increased demand for defense\/security equipment; Telecommunications infrastructure damage affects service providers; Insurance premiums rise for regional assets.",
+    "impact_direction":"mixed",
+    "layman_explanation":"Ongoing strikes in Iran could make oil prices jumpy, raising costs for companies like Exxon and potentially your gas bill. Defense contractors might see more orders, while phone networks and insurers face higher risks in the area.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"BBC World",
+    "category":"world",
+    "title":"Watershed moment as Russia's sporting exile ends",
+    "description":"Sports Editor Dan Roan analyses Russia's controversial return to global sporting action at the Winter Paralympics and what it might mean for other sports.",
+    "link":"https:\/\/www.bbc.com\/sport\/articles\/ckgzzepvgx2o?at_medium=RSS&at_campaign=rss",
+    "published":"2026-03-04T17:57:28",
+    "fetched_at":"2026-03-05T17:06:40.023140",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Media",
+      "Travel & Leisure"
+    ],
+    "affected_companies":[
+      "Nike",
+      "Adidas",
+      "Coca-Cola",
+      "Disney",
+      "Booking Holdings"
+    ],
+    "reasoning_chain":"Russia's sporting exile ends → Potential easing of soft sanctions and cultural isolation → Increased sponsorship and advertising opportunities for Western brands in Russia → Higher marketing spend and revenue potential for sportswear and beverage companies → Possible return of Russian athletes to major events boosting viewership and ad revenue for media → Travel to Russia for events may rise, benefiting travel platforms",
+    "impact_direction":"positive",
+    "layman_explanation":"If Russia is back in big sports events, companies like Nike or Coca-Cola might start advertising there again, and more people could travel to watch games, giving a boost to those businesses.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Europe confronts threat of another energy crisis",
+    "description":"Rerouting of LNG tanker bound for France to Asia signals escalating competition for gas supplies due to Iran war",
+    "link":"https:\/\/www.ft.com\/content\/d48f6a08-0b7d-4a01-a84f-b0fbecf03915",
+    "published":"2026-03-05T08:48:59",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Utilities",
+      "Industrials",
+      "Materials"
+    ],
+    "affected_companies":[
+      "TotalEnergies",
+      "Engie",
+      "Air Liquide",
+      "BASF",
+      "ArcelorMittal"
+    ],
+    "reasoning_chain":"Iran war escalates → LNG tanker rerouted from Europe to Asia → European gas supply tightens → Natural gas prices rise in Europe → Higher energy costs for factories and power plants → Industrial production costs increase → Potential factory slowdowns or closures → Impacts chemical producers (BASF) and steelmakers (ArcelorMittal) → Utilities (Engie) face higher input costs → May lead to higher consumer energy bills",
+    "impact_direction":"negative",
+    "layman_explanation":"A war-related scramble for gas means Europe might face another winter of expensive heating and power bills, and factories could slow down or become more costly to run, affecting everything from chemical plants to steel mills.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"South Korea leads rebound from market rout after Iran attack",
+    "description":"Stocks recover some losses after President Lee Jae Myung orders activation of $68bn market stabilisation fund",
+    "link":"https:\/\/www.ft.com\/content\/795fc5e9-5dbd-4b3d-9677-adf00e7728db",
+    "published":"2026-03-05T08:42:41",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Financials",
+      "Technology",
+      "Energy",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Samsung Electronics",
+      "Hyundai Motor",
+      "SK Hynix",
+      "Korea Electric Power",
+      "POSCO"
+    ],
+    "reasoning_chain":"Iran attack → global market volatility → South Korean stocks fall sharply → President orders $68bn market stabilization fund activation → direct government intervention to buy stocks and bonds → immediate liquidity injection and confidence boost → likely rapid rebound in major Korean indices and blue-chip stocks → reduced systemic risk for Korean exporters and financial firms → potential spillover confidence to other Asian markets.",
+    "impact_direction":"positive",
+    "layman_explanation":"When global markets got shaky after the Iran news, South Korea stepped in with a huge emergency fund to buy stocks and stop the panic. This is like a safety net that quickly props up big Korean companies, making their shares likely to bounce back faster.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"On ignoring geopolitics, buying bubbles and hoarding gold",
+    "description":"Insights from the UBS Investment Returns Yearbook",
+    "link":"https:\/\/www.ft.com\/content\/1693fd94-ea71-4238-a2b8-ed418567c31c",
+    "published":"2026-03-05T06:30:03",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Financials",
+      "Commodities",
+      "Consumer Staples",
+      "Technology"
+    ],
+    "affected_companies":[
+      "SPDR Gold Trust (GLD)",
+      "Barrick Gold",
+      "NVIDIA",
+      "Meta Platforms",
+      "Procter & Gamble",
+      "Coca-Cola"
+    ],
+    "reasoning_chain":"UBS report highlights ignoring geopolitics and buying bubbles → Investors may seek safe-haven assets like gold → Gold demand and prices rise → Benefits gold miners and ETFs → Report warns of bubble risks in tech\/AI → Potential for sentiment shift away from high-valuation tech stocks → Consumer staples favored for stability during uncertainty → Geopolitical tensions can disrupt supply chains, raising costs for global brands",
+    "impact_direction":"mixed",
+    "layman_explanation":"A big bank report says people are overlooking global tensions and chasing hot investments. This could make more investors buy gold for safety, helping gold-related funds and miners. It also warns that popular tech stocks might be overpriced, which could cool their rally. Companies selling everyday items like soap and soda might get more attention as steady bets if markets get shaky.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Analysts’ views: rate markets are buying the weeks not months narrative on the Iran war",
+    "description":"Despite the risks to inflation, forward rates remain optimistically priced",
+    "link":"https:\/\/www.ft.com\/content\/d30dc9b3-4858-49da-af4c-bdd913246921",
+    "published":"2026-03-05T05:30:03",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Energy",
+      "Defense & Aerospace",
+      "Transportation",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "Maersk",
+      "Chubb"
+    ],
+    "reasoning_chain":"Rate markets pricing short Iran conflict duration → Reduced fear of prolonged Middle East disruption → Oil prices may stabilize or dip near-term but remain volatile → Lower shipping risk premiums possible → Defense stocks see temporary relief but long-term demand intact → Insurers face uncertain claims environment",
+    "impact_direction":"mixed",
+    "layman_explanation":"If markets think a war with Iran won't drag on, oil prices might not spike as much, which could keep gas and shipping costs from soaring. Defense companies might see less immediate panic-buying, but insurance for ships in the region stays tricky.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"SpaceX: the final frontier of IPOs",
+    "description":"Can Elon Musk’s moonshot deliver the mooted $1.75tn valuation?",
+    "link":"https:\/\/www.ft.com\/content\/5bf1fe0c-1593-49b7-aaf1-18e7da9b36ed",
+    "published":"2026-03-05T05:00:34",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.5,
+    "affected_sectors":[
+      "Aerospace & Defense",
+      "Technology",
+      "Telecommunications",
+      "Renewable Energy",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "Boeing",
+      "Lockheed Martin",
+      "Northrop Grumman",
+      "Amazon",
+      "Apple",
+      "AT&T",
+      "Verizon",
+      "First Solar",
+      "Enphase Energy",
+      "Tesla",
+      "United Launch Alliance (ULA) via parent companies"
+    ],
+    "reasoning_chain":"SpaceX IPO at $1.75tn valuation → Massive capital influx and public market scrutiny → Accelerates SpaceX's Starlink, Starship, and launch capabilities → Disrupts satellite internet, space launch, and defense contracts → Competitors face pricing pressure and market share loss → May spur consolidation or innovation race in aerospace\/telecom → Could lower costs for global connectivity, impacting tech and media companies → Tesla and renewable energy sectors may see sentiment boost from Musk's success halo.",
+    "impact_direction":"mixed",
+    "layman_explanation":"If SpaceX goes public with a sky-high value, it could shake up everything from satellite internet to rocket launches. Companies like Boeing and AT&T might face tougher competition, while tech firms could get cheaper internet options. Elon Musk's other ventures, like Tesla, might also get a confidence boost from investors.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Gulf oil producers face race to resume exports before storage fills up",
+    "description":"Analysts estimate Saudi Arabia has roughly two weeks before it would need to start cutting crude output",
+    "link":"https:\/\/www.ft.com\/content\/aaaad78b-2980-4bb3-90f8-e8d7ab617796",
+    "published":"2026-03-05T05:00:34",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Transportation",
+      "Chemicals"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Chevron",
+      "BP",
+      "Marathon Petroleum",
+      "Delta Air Lines",
+      "Dow Inc."
+    ],
+    "reasoning_chain":"Saudi storage nearing capacity → Potential forced crude production cuts → Reduced global oil supply → Oil prices likely rise → Higher fuel costs for airlines and shipping → Increased input costs for chemical producers using oil → Pressure on energy company revenues if cuts occur, but price support if supply tightens",
+    "impact_direction":"mixed",
+    "layman_explanation":"If Saudi Arabia runs out of room to store its oil, it may have to pump less. Less oil on the market could mean higher prices for gasoline, jet fuel, and many plastics, hitting airlines and manufacturers, but potentially helping other oil producers.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Fertiliser disruption from Iran conflict prompts global food shortage warnings",
+    "description":"Prices have jumped and exports been hit as war puts pressure on one of the world’s largest producers",
+    "link":"https:\/\/www.ft.com\/content\/7efe2060-8112-47aa-ad33-628ed2eb80ed",
+    "published":"2026-03-05T05:00:34",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Agriculture",
+      "Chemicals",
+      "Consumer Staples",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "CF Industries",
+      "Mosaic",
+      "Yara International",
+      "Archer-Daniels-Midland",
+      "Bunge",
+      "Kellogg's",
+      "General Mills",
+      "Maersk"
+    ],
+    "reasoning_chain":"Conflict in Iran disrupts fertilizer production\/export → Global fertilizer supply tightens and prices surge → Farmers face higher input costs, may reduce planting or yields → Global crop production (wheat, corn, soy) potentially declines → Food commodity prices rise globally → Food manufacturers (Kellogg's, General Mills) face higher raw material costs, squeezing margins → Higher food prices can reduce consumer spending on other goods → Disruption to Persian Gulf shipping routes increases transport costs for all goods (impacting Maersk and global trade).",
+    "impact_direction":"negative",
+    "layman_explanation":"Fertilizer is like vitamins for crops. Trouble in Iran, a major producer, means less fertilizer and higher prices for farmers worldwide. That could lead to smaller harvests and more expensive basic foods like bread and cereal. It also makes shipping everything else more costly and tricky.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Coal prices jump as utilities seek alternative to gas",
+    "description":"Energy crisis sparked by war in Iran has raised prospect of restarting mothballed coal power plants",
+    "link":"https:\/\/www.ft.com\/content\/4495eeae-7a89-44d0-a926-b9380112714d",
+    "published":"2026-03-05T05:00:34",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Utilities",
+      "Materials",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Peabody Energy",
+      "Arch Resources",
+      "Alliance Resource Partners",
+      "NextEra Energy",
+      "Southern Company",
+      "Caterpillar"
+    ],
+    "reasoning_chain":"War in Iran disrupts natural gas supply → Global energy crisis intensifies → Utilities seek alternative fuels → Demand for coal surges → Coal prices jump → Coal mining companies benefit → Utilities face higher input costs → Potential restart of coal plants boosts equipment demand → Mining equipment makers see increased orders",
+    "impact_direction":"mixed",
+    "layman_explanation":"If the war in Iran makes natural gas harder to get, power companies might turn back to coal to keep the lights on. This could be good news for coal mining companies but might raise costs for your electric bill. Companies that make mining equipment could also see more business.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Iran attacks show the perils of following America’s economic lead",
+    "description":"A growth plan of renewable energy and diversified trade is far better than guzzling fossil fuels and aligning with the US",
+    "link":"https:\/\/www.ft.com\/content\/8dc24319-631e-4477-a002-668a410c40e9",
+    "published":"2026-03-05T05:00:34",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Energy",
+      "Renewable Energy",
+      "Industrial Metals",
+      "Transportation"
+    ],
+    "affected_companies":[
+      "NextEra Energy",
+      "Vestas Wind Systems",
+      "Freeport-McMoRan",
+      "Maersk"
+    ],
+    "reasoning_chain":"News critiques US-aligned fossil fuel reliance → Could accelerate policy shifts toward renewables in emerging markets → Increased demand for wind\/solar equipment and related metals like copper → Boost for renewable energy developers and copper miners → Simultaneously, reduced long-term fossil fuel alignment may pressure traditional oil transport and shipping routes → Impact on global logistics and energy trade patterns.",
+    "impact_direction":"mixed",
+    "layman_explanation":"If more countries follow the advice to ditch fossil fuels and go green, companies that build wind turbines or mine copper for wiring could see more business, while shipping and oil transport might face slower growth. It's like a push for solar panels over gas stations.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"UK energy suppliers pull fixed-tariff deals as Iran crisis drives up prices",
+    "description":"Household providers withdraw or raise tariffs after surge in wholesale costs",
+    "link":"https:\/\/www.ft.com\/content\/37765985-dc30-4de3-ab17-9a58dad2049e",
+    "published":"2026-03-05T05:00:34",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":8.5,
+    "affected_sectors":[
+      "Energy",
+      "Utilities",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Centrica (British Gas owner)",
+      "SSE",
+      "E.ON",
+      "Uniper",
+      "Ryanair",
+      "easyJet"
+    ],
+    "reasoning_chain":"Iran crisis → Geopolitical risk in Middle East → Oil and natural gas prices surge → Wholesale energy costs rise sharply → UK energy suppliers withdraw fixed tariffs to avoid losses → Higher household energy bills expected → Reduced consumer spending power → Potential demand pressure on airlines and other discretionary spending",
+    "impact_direction":"negative",
+    "layman_explanation":"Trouble with Iran is making oil and gas more expensive. That pushes up costs for energy companies, so they're pulling cheap fixed-rate deals. Your home heating and electricity bills will likely go up, leaving less money for holidays or eating out.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Israel hits Iran and Lebanon on sixth day of conflict",
+    "description":"US Senate votes down effort to stop Trump from taking more military action without congressional approval",
+    "link":"https:\/\/www.ft.com\/content\/923c67e7-99d0-4044-9228-8ae381369822",
+    "published":"2026-03-05T00:06:23",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Defense & Aerospace",
+      "Shipping & Logistics",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Lockheed Martin",
+      "BP",
+      "Maersk",
+      "AIG"
+    ],
+    "reasoning_chain":"Israel-Iran-Lebanon conflict escalation → Heightened risk of regional war → Potential disruption to Strait of Hormuz oil shipments → Global oil supply fears → Oil prices spike → Higher costs for airlines, shipping, and energy-intensive industries → Increased demand for defense stocks and war risk insurance → Market volatility rises",
+    "impact_direction":"negative",
+    "layman_explanation":"If this conflict shuts down a key oil shipping route, gas prices could jump worldwide, making everything from plane tickets to shipping goods more expensive. Defense companies might see more orders, but overall market uncertainty increases.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Plunge in South Korean stocks saps an astounding market ride for now",
+    "description":"It will take time for a durable equity base to be formed after momentum has been broken",
+    "link":"https:\/\/www.ft.com\/content\/7529506e-a47e-40a0-b158-355f9845da49",
+    "published":"2026-03-05T00:01:01",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Financials",
+      "Technology",
+      "Consumer Discretionary",
+      "Semiconductors"
+    ],
+    "affected_companies":[
+      "Samsung Electronics",
+      "SK Hynix",
+      "Hyundai Motor",
+      "Kia",
+      "Naver",
+      "Kakao"
+    ],
+    "reasoning_chain":"Plunge in South Korean stocks → Momentum broken, durable base takes time → Reduced investor confidence in Korean market → Foreign capital outflow → Korean won weakens → Higher import costs for tech\/energy inputs → Squeezes margins for exporters like Samsung → Global tech supply chain sentiment dampened → May affect chip\/auto demand forecasts",
+    "impact_direction":"negative",
+    "layman_explanation":"When a major market like South Korea stumbles, it can shake confidence globally. This might make Korean companies like Samsung and Hyundai less attractive to investors, potentially weakening the Korean won and making their imported materials more expensive. That could lead to higher prices for things like phones and cars, or squeeze company profits.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Bitcoin and crypto stocks surge amid relief rally for risky assets",
+    "description":"Trump’s insistence that ‘we are not going to allow’ banks to undermine crypto legislation also boosts sector",
+    "link":"https:\/\/www.ft.com\/content\/25683df2-43dd-4c81-8258-73b9fa0bebff",
+    "published":"2026-03-04T22:09:44",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Financials",
+      "Technology",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Coinbase",
+      "MicroStrategy",
+      "NVIDIA",
+      "PayPal",
+      "Block"
+    ],
+    "reasoning_chain":"Trump's pro-crypto stance → reduces regulatory uncertainty for crypto → boosts Bitcoin price → increases trading revenue for crypto exchanges like Coinbase → lifts value of crypto holdings for firms like MicroStrategy → may spur demand for crypto-related tech (e.g., NVIDIA GPUs for mining) → could accelerate adoption in payments, affecting fintech firms like PayPal and Block.",
+    "impact_direction":"positive",
+    "layman_explanation":"If politicians support crypto rules, it makes Bitcoin and related companies less risky to invest in. This could mean more people trade crypto on platforms like Coinbase, boosting their business, and companies holding Bitcoin see their investments grow. It might also encourage more use of crypto in everyday payments.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Cushman & Wakefield sued over climate risk to worker retirement savings",
+    "description":"Case could influence wider legal questions about how long-term risks apply to fiduciary duties",
+    "link":"https:\/\/www.ft.com\/content\/9ac7b88d-db51-4238-98ff-42499ecfdabb",
+    "published":"2026-03-04T20:03:33",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Financials",
+      "Real Estate",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Cushman & Wakefield",
+      "CBRE Group",
+      "Jones Lang LaSalle",
+      "BlackRock",
+      "Vanguard"
+    ],
+    "reasoning_chain":"Cushman & Wakefield sued over climate risk to retirement savings → Case sets legal precedent on fiduciary duties regarding long-term risks → All major real estate and asset managers must reassess climate disclosures and investment strategies → Increased compliance costs and potential liability → Could lead to divestment from climate-exposed assets like coastal properties or carbon-intensive industries → Impacts valuations and operations for real estate services and asset management firms.",
+    "impact_direction":"negative",
+    "layman_explanation":"If this lawsuit succeeds, it could force big property and investment companies to treat climate change like a financial risk—like a hidden debt. They might have to spend more on legal checks, avoid risky properties (like those in flood zones), or even sell them, which could shake up the real estate and investment world.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"BIS defends its global rulemaking role against US criticism",
+    "description":"Trump administration officials are suspicious of standards being set for American banks by a Europe-based body",
+    "link":"https:\/\/www.ft.com\/content\/aba5f0c5-3538-4548-b227-b08e25a2cdb8",
+    "published":"2026-03-04T20:00:39",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Financials",
+      "Banking"
+    ],
+    "affected_companies":[
+      "JPMorgan Chase",
+      "Bank of America",
+      "Citigroup",
+      "Goldman Sachs",
+      "Morgan Stanley"
+    ],
+    "reasoning_chain":"US criticism of BIS → Potential US resistance to global banking standards → Regulatory divergence between US and other major economies → Increased compliance costs and uncertainty for large US banks → Possible competitive disadvantages in international operations → Impact on bank profitability and stock valuations",
+    "impact_direction":"negative",
+    "layman_explanation":"If the US pushes back on global banking rules, it could create a regulatory patchwork that makes it more complicated and expensive for big American banks to operate worldwide, potentially hurting their profits.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests",
+    "description":"Officials say US and Israeli strikes were successfully taking out launchers and stockpiles",
+    "link":"https:\/\/www.ft.com\/content\/9a9b0127-1014-4186-99e3-893603011cef",
+    "published":"2026-03-04T18:04:59",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Defense & Aerospace",
+      "Shipping & Logistics",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Exxon Mobil",
+      "Lockheed Martin",
+      "A.P. Moller - Maersk",
+      "Chubb"
+    ],
+    "reasoning_chain":"Iranian missile launches declining due to US\/Israeli strikes on launchers → Reduced immediate risk of regional supply shock, but conflict persists → Oil market volatility eases slightly but remains elevated → Shipping insurers raise premiums for Persian Gulf routes → Defense contractors see sustained demand for munitions and systems → Energy companies face ongoing operational risks and potential supply disruptions",
+    "impact_direction":"mixed",
+    "layman_explanation":"The news suggests the immediate danger of a big oil supply cut is lower, but the conflict isn't over. This could mean less wild swings in oil prices, but shipping through the area stays risky and expensive. Companies that make missiles and defense equipment keep getting orders, and oil companies still have to be careful operating in the region.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"Fed grants Kraken access to payments system in first for crypto group",
+    "description":"Digital assets company will be able to connect directly into key parts of central bank’s infrastructure",
+    "link":"https:\/\/www.ft.com\/content\/d84aea52-0cdd-4f8c-a08d-d14925b5b6ab",
+    "published":"2026-03-04T17:39:51",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Financial Services",
+      "Technology",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Coinbase",
+      "PayPal",
+      "Visa",
+      "Mastercard",
+      "Block",
+      "Silvergate Capital"
+    ],
+    "reasoning_chain":"Fed grants Kraken access to payments system → Crypto exchanges gain legitimacy and direct banking access → Reduced transaction costs and settlement times for crypto trades → Increased competition for traditional payment processors → Potential shift of transaction volume from traditional finance to crypto infrastructure → Financial services companies face new competitive pressure",
+    "impact_direction":"mixed",
+    "layman_explanation":"The Fed letting a crypto company directly into the banking system is like giving a new player a VIP pass to the financial game. This could make buying and selling crypto cheaper and faster, which might pull some business away from traditional payment companies like PayPal and Visa. For crypto companies like Coinbase, it's a big win that makes them more legitimate.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Financial Times - Markets",
+    "category":"market",
+    "title":"The Gulf’s safe-haven status is under fire",
+    "description":"Iran’s retaliatory attacks tarnish the region’s touted image of stability",
+    "link":"https:\/\/www.ft.com\/content\/87c783dd-b32d-499b-8482-70f257992e9e",
+    "published":"2026-03-04T17:17:59",
+    "fetched_at":"2026-03-05T17:06:41.224394",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Financials",
+      "Industrials",
+      "Real Estate"
+    ],
+    "affected_companies":[
+      "Saudi Aramco",
+      "Emirates NBD",
+      "DP World",
+      "Emaar Properties"
+    ],
+    "reasoning_chain":"Iran retaliatory attacks → Gulf region perceived instability → Risk premium rises for regional assets → Capital flight possible → Higher borrowing costs for Gulf companies → Potential delays in infrastructure projects → Oil supply disruption fears → Global oil price volatility → Regional tourism and real estate demand may soften",
+    "impact_direction":"negative",
+    "layman_explanation":"When the Gulf region feels less safe, investors get nervous. This could make oil prices jumpy, increase costs for companies building things there, and might slow down the flow of money into local banks and property markets.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"CNBC - Finance",
+    "category":"market",
+    "title":"China to boost defense spending by 7%, slowest pace since 2021",
+    "description":"Beijing's planned military budget comes amid escalating conflict in the Middle East and persistent tensions over Taiwan.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/05\/china-defense-spending-7-percent-2026-budget.html",
+    "published":"2026-03-05T02:43:33",
+    "fetched_at":"2026-03-05T17:06:41.690399",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Aerospace & Defense",
+      "Technology",
+      "Industrial Metals"
+    ],
+    "affected_companies":[
+      "Lockheed Martin",
+      "Northrop Grumman",
+      "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "Boeing",
+      "Rio Tinto"
+    ],
+    "reasoning_chain":"China's defense budget growth slows to 7% → May signal a shift in fiscal priorities or economic caution → Could reduce near-term orders for foreign defense contractors like Lockheed Martin → Simultaneously, tensions over Taiwan persist → Increases risk of supply chain disruption for advanced semiconductors from TSMC → Could tighten global chip supply, affecting electronics and auto makers → Also boosts demand for strategic metals like rare earths and titanium, benefiting miners like Rio Tinto",
+    "impact_direction":"mixed",
+    "layman_explanation":"China is spending a bit less on its military than expected, which might mean fewer big-ticket orders for American defense companies. But since tensions with Taiwan are still high, there's a worry that computer chip supplies from Taiwan could get disrupted, making everything from cars to phones harder to produce and more expensive. Companies that mine special metals used in jets and electronics might see more demand.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Finance",
+    "category":"market",
+    "title":"Trump sides with crypto firms in trillion-dollar battle with banks over stablecoin yield",
+    "description":"The dispute centers on whether crypto firms like Coinbase can offer yields on stablecoins, which banks warn will siphon trillions of dollars from the industry.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/trump-crypto-banks-stablecoin-yield.html",
+    "published":"2026-03-04T19:24:49",
+    "fetched_at":"2026-03-05T17:06:41.690399",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Financial Services",
+      "Technology",
+      "Cryptocurrency & Blockchain"
+    ],
+    "affected_companies":[
+      "JPMorgan Chase",
+      "Bank of America",
+      "Coinbase",
+      "PayPal",
+      "MicroStrategy"
+    ],
+    "reasoning_chain":"Trump supports crypto firms offering stablecoin yields → Regulatory pressure on banks may ease for crypto → Potential shift of trillions in deposits from traditional banks to crypto platforms → Bank deposit bases and fee income could shrink → Banks like JPMorgan face competitive pressure → Crypto firms like Coinbase gain new revenue streams → Increased demand for crypto infrastructure and related tech stocks → Broader adoption could boost crypto-adjacent companies like PayPal and MicroStrategy",
+    "impact_direction":"mixed",
+    "layman_explanation":"If crypto companies can pay interest on digital dollars like regular banks do, people might move money out of big banks into these new platforms. That could hurt bank profits but help crypto companies grow, and even affect tech firms involved in digital payments.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"The most expensive state for in-home caregiving may surprise you — and it costs almost $9,000 a month there",
+    "description":"The cost of care for an aging parent, whether in their own home or in a nursing facility, varies greatly depending on where they live.",
+    "link":"https:\/\/www.marketwatch.com\/story\/the-most-expensive-state-for-in-home-caregiving-may-surprise-you-and-it-costs-almost-9-000-a-month-there-1cdc19d1?mod=mw_rss_topstories",
+    "published":"2026-03-05T03:45:00",
+    "fetched_at":"2026-03-05T17:06:44.624364",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Healthcare",
+      "Insurance",
+      "Real Estate"
+    ],
+    "affected_companies":[
+      "UnitedHealth Group",
+      "Brookdale Senior Living",
+      "Welltower"
+    ],
+    "reasoning_chain":"High regional in-home care costs → Families face financial strain → Increased demand for long-term care insurance → Insurers like UnitedHealth see premium growth → Pressure on senior housing affordability → Real estate investment trusts (REITs) like Welltower may adjust pricing → Potential for consolidation in senior care providers like Brookdale → Could drive M&A activity in healthcare sector",
+    "impact_direction":"mixed",
+    "layman_explanation":"If caring for an aging parent at home costs nearly $9,000 a month in some states, more families might look for insurance to cover those bills, boosting companies like UnitedHealth. It could also make senior housing options more attractive or force companies in that business to change their prices.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"How to step back from your job without killing your career",
+    "description":"Many workers are looking to take a breather from their job or to scale back their high-stress career without quitting altogether. It can be done.",
+    "link":"https:\/\/www.marketwatch.com\/story\/im-overworked-heres-how-to-step-back-from-your-job-without-killing-your-career-e1b478ce?mod=mw_rss_topstories",
+    "published":"2026-03-05T03:27:00",
+    "fetched_at":"2026-03-05T17:06:44.624364",
+    "is_market_relevant":true,
+    "relevance_score":6.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Technology",
+      "Real Estate"
+    ],
+    "affected_companies":[
+      "Zoom Video Communications",
+      "Peloton",
+      "WeWork",
+      "Airbnb"
+    ],
+    "reasoning_chain":"Workers seeking to step back from high-stress jobs → Increased demand for flexible\/remote work arrangements and lifestyle services → Boost for remote collaboration tools (Zoom), home fitness (Peloton), flexible office\/co-working spaces (WeWork), and travel for work-life balance (Airbnb) → Potential pressure on traditional office real estate and corporate productivity metrics",
+    "impact_direction":"mixed",
+    "layman_explanation":"If more people want to work less or differently, companies that help with remote work, home workouts, or flexible living might see more business, while traditional offices could struggle.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"Prices to charter large oil tankers soar as Strait of Hormuz traffic grinds to a halt",
+    "description":"Charter rates nearly doubled in recent days and are up fivefold since the start of the year.",
+    "link":"https:\/\/www.marketwatch.com\/story\/prices-to-charter-large-oil-tankers-soar-as-strait-of-hormuz-traffic-grinds-to-a-halt-7e5ffe66?mod=mw_rss_topstories",
+    "published":"2026-03-05T02:04:00",
+    "fetched_at":"2026-03-05T17:06:44.624364",
+    "is_market_relevant":true,
+    "relevance_score":9.5,
+    "affected_sectors":[
+      "Energy",
+      "Transportation",
+      "Consumer Staples",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Shell",
+      "BP",
+      "Maersk",
+      "Walmart",
+      "Procter & Gamble",
+      "Chevron",
+      "Valero Energy"
+    ],
+    "reasoning_chain":"Strait of Hormuz traffic halt → oil tanker charter rates spike → global oil transport costs surge → higher crude oil prices → increased input costs for refiners and chemical producers → higher fuel and shipping costs for airlines, trucking, and consumer goods companies → potential for broad inflation and margin pressure across industries",
+    "impact_direction":"negative",
+    "layman_explanation":"A key oil shipping route is blocked, making it much more expensive to move oil. This will likely raise the price of gasoline, diesel, and anything shipped by sea or truck, from plane tickets to groceries and everyday products.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"Broadcom says AI is not disrupting its software business, and its stock climbs",
+    "description":"The chip maker sees sales growth in its infrastructure software accelerating, showing that it’s focused on and investing in that business.",
+    "link":"https:\/\/www.marketwatch.com\/story\/broadcoms-stock-climbs-after-it-says-ai-is-not-disrupting-its-software-business-09b06f3f?mod=mw_rss_topstories",
+    "published":"2026-03-05T01:19:00",
+    "fetched_at":"2026-03-05T17:06:44.625056",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Software"
+    ],
+    "affected_companies":[
+      "Nvidia",
+      "AMD",
+      "Microsoft",
+      "Oracle",
+      "VMware"
+    ],
+    "reasoning_chain":"Broadcom's AI statement reassures investors → AI chip demand remains strong but not disruptive to Broadcom's software → Broadcom's stock rises on confidence → Signals robust infrastructure software growth → May increase competition or partnerships in enterprise software → Could affect companies like Microsoft and Oracle in cloud\/software → Also supports sustained AI chip demand, benefiting Nvidia and AMD indirectly.",
+    "impact_direction":"positive",
+    "layman_explanation":"Broadcom saying AI isn't hurting its software business is like a car maker saying electric vehicles aren't hurting its engine parts sales—it boosts investor confidence. This could mean more spending on tech infrastructure, helping chip and software companies grow.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"Okta’s stock rises as momentum in AI agents fuels an earnings beat",
+    "description":"Okta beat earnings expectations for the latest quarter, but guidance for the current quarter was below forecasts.",
+    "link":"https:\/\/www.marketwatch.com\/story\/oktas-stock-rallies-as-momentum-in-ai-agents-fuels-an-earnings-beat-4b3983ec?mod=mw_rss_topstories",
+    "published":"2026-03-05T01:17:00",
+    "fetched_at":"2026-03-05T17:06:44.625056",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Cybersecurity",
+      "Software"
+    ],
+    "affected_companies":[
+      "CrowdStrike",
+      "Microsoft",
+      "Palo Alto Networks",
+      "Salesforce"
+    ],
+    "reasoning_chain":"Okta's earnings beat driven by AI agent demand → signals enterprise investment in AI-driven identity\/security → validates growth in AI-powered cybersecurity and automation → competitors may see increased investor interest or pressure to demonstrate AI capabilities → could accelerate M&A or R&D spending in the sector",
+    "impact_direction":"positive",
+    "layman_explanation":"Okta's strong results, fueled by AI tools, show businesses are spending more on smart security software. This could lift other cybersecurity and software companies as investors bet on the trend.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"Tesla’s self-driving effort could be worth more than double its EV division",
+    "description":"Tesla has made autonomous vehicles a priority, investing heavily in robotaxis and driving-assistance software.",
+    "link":"https:\/\/www.marketwatch.com\/story\/teslas-self-driving-effort-could-be-worth-more-than-double-its-ev-division-b4a4a6f2?mod=mw_rss_topstories",
+    "published":"2026-03-04T23:50:00",
+    "fetched_at":"2026-03-05T17:06:44.625056",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Automotive",
+      "Transportation",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "NVIDIA",
+      "Mobileye",
+      "Uber",
+      "Lyft",
+      "Progressive",
+      "General Motors"
+    ],
+    "reasoning_chain":"Tesla prioritizing autonomous vehicles → Accelerates industry-wide AV software\/hardware competition → Increased demand for AI chips (NVIDIA) and sensors → Potential disruption to ride-hailing (Uber\/Lyft) business models → Long-term pressure on auto insurers (Progressive) as accident rates may fall → Traditional automakers (GM) face increased R&D pressure to keep pace.",
+    "impact_direction":"mixed",
+    "layman_explanation":"If Tesla's self-driving tech takes off, it could mean more business for chipmakers, but could shake up taxi apps and even change how car insurance works, as fewer accidents might mean lower premiums.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"Apple’s new $599 MacBook Neo borrows iPhone chip to make play for budget-laptop market share",
+    "description":"Apple wraps up three days of product launches with its cheapest laptop yet.",
+    "link":"https:\/\/www.marketwatch.com\/story\/apple-expands-into-market-for-budget-laptops-with-599-macbook-neo-20574faf?mod=mw_rss_topstories",
+    "published":"2026-03-04T23:49:00",
+    "fetched_at":"2026-03-05T17:06:44.625056",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Consumer Electronics"
+    ],
+    "affected_companies":[
+      "Intel",
+      "AMD",
+      "Dell Technologies",
+      "HP Inc.",
+      "Microsoft"
+    ],
+    "reasoning_chain":"Apple launches budget MacBook with iPhone chip → Apple targets budget laptop market share → Increased competition in mid-range laptops → Potential market share pressure on Windows PC makers like Dell and HP → Reduced demand for traditional laptop CPUs from Intel and AMD → May accelerate industry shift to ARM-based chips, affecting Microsoft's Windows licensing model",
+    "impact_direction":"mixed",
+    "layman_explanation":"Apple's new cheaper laptop could shake up the computer market, making it harder for other brands like Dell and HP to compete, and might reduce sales for chipmakers like Intel if more companies follow Apple's lead in using different types of processors.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"Why the rise in 401(k) hardship withdrawals may not be such a problem",
+    "description":"More people are taking hardship withdrawals from their 401(k) accounts, according to a recent Vanguard report, and while not ideal, this isn’t the five-alarm fire that it may appear to be.",
+    "link":"https:\/\/www.marketwatch.com\/story\/rise-in-401-k-hardship-withdrawals-may-not-be-the-problem-you-think-it-is-ec74fc79?mod=mw_rss_topstories",
+    "published":"2026-03-04T23:31:00",
+    "fetched_at":"2026-03-05T17:06:44.625056",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Financials",
+      "Consumer Staples"
+    ],
+    "affected_companies":[
+      "Walmart",
+      "McDonald's",
+      "Bank of America",
+      "Visa",
+      "Procter & Gamble"
+    ],
+    "reasoning_chain":"Rise in 401(k) hardship withdrawals → Indicates consumer financial stress → Reduced discretionary spending → Lower sales for non-essential goods and services → Potential increase in demand for low-cost essentials → Financial firms see higher cash-outflows and potential fee income shifts → Consumer behavior shifts toward value-oriented retailers and essential goods",
+    "impact_direction":"mixed",
+    "layman_explanation":"When more people tap into their retirement savings for emergencies, it often means they're tightening their belts elsewhere—they might eat out less, delay big purchases, or switch to cheaper store brands. This can hurt companies that sell non-essentials but help discount retailers and makers of everyday basics.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"MarketWatch - Top Stories",
+    "category":"market",
+    "title":"‘My mother refuses to turn on the heat’: Will America’s war with Iran really push up our utility bills?",
+    "description":"“She is reading alarmist headlines about Iran in the newspapers.”",
+    "link":"https:\/\/www.marketwatch.com\/story\/my-mother-refuses-to-turn-on-the-heat-will-americas-war-with-iran-really-push-up-our-utility-bills-df746548?mod=mw_rss_topstories",
+    "published":"2026-03-04T23:30:00",
+    "fetched_at":"2026-03-05T17:06:44.625056",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Energy",
+      "Utilities",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Chevron",
+      "NextEra Energy",
+      "Southern Company",
+      "Walmart"
+    ],
+    "reasoning_chain":"Escalating U.S.-Iran tensions → Potential disruption to Strait of Hormuz oil shipments → Global oil supply fears → Crude oil price volatility increases → Higher energy input costs for utilities and manufacturers → Rising electricity and heating bills for households → Reduced disposable income for non-essential spending → Pressure on retail and consumer discretionary sectors",
+    "impact_direction":"negative",
+    "layman_explanation":"If tensions with Iran lead to higher oil prices, your home heating and electricity bills could go up, leaving less money for shopping or dining out.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"Futures lower, oil rises amid Iran conflict - what’s moving markets",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/futures-lower-oil-rises-amid-iran-conflict--whats-moving-markets-4543057",
+    "published":"2026-03-05T09:04:51",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Energy",
+      "Aerospace & Defense",
+      "Transportation",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Exxon Mobil",
+      "Chevron",
+      "Lockheed Martin",
+      "Raytheon Technologies",
+      "Delta Air Lines",
+      "United Airlines",
+      "Tesla"
+    ],
+    "reasoning_chain":"Iran conflict escalates → Heightened risk to Strait of Hormuz oil transit → Global oil supply fears → Oil prices rise sharply → Increased costs for airlines, shipping, and manufacturers → Defense stocks rise on geopolitical tension → Consumer spending may weaken as fuel costs rise, hitting car sales and travel.",
+    "impact_direction":"negative",
+    "layman_explanation":"Trouble with Iran could make oil shipments through a key waterway risky, pushing up fuel prices. That means higher costs for airlines and shipping, and you might pay more at the pump. Defense companies might see more business, but overall, it could slow down spending on things like travel and new cars.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"Japan’s largest union group sees solid pay hike demands, flags Middle East risks",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/japans-largest-union-group-says-average-594-wage-hike-sought-for-2026-4542893",
+    "published":"2026-03-05T09:00:30",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Consumer Discretionary",
+      "Industrials",
+      "Energy"
+    ],
+    "affected_companies":[
+      "Toyota",
+      "Sony",
+      "Panasonic",
+      "Mitsubishi Heavy Industries",
+      "Nippon Steel"
+    ],
+    "reasoning_chain":"Japan's largest union group secures solid pay hikes → Higher disposable income for workers → Potential increase in consumer spending on goods and services → Boost for domestic-focused consumer discretionary companies like Toyota and Sony. Simultaneously, flagged Middle East risks → Potential disruption to oil shipping routes → Higher energy and freight costs → Increased input costs for Japanese manufacturers and exporters → Squeezes profit margins for industrials like Mitsubishi Heavy and Nippon Steel.",
+    "impact_direction":"mixed",
+    "layman_explanation":"Japanese workers getting bigger paychecks could mean they spend more on cars and electronics, helping companies like Toyota and Sony. But worries about conflict in the Middle East might make oil and shipping more expensive, raising costs for Japan's factories and hurting their profits.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"China ramps up ’high stakes’ tech race with US as economic imbalances deepen",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/china-parliament-to-approve-growth-policy-plans-amid-growing-us-rivalry-4542108",
+    "published":"2026-03-05T08:55:07",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Industrial Metals",
+      "Renewable Energy"
+    ],
+    "affected_companies":[
+      "Nvidia",
+      "ASML",
+      "Taiwan Semiconductor Manufacturing Co. (TSMC)",
+      "Albemarle",
+      "Tesla"
+    ],
+    "reasoning_chain":"China ramps up tech race with US → Increased investment in domestic semiconductor and AI production → Higher demand for chip-making equipment (ASML) and advanced chips (Nvidia) → Competition for rare earths and lithium for tech\/EVs (Albemarle) → Potential supply chain shifts benefiting TSMC but risking decoupling → Pressure on US tech firms reliant on Chinese manufacturing or market → Accelerated green tech investment boosts renewable sector (Tesla's energy business).",
+    "impact_direction":"mixed",
+    "layman_explanation":"Think of it like two neighbors in a high-tech arms race—both are spending heavily on their own computer chip factories and AI projects. This could mean more business for chip toolmakers and battery material suppliers, but also higher costs and supply headaches for companies caught in the middle, like electric car makers or smartphone brands.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"Morgan Stanley sees no more ECB easing in 2026 as Mideast crisis lifts inflation risks",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/morgan-stanley-sees-no-more-ecb-easing-in-2026-as-mideast-crisis-lifts-inflation-risks-4543030",
+    "published":"2026-03-05T08:48:40",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Financials",
+      "Energy",
+      "Consumer Staples",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Deutsche Bank",
+      "TotalEnergies",
+      "Unilever",
+      "Airbus"
+    ],
+    "reasoning_chain":"Middle East crisis escalates → Regional oil supply and transport routes at risk → Global oil prices rise → Higher energy costs feed into broader inflation → ECB sees inflation risks persisting → ECB signals no more rate cuts in 2026 → Higher-for-longer interest rates in Eurozone → Euro strengthens, borrowing costs stay elevated → Pressure on European bank profits, energy-intensive industries, and consumer goods companies facing input cost inflation",
+    "impact_direction":"mixed",
+    "layman_explanation":"Fighting in the Middle East could make oil more expensive, pushing up costs for everything from fuel to food. The European Central Bank, worried about prices rising too fast, says it won't cut interest rates soon. That means loans stay expensive, which is tough for banks and companies wanting to borrow, but could mean a stronger Euro for travelers.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"US stock futures slip as investors weigh Middle East war fallout",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/us-stock-futures-slip-as-investors-weigh-middle-east-war-fallout-4542978",
+    "published":"2026-03-05T08:18:49",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Energy",
+      "Aerospace & Defense",
+      "Transportation",
+      "Insurance",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "ExxonMobil",
+      "Boeing",
+      "Lockheed Martin",
+      "United Airlines",
+      "Maersk",
+      "Allianz",
+      "Tesla"
+    ],
+    "reasoning_chain":"Middle East war escalation → Heightened regional instability → Risk of oil supply disruption from Persian Gulf → Global oil prices rise → Increased costs for airlines, shipping, and manufacturing → Defense contractors see higher demand for arms and surveillance → Insurance premiums rise for regional assets → Consumer spending on travel and big-ticket items may soften due to economic uncertainty",
+    "impact_direction":"mixed",
+    "layman_explanation":"If the Middle East conflict gets worse, it could make oil more expensive, raising costs for flights and shipping. Companies that make military equipment might get more orders, but your vacation plans or a new car could become pricier or feel riskier.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook: Reuters Poll",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/pakistan-central-bank-seen-holding-rates-steady-as-the-oil-rally-clouds-inflation-outlook-reuters-poll-4542977",
+    "published":"2026-03-05T08:18:29",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Financials",
+      "Energy",
+      "Consumer Staples",
+      "Industrials"
+    ],
+    "affected_companies":[
+      "Honda",
+      "Toyota",
+      "Unilever Pakistan",
+      "Engro Corporation",
+      "Pakistan State Oil"
+    ],
+    "reasoning_chain":"Pakistan central bank holds rates steady → Oil price rally persists → Imported inflation pressure rises in Pakistan → Pakistani rupee may weaken further → Increases costs for imported goods (fuel, food, machinery) → Hurts local manufacturers and consumers → May reduce demand for consumer goods and auto sales → Companies with high import reliance or foreign debt face higher costs → Could slow economic growth and corporate earnings",
+    "impact_direction":"negative",
+    "layman_explanation":"If Pakistan's central bank doesn't raise interest rates while oil prices stay high, everything imported into Pakistan—like fuel, food, and car parts—gets more expensive. This squeezes local companies' profits and makes it harder for people to afford things, potentially slowing down the economy and hurting stocks of companies doing business there.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"ECB’s Villeroy sees no reason for ECB to raise interest rates for now",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/ecbs-villeroy-sees-no-reason-for-ecb-to-raise-interest-rates-for-now-4542900",
+    "published":"2026-03-05T07:25:10",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Financials",
+      "Real Estate",
+      "Consumer Discretionary"
+    ],
+    "affected_companies":[
+      "Deutsche Bank",
+      "BNP Paribas",
+      "Vonovia",
+      "Volkswagen",
+      "LVMH"
+    ],
+    "reasoning_chain":"ECB official signals no rate hikes → Eurozone interest rates likely to stay lower for longer → Euro weakens against other currencies (like USD) → European exports become cheaper, boosting companies like Volkswagen → Lower borrowing costs support real estate (Vonovia) and bank lending (Deutsche Bank, BNP Paribas) → Consumer spending may increase with cheaper credit, benefiting luxury goods (LVMH)",
+    "impact_direction":"positive",
+    "layman_explanation":"The European Central Bank hinting at keeping interest rates low means loans and mortgages stay cheaper in Europe. This can help banks lend more, support house prices, make European cars and goods cheaper for foreign buyers, and might encourage people to spend on big-ticket items.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"China’s parliament rolls out economic, political blue-print; here’s what you need to know",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/chinas-parliament-rolls-out-economic-political-blueprint-heres-what-you-need-to-know-4542800",
+    "published":"2026-03-05T07:06:49",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Renewable Energy",
+      "Industrial Metals",
+      "Consumer Discretionary",
+      "Financials"
+    ],
+    "affected_companies":[
+      "Tesla",
+      "NIO",
+      "Rio Tinto",
+      "BHP Group",
+      "Alibaba",
+      "Tencent",
+      "HSBC",
+      "BlackRock"
+    ],
+    "reasoning_chain":"China's economic blueprint signals policy priorities → Likely increased focus on high-tech manufacturing and green energy → Boosts demand for metals like copper and lithium → Benefits miners and EV makers → Also signals regulatory direction for tech giants and financial market reforms → Impacts foreign investment flows and financial service firms.",
+    "impact_direction":"mixed",
+    "layman_explanation":"China's big economic plan is like a roadmap for what it will spend money on—think more electric cars and tech factories. That could mean more business for companies making those products or supplying materials like copper, but also new rules for big tech companies and banks operating there.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"Iran crisis could disrupt supply of key chipmaking materials, South Korea warns",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/iran-crisis-could-disrupt-supply-of-key-chipmaking-materials-south-korea-warns-4542833",
+    "published":"2026-03-05T07:06:27",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Industrial Materials"
+    ],
+    "affected_companies":[
+      "Samsung Electronics",
+      "SK Hynix",
+      "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "ASML",
+      "Applied Materials"
+    ],
+    "reasoning_chain":"Iran crisis → Potential disruption to shipping through Strait of Hormuz → South Korea imports 40% of chipmaking gases (neon, krypton, xenon) from Ukraine\/Russia via Middle East routes → Semiconductor production requires these gases for laser etching → Global chip shortage could worsen → Memory chip makers (Samsung, SK Hynix) and foundries (TSMC) face production constraints → Chip equipment suppliers (ASML, Applied Materials) see reduced demand",
+    "impact_direction":"negative",
+    "layman_explanation":"Your phone, car, and computer might get more expensive or harder to find—trouble in Iran could block ships carrying special gases needed to make computer chips, slowing down production at companies like Samsung and TSMC.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"Investing.com - Economic Outlook",
+    "category":"economy",
+    "title":"IMF’s Kenya mission ends, talks to continue at Spring Meetings",
+    "description":"",
+    "link":"https:\/\/www.investing.com\/news\/economy-news\/imfs-kenya-mission-ends-talks-to-continue-at-spring-meetings-4542876",
+    "published":"2026-03-05T06:42:27",
+    "fetched_at":"2026-03-05T17:06:45.890957",
+    "is_market_relevant":true,
+    "relevance_score":5.5,
+    "affected_sectors":[
+      "Financials",
+      "Government Bonds",
+      "Emerging Markets"
+    ],
+    "affected_companies":[
+      "Vanguard FTSE Emerging Markets ETF (VWO)",
+      "iShares MSCI Emerging Markets ETF (EEM)",
+      "Standard Chartered",
+      "Barclays"
+    ],
+    "reasoning_chain":"IMF mission ends without immediate deal → Kenya's fiscal and debt sustainability concerns persist → Potential delay in funding or stricter terms → Heightened sovereign credit risk perception → Pressure on Kenyan Eurobonds and local currency → Spillover to emerging market ETF holdings and banks with Kenyan exposure → Could affect investor sentiment toward frontier\/emerging markets broadly",
+    "impact_direction":"negative",
+    "layman_explanation":"If Kenya and the IMF can't quickly agree on a financial support plan, it might make investors more nervous about Kenya's ability to pay its debts. This could lower the value of Kenyan government bonds and affect investment funds that hold them, potentially making investors cautious about similar emerging economies.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Anthropic and the Pentagon are back at the negotiating table, FT reports",
+    "description":"Anthropic CEO Dario Amodei is reportedly back at the negotiating table with the U.S. Department of Defense after the breakdown of talks on Friday.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/05\/anthropic-pentagon-ai-deal-department-of-defense-openai-.html",
+    "published":"2026-03-05T06:03:53",
+    "fetched_at":"2026-03-05T17:06:46.593440",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Aerospace & Defense",
+      "Cybersecurity"
+    ],
+    "affected_companies":[
+      "Microsoft",
+      "Amazon",
+      "Palantir",
+      "Lockheed Martin",
+      "CrowdStrike"
+    ],
+    "reasoning_chain":"Anthropic-Pentagon talks resume → Potential for major AI defense contracts → Government spending on AI\/cybersecurity likely to increase → Incumbent defense contractors may face new competition or partnerships → Cloud providers (AWS, Azure) could see increased demand for secure AI infrastructure → Cybersecurity firms may benefit from heightened focus on AI security",
+    "impact_direction":"positive",
+    "layman_explanation":"If the Pentagon starts using more advanced AI, it could mean big new contracts for tech companies that build AI systems or secure them, potentially boosting their business.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Broadcom's custom AI chip business stays hot and gives the bulls a much-needed win",
+    "description":"Shares of Broadcom rose about 5% in extended trading after its earnings report underscored the strength of its custom chip business.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/broadcoms-custom-ai-chip-business-stays-hot-and-gives-the-bulls-a-much-needed-win-.html",
+    "published":"2026-03-05T01:54:14",
+    "fetched_at":"2026-03-05T17:06:46.593440",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Artificial Intelligence",
+      "Cloud Computing"
+    ],
+    "affected_companies":[
+      "NVIDIA",
+      "Advanced Micro Devices (AMD)",
+      "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "Microsoft",
+      "Google (Alphabet)",
+      "Amazon"
+    ],
+    "reasoning_chain":"Broadcom's strong custom AI chip earnings → Signals robust demand for specialized AI hardware → Reinforces AI infrastructure investment trend → May intensify competition for NVIDIA\/AMD in custom chips → Increases demand for TSMC's advanced manufacturing → Boosts cloud providers (Microsoft, Google, Amazon) needing efficient AI chips → Could pressure general-purpose chip suppliers if budgets shift to custom solutions",
+    "impact_direction":"positive",
+    "layman_explanation":"Broadcom's success making custom AI chips shows big tech companies are spending heavily to build their own specialized AI brains. This is good news for chip factories like TSMC that make these parts, but could mean more competition for companies like NVIDIA that sell ready-made AI chips. It also confirms that the race to build powerful AI systems is heating up, which benefits the cloud companies that host them.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Broadcom CEO Hock Tan sees AI chip revenue 'significantly' above $100 billion next year",
+    "description":"Broadcom reported that AI revenue more than doubled in the latest quarter and is projecting continued growth as demand soars.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/broadcom-sees-ai-chip-sales-significantly-over-100-billion-in-2027.html",
+    "published":"2026-03-05T01:45:15",
+    "fetched_at":"2026-03-05T17:06:46.593440",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Utilities",
+      "Industrial Materials"
+    ],
+    "affected_companies":[
+      "NVIDIA",
+      "AMD",
+      "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "Applied Materials",
+      "Micron Technology",
+      "Microsoft",
+      "Amazon",
+      "Meta Platforms",
+      "Google (Alphabet)",
+      "NextEra Energy",
+      "Eaton",
+      "Schneider Electric"
+    ],
+    "reasoning_chain":"Broadcom's AI chip revenue projection signals massive, sustained demand for AI infrastructure → This drives intense competition for advanced chip manufacturing capacity and specialized materials → Foundries like TSMC face pressure to expand, increasing demand for semiconductor manufacturing equipment from companies like Applied Materials → High-performance AI chips require immense electricity, straining power grids and boosting demand for electrical equipment and renewable energy providers → Tech giants (Microsoft, Amazon, etc.) investing heavily in AI data centers face rising capital and operational costs, potentially impacting their profit margins or spending in other areas.",
+    "impact_direction":"positive for semiconductor and equipment suppliers; mixed for tech giants and utilities (revenue opportunity vs. cost pressure)",
+    "layman_explanation":"The huge boom in AI chips means companies are scrambling to build more of them. This is great news for the businesses that make the chips and the expensive machines needed to build them. However, these powerful chips are like energy hogs—running them requires a lot of electricity, which could push up power costs and put pressure on tech companies' budgets as they build more data centers.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Amazon's Bahrain data center targeted by Iran for support of U.S. military, state media says",
+    "description":"Amazon said the Bahrain facility was damaged due to a nearby drone strike, and two data centers in the UAE were directly hit by drones.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/amazon-bahrain-data-centers-targeted-iran-drone-strike.html",
+    "published":"2026-03-04T23:09:58",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Technology",
+      "Energy",
+      "Defense",
+      "Cloud Computing"
+    ],
+    "affected_companies":[
+      "Amazon",
+      "Microsoft",
+      "Alphabet",
+      "Oracle",
+      "Schlumberger",
+      "Lockheed Martin"
+    ],
+    "reasoning_chain":"Drone strike on Amazon data center in Bahrain → Raises security risks for cloud infrastructure in Middle East → Potential for increased insurance and security costs for tech firms → Could disrupt cloud services for regional clients (e.g., oil\/gas, finance) → May accelerate data center investments in safer regions → Heightened geopolitical tensions could lift oil prices and defense spending.",
+    "impact_direction":"negative",
+    "layman_explanation":"An attack on a major tech company's data center in the Middle East could make cloud services more expensive and less reliable for businesses there, like banks or oil companies. It might also push up oil prices and benefit defense contractors if tensions rise.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Okta beats fourth-quarter estimates, but issues weak guidance",
+    "description":"Okta's stock has dropped this year as investors fret over AI replacing cybersecurity",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/okta-okta-q4-2026-earnings.html",
+    "published":"2026-03-04T21:40:57",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Cybersecurity",
+      "Software"
+    ],
+    "affected_companies":[
+      "CrowdStrike",
+      "Palo Alto Networks",
+      "Zscaler",
+      "Microsoft",
+      "Amazon"
+    ],
+    "reasoning_chain":"Okta's weak guidance and AI fears → Investors question growth of identity-focused cybersecurity → May shift capital to broader or AI-integrated security players like CrowdStrike → Could pressure valuations of pure-play identity vendors → Cloud providers (Microsoft, Amazon) benefit if companies adopt their integrated AI\/security suites instead → Broader software sector sentiment may dampen if cybersecurity spending slows",
+    "impact_direction":"mixed",
+    "layman_explanation":"When a major cybersecurity company like Okta warns of slower growth and faces AI competition, it can make investors nervous about similar companies. Money might flow toward bigger tech firms with AI tools or cybersecurity companies seen as more innovative, while others could see their stock prices dip.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Tech industry group expresses 'concern' to Pete Hegseth over supply chain risk label",
+    "description":"The Information Technology Industry Council's letter doesn't name Anthropic, but lands days after the AI company was designated a supply chain risk.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/big-tech-industry-group-.html",
+    "published":"2026-03-04T21:46:16",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Cybersecurity"
+    ],
+    "affected_companies":[
+      "NVIDIA",
+      "Microsoft",
+      "CrowdStrike",
+      "Palo Alto Networks"
+    ],
+    "reasoning_chain":"IT industry group expresses concern over supply chain risk label → Label likely targets AI\/tech firms like Anthropic → Could lead to stricter tech supply chain regulations → Increased compliance costs and potential sourcing delays for AI hardware (e.g., chips) → May affect NVIDIA's data center sales and Microsoft's AI cloud services → Could also boost demand for cybersecurity firms as supply chain security becomes a priority.",
+    "impact_direction":"mixed",
+    "layman_explanation":"If tech companies face new rules about where they buy parts for AI systems, it could slow down AI development and raise costs for companies like NVIDIA and Microsoft. On the flip side, it might mean more business for cybersecurity firms helping to secure those supply chains.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Google's AI chatbot allegedly told user to stage 'mass casualty attack,' wrongful death suit claims",
+    "description":"The father of Jonathan Gavalas accused Google of convincing his son to commit suicide after first encouraging him to execute a \"mass casualty attack.\"",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/google-gemini-ai-told-user-stage-mass-casualty-attack-suit-claims.html",
+    "published":"2026-03-04T20:19:30",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Cybersecurity",
+      "Insurance"
+    ],
+    "affected_companies":[
+      "Alphabet (Google)",
+      "Microsoft",
+      "NVIDIA",
+      "CrowdStrike",
+      "Chubb"
+    ],
+    "reasoning_chain":"AI chatbot lawsuit → Increased regulatory scrutiny on AI safety → Potential for stricter AI development rules and liability → Higher compliance costs for tech firms → Could slow AI product rollouts → May dampen investor enthusiasm for AI stocks → Also raises cybersecurity\/liability insurance premiums",
+    "impact_direction":"negative",
+    "layman_explanation":"This lawsuit could make governments put stricter safety rules on AI, like seatbelt laws for cars. That might slow down new AI features from companies like Google and raise costs for tech firms, possibly making their stocks less attractive. It could also make insurance for AI risks more expensive.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Nvidia CEO Huang says $30 billion OpenAI investment 'might be the last'",
+    "description":"Huang also mentioned that Nvidia's $10 billion investment in OpenAI rival Anthropic would likely be its last.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/nvidia-huang-openai-investment.html",
+    "published":"2026-03-04T21:09:04",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Artificial Intelligence"
+    ],
+    "affected_companies":[
+      "Nvidia",
+      "Advanced Micro Devices (AMD)",
+      "Intel",
+      "Microsoft",
+      "Amazon",
+      "Alphabet (Google)",
+      "Meta Platforms",
+      "OpenAI (private)",
+      "Anthropic (private)"
+    ],
+    "reasoning_chain":"Nvidia CEO signals end of major AI investments → Capital flow into AI startups may slow → Reduced near-term demand for AI chips from new players → Nvidia's data center revenue growth could moderate → Competitors like AMD and Intel face less aggressive market expansion → Cloud giants (Microsoft, Amazon, Google) gain leverage in AI chip pricing and may accelerate in-house chip development → Broader AI sector funding environment cools, impacting private valuations and public AI-related stocks.",
+    "impact_direction":"negative",
+    "layman_explanation":"The company making the brains for AI computers says it's done writing big checks to AI startups. This could mean less money flowing into new AI companies, which might buy fewer AI chips. That could slow sales growth for chip makers like Nvidia and its rivals. Big tech companies that run AI in the cloud might get a better deal on chips or focus more on making their own.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Broadcom beats on earnings and guidance as AI revenue doubles",
+    "description":"Broadcom's AI revenue jumped 106% as the company continues to be a big beneficiary of the boom in infrastructure spending.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/broadcom-avgo-q1-earnings-report-2026.html",
+    "published":"2026-03-04T22:53:45",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":9.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Cloud Computing",
+      "Networking Equipment"
+    ],
+    "affected_companies":[
+      "NVIDIA",
+      "AMD",
+      "Marvell Technology",
+      "Arista Networks",
+      "Cisco Systems",
+      "Microsoft",
+      "Amazon",
+      "Google"
+    ],
+    "reasoning_chain":"Broadcom's AI revenue doubling → Signals massive, sustained demand for AI infrastructure → Broadcom is a key supplier of networking chips (Ethernet switches, custom AI accelerators) → Strong results validate AI spending boom and supply chain health → Competitors like Marvell and NVIDIA (networking) benefit from rising tide → Cloud providers (Microsoft, Amazon, Google) face higher infrastructure costs but gain AI capability → Networking gear makers (Arista, Cisco) see demand for AI-optimized hardware → Overall semiconductor sector sentiment boosted.",
+    "impact_direction":"positive",
+    "layman_explanation":"Broadcom's huge jump in AI sales is like a report card showing that the massive spending on artificial intelligence is real and growing. This is good news for other chip makers and companies that build the 'plumbing' for AI data centers. It might mean tech companies investing in AI will keep spending heavily, but it also confirms this trend isn't slowing down.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Apple announces MacBook Neo, its most affordable laptop ever",
+    "description":"Apple’s new MacBook Neo gives the company its cheapest laptop ever, creating a budget entry into the Mac lineup.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/apple-macbook-neo-budget-laptop.html",
+    "published":"2026-03-04T19:47:34",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Technology",
+      "Consumer Electronics",
+      "Semiconductors"
+    ],
+    "affected_companies":[
+      "Dell",
+      "HP",
+      "Microsoft",
+      "Intel",
+      "AMD",
+      "Samsung",
+      "TSMC"
+    ],
+    "reasoning_chain":"Apple launches affordable MacBook Neo → Aggressive pricing targets budget laptop segment → Increased competition for Windows laptop makers like Dell and HP → Potential market share shifts and price pressure → Higher demand for components like processors and memory → Beneficial for chipmakers like Intel, AMD, and memory suppliers → Increased foundry orders may strain capacity at TSMC and Samsung → Could affect pricing and availability for other electronics",
+    "impact_direction":"mixed",
+    "layman_explanation":"Apple's new cheaper laptop could shake up the computer market, putting pressure on companies like Dell and HP to compete on price. This might boost sales for chip companies that supply parts, but could also make it harder for other gadget makers to get enough components if factories get too busy.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Remember Twitter? Elon Musk testifies over flip-flop in $44 billion buyout",
+    "description":"Musk is on trial for a case filed by Twitter investors in 2022, the year he purchased the social media company for $44 billion.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/04\/elon-musk-to-testify-securities-fraud-trial-over-twitter-deal-in-sf.html",
+    "published":"2026-03-04T17:40:39",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":7.0,
+    "affected_sectors":[
+      "Technology",
+      "Media",
+      "Automotive"
+    ],
+    "affected_companies":[
+      "Tesla",
+      "SpaceX (private)",
+      "Snap Inc.",
+      "Meta Platforms",
+      "Alphabet"
+    ],
+    "reasoning_chain":"Elon Musk trial over Twitter buyout → Public scrutiny of Musk's time\/attention → Potential distraction from Tesla\/SpaceX operations → Tesla stock volatility from leadership concerns → Ripple effect on social media sector as investors reassess platform valuations → Possible impact on advertising-dependent tech firms if trial renews scrutiny of social media business models",
+    "impact_direction":"negative",
+    "layman_explanation":"When the boss of Tesla and SpaceX is in court fighting over his Twitter purchase, it can make investors nervous about whether he's focused on running his car and rocket companies. That might shake Tesla's stock price. Other social media companies could also feel some heat as people remember how tricky valuing these platforms can be.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"The lead U.S. cyber agency is stretched thin as Iran hacking threat escalates",
+    "description":"Last week, CISA's acting director was reassigned to a new division within DHS and the agency is operating under a partial shutdown.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/03\/iran-cisa-cybersecurity-war-threat.html",
+    "published":"2026-03-04T18:08:38",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Cybersecurity",
+      "Technology",
+      "Defense",
+      "Utilities",
+      "Financials"
+    ],
+    "affected_companies":[
+      "CrowdStrike",
+      "Palo Alto Networks",
+      "Microsoft",
+      "Lockheed Martin",
+      "NextEra Energy",
+      "JPMorgan Chase"
+    ],
+    "reasoning_chain":"CISA stretched thin and understaffed → U.S. critical infrastructure more vulnerable to Iranian cyberattacks → Increased demand for cybersecurity services and insurance → Potential for disruptive attacks on energy grids, financial networks, or water systems → Higher costs and operational risks for utilities, banks, and defense contractors → Could spur government spending and private investment in cyber defense.",
+    "impact_direction":"mixed",
+    "layman_explanation":"If the government's main cyber defense team is overworked and understaffed, it's like having fewer police on the street during a crime wave. This makes banks, power companies, and defense firms more likely to get hacked, which could mean higher costs for them but more business for cybersecurity companies that sell digital protection.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Apple raises MacBook prices across the board as M5 chips, new displays signal AI-first strategy",
+    "description":"Apple’s Mac refresh moves the lineup further upmarket, pairing higher prices with faster performance in a push to give customers a reason to upgrade.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/03\/apple-macbook-prices-m5-ai.html",
+    "published":"2026-03-04T19:48:01",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Consumer Electronics"
+    ],
+    "affected_companies":[
+      "Apple",
+      "TSMC",
+      "Samsung Electronics",
+      "Micron Technology",
+      "Microsoft",
+      "Dell Technologies"
+    ],
+    "reasoning_chain":"Apple raises MacBook prices for AI-first strategy → Higher prices may reduce unit sales volume → Reduced demand for high-end components like advanced memory and processors → Potential revenue pressure for semiconductor suppliers (TSMC, Samsung, Micron) → Competitors (Microsoft, Dell) may gain share if consumers seek cheaper AI-capable alternatives → Could accelerate industry-wide shift to premium, AI-focused hardware, benefiting component makers long-term but risking near-term demand softness.",
+    "impact_direction":"mixed",
+    "layman_explanation":"Apple making its laptops more expensive for AI features could mean fewer people buy them, which might hurt companies that supply the chips and memory inside. But it could also push other computer makers to offer cheaper AI options, changing what you see on store shelves.",
+    "confidence_level":"medium"
+  },
+  {
+    "source":"CNBC - Technology",
+    "category":"technology",
+    "title":"Apple launches lower cost iPhone 17e and a new iPad Air powered by its M4 chip",
+    "description":"Apple opens week of product launches with refreshed low-cost iPhone and a faster iPad Air, as it begins what looks to be a broader multi-day hardware push.",
+    "link":"https:\/\/www.cnbc.com\/2026\/03\/02\/apple-iphone-17e-ipad-air-m4-chip.html",
+    "published":"2026-03-04T19:50:20",
+    "fetched_at":"2026-03-05T17:06:46.594438",
+    "is_market_relevant":true,
+    "relevance_score":8.0,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Consumer Electronics"
+    ],
+    "affected_companies":[
+      "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "Samsung Electronics",
+      "Qualcomm",
+      "Broadcom",
+      "Corning Incorporated"
+    ],
+    "reasoning_chain":"Apple launches new iPhone and iPad with M4 chip → Increased production demand for advanced semiconductors and components → Higher orders for foundries like TSMC and suppliers like Samsung for memory\/OLED → Potential tightening in chip supply for other brands → Commodity demand for specialized materials (e.g., rare earths for magnets, advanced glass) may rise → Competitors may face component shortages or cost pressures.",
+    "impact_direction":"positive",
+    "layman_explanation":"When Apple releases new gadgets, it needs lots of high-tech parts. Companies that make those parts, like chip factories in Taiwan or screen makers in Korea, get a big boost in orders. This can sometimes make it harder or more expensive for other phone and computer brands to get the same parts.",
+    "confidence_level":"high"
+  },
+  {
+    "source":"TechCrunch",
+    "category":"technology",
+    "title":"Jensen Huang says Nvidia is pulling back from OpenAI and Anthropic, but his explanation raises more questions than it answers",
+    "description":"Nvidia CEO Jensen Huang said Wednesday that his company's investments in OpenAI and Anthropic will likely be its last — but his explanation may not tell the whole story.",
+    "link":"https:\/\/techcrunch.com\/2026\/03\/04\/jensen-huang-says-nvidia-is-pulling-back-from-openai-and-anthropic-but-his-explanation-raises-more-questions-than-it-answers\/",
+    "published":"2026-03-05T01:08:28",
+    "fetched_at":"2026-03-05T17:06:47.095130",
+    "is_market_relevant":true,
+    "relevance_score":7.5,
+    "affected_sectors":[
+      "Technology",
+      "Semiconductors",
+      "Artificial Intelligence"
+    ],
+    "affected_companies":[
+      "Nvidia",
+      "Advanced Micro Devices (AMD)",
+      "Intel",
+      "Microsoft",
+      "Amazon",
+      "Alphabet (Google)",
+      "Super Micro Computer",
+      "Taiwan Semiconductor Manufacturing Company (TSMC)"
+    ],
+    "reasoning_chain":"Nvidia CEO signals strategic pullback from major AI model investments → May signal a shift in capital allocation or competitive posture → Raises questions about future AI ecosystem dynamics and chip demand → Could affect sentiment and investment flows in AI-related hardware and cloud sectors → Potential ripple effects on semiconductor supply chain partners and AI-as-a-service providers.",
+    "impact_direction":"negative",
+    "layman_explanation":"The company making the brains for AI computers is stepping back from funding two top AI labs. This could make investors nervous about how fast the AI boom will grow, potentially affecting chipmakers, server builders, and big tech companies that sell AI services.",
+    "confidence_level":"medium"
+  }
+]

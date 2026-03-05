@@ -24,3 +24,7 @@ tqdm==4.66.1
 
 # task scheduling (later)
 # APScheduler==3.10.4
+
+# Audio
+edge-tts==6.1.9
+nest_asyncio==1.5.8
